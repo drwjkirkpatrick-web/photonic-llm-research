@@ -1,0 +1,177 @@
+https://arxiv.org/abs/2509.16443
+
+[Skip to main content](https://arxiv.org/abs/2509.16443#content)
+
+Search arXiv
+
+Press Enter to search · [Advanced search](https://arxiv.org/search/advanced)
+
+# Physics > Applied Physics
+
+**arXiv:2509.16443** (physics)
+
+
+\[Submitted on 19 Sep 2025\]
+
+# Title:LightCode: Compiling LLM Inference for Photonic-Electronic Systems
+
+Authors: [Ryan Tomich](https://arxiv.org/search/physics?searchtype=author&query=Tomich,+R), [Zhizhen Zhong](https://arxiv.org/search/physics?searchtype=author&query=Zhong,+Z), [Dirk Englund](https://arxiv.org/search/physics?searchtype=author&query=Englund,+D)
+
+View a PDF of the paper titled LightCode: Compiling LLM Inference for Photonic-Electronic Systems, by Ryan Tomich and 2 other authors
+
+[View PDF](https://arxiv.org/pdf/2509.16443) [HTML (experimental)](https://arxiv.org/html/2509.16443v1)
+
+> Abstract:The growing demand for low-latency, energy-efficient inference in large language models (LLMs) has catalyzed interest in heterogeneous architectures. While GPUs remain dominant, they are poorly suited for integration with emerging domain-specific accelerators like the Photonic Tensor Units (PTUs), which offer low-power, high-throughput linear computation. This motivates hybrid compilation strategies that combine photonic and electronic resources. We present LightCode, a compiler framework and simulator for mapping LLM inference workloads across hybrid photonic-electronic systems. LightCode introduces the Stacked Graph, an intermediate representation that encodes multiple hardware-specific realizations of each tensor operation. Hardware assignment is formulated as a constrained subgraph selection problem optimized for latency or energy under parametric cost models. We evaluate LightCode on the prefill stage of GPT-2 and Llama-7B showing that under our workload and hardware assumptions, (i) Photonic hardware reduced energy by up to 50% in our simulated workloads at maximum sequence length; (ii) multiplexing and assignment strategy yielded latency improvements exceeding 10x; and (iii) Optimizing for latency or energy resulted in distinct hardware mappings in our simulations. LightCode offers a module, foundational framework and simulator for compiling LLMs to emerging photonic accelerators.
+
+|     |     |
+| --- | --- |
+| Comments: | 9 pages, 8 figures |
+| Subjects: | Applied Physics (physics.app-ph); Artificial Intelligence (cs.AI); Programming Languages (cs.PL) |
+| Cite as: | [arXiv:2509.16443](https://arxiv.org/abs/2509.16443) \[physics.app-ph\] |
+|  | (or [arXiv:2509.16443v1](https://arxiv.org/abs/2509.16443v1) \[physics.app-ph\] for this version) |
+|  | [https://doi.org/10.48550/arXiv.2509.16443](https://doi.org/10.48550/arXiv.2509.16443)<br>Focus to learn more<br>arXiv-issued DOI via DataCite |
+
+## Submission history
+
+From: Ryan Tomich \[ [view email](https://arxiv.org/show-email/345488c8/2509.16443)\]
+
+**\[v1\]**
+Fri, 19 Sep 2025 21:45:26 UTC (3,159 KB)
+
+Full-text links:
+
+## Access Paper:
+
+View a PDF of the paper titled LightCode: Compiling LLM Inference for Photonic-Electronic Systems, by Ryan Tomich and 2 other authors
+
+- [View PDF](https://arxiv.org/pdf/2509.16443)
+- [HTML (experimental)](https://arxiv.org/html/2509.16443v1)
+- [TeX Source](https://arxiv.org/src/2509.16443)
+
+[![license icon](https://arxiv.org/icons/licenses/by-4.0.png)view license](http://creativecommons.org/licenses/by/4.0/ "Rights to this article")
+
+### Current browse context:
+
+physics.app-ph
+
+[< prev](https://arxiv.org/prevnext?id=2509.16443&function=prev&context=physics.app-ph "previous in physics.app-ph (accesskey p)")  \|  [next >](https://arxiv.org/prevnext?id=2509.16443&function=next&context=physics.app-ph "next in physics.app-ph (accesskey n)")
+
+[new](https://arxiv.org/list/physics.app-ph/new) \| [recent](https://arxiv.org/list/physics.app-ph/recent) \| [2025-09](https://arxiv.org/list/physics.app-ph/2025-09)
+
+Change to browse by:
+
+
+[cs](https://arxiv.org/abs/2509.16443?context=cs)
+
+[cs.AI](https://arxiv.org/abs/2509.16443?context=cs.AI)
+
+[cs.PL](https://arxiv.org/abs/2509.16443?context=cs.PL)
+
+[physics](https://arxiv.org/abs/2509.16443?context=physics)
+
+### References & Citations
+
+- [SciX](https://scixplorer.org/abs/arXiv:2509.16443)
+- [Google Scholar](https://scholar.google.com/scholar_lookup?arxiv_id=2509.16443)
+- [Semantic Scholar](https://api.semanticscholar.org/arXiv:2509.16443)
+
+export BibTeX citation
+
+### Bookmark
+
+[![BibSonomy](https://arxiv.org/static/browse/0.3.4/images/icons/social/bibsonomy.png)](http://www.bibsonomy.org/BibtexHandler?requTask=upload&url=https://arxiv.org/abs/2509.16443&description=LightCode:%20Compiling%20LLM%20Inference%20for%20Photonic-Electronic%20Systems "Bookmark on BibSonomy") [![Reddit](https://arxiv.org/static/browse/0.3.4/images/icons/social/reddit.png)](https://reddit.com/submit?url=https://arxiv.org/abs/2509.16443&title=LightCode:%20Compiling%20LLM%20Inference%20for%20Photonic-Electronic%20Systems "Bookmark on Reddit")
+
+Bibliographic Tools
+
+# Bibliographic and Citation Tools
+
+Bibliographic Explorer Toggle
+
+Bibliographic Explorer _( [What is the Explorer?](https://info.arxiv.org/labs/showcase.html#arxiv-bibliographic-explorer))_
+
+Connected Papers Toggle
+
+Connected Papers _( [What is Connected Papers?](https://www.connectedpapers.com/about))_
+
+Litmaps Toggle
+
+Litmaps _( [What is Litmaps?](https://www.litmaps.co/))_
+
+scite.ai Toggle
+
+scite Smart Citations _( [What are Smart Citations?](https://www.scite.ai/))_
+
+Code, Data, Media
+
+# Code, Data and Media Associated with this Article
+
+alphaXiv Toggle
+
+alphaXiv _( [What is alphaXiv?](https://alphaxiv.org/))_
+
+Links to Code Toggle
+
+CatalyzeX Code Finder for Papers _( [What is CatalyzeX?](https://www.catalyzex.com/))_
+
+DagsHub Toggle
+
+DagsHub _( [What is DagsHub?](https://dagshub.com/))_
+
+GotitPub Toggle
+
+Gotit.pub _( [What is GotitPub?](http://gotit.pub/faq))_
+
+Huggingface Toggle
+
+Hugging Face _( [What is Huggingface?](https://huggingface.co/huggingface))_
+
+ScienceCast Toggle
+
+ScienceCast _( [What is ScienceCast?](https://sciencecast.org/welcome))_
+
+Demos
+
+# Demos
+
+Replicate Toggle
+
+Replicate _( [What is Replicate?](https://replicate.com/docs/arxiv/about))_
+
+Spaces Toggle
+
+Hugging Face Spaces _( [What is Spaces?](https://huggingface.co/docs/hub/spaces))_
+
+Spaces Toggle
+
+TXYZ.AI _( [What is TXYZ.AI?](https://txyz.ai/))_
+
+Related Papers
+
+# Recommenders and Search Tools
+
+Link to Influence Flower
+
+Influence Flower _( [What are Influence Flowers?](https://influencemap.cmlab.dev/))_
+
+Core recommender toggle
+
+CORE Recommender _( [What is CORE?](https://core.ac.uk/services/recommender))_
+
+- Author
+- Venue
+- Institution
+- Topic
+
+About arXivLabs
+
+
+# arXivLabs: experimental projects with community collaborators
+
+arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.
+
+Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.
+
+Have an idea for a project that will add value for arXiv's community? [**Learn more about arXivLabs**](https://info.arxiv.org/labs/index.html).
+
+[Which authors of this paper are endorsers?](https://arxiv.org/auth/show-endorsers/2509.16443) \|
+Disable MathJax ( [What is MathJax?](https://info.arxiv.org/help/mathjax.html))

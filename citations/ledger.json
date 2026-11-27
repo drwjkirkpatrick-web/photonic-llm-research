@@ -1,0 +1,521 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://qant.com",
+      "title": "Q.ANT - Photonic computing, NPU Gen 2+, LLM inference with AMD MI210",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 2,
+      "url": "https://arxiv.org/abs/2509.16443",
+      "title": "LightCode: Compiling LLM Inference for Photonic-Electronic Systems",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 3,
+      "url": "https://arxiv.org/abs/2505.05794",
+      "title": "What Is Next for LLMs? Next-Generation AI Computing Hardware Using Photonic Chips",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 4,
+      "url": "https://arxiv.org/abs/2305.19533",
+      "title": "Lightening-Transformer: A Dynamically-operated Optically-interconnected Photonic Transformer Accelerator",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "Photonic accelerators have shown promising results for CNNs, which mainly rely on weight-static linear operations. However, they encounter issues when efficiently supporting Transformer architectures",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://arxiv.org/abs/2501.11286",
+      "title": "HyAtten: hybrid photonic-digital accelerator for attention mechanism",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 6,
+      "url": "https://arxiv.org/abs/2607.26016",
+      "title": "MDTransformer: Mode-Division Photonic Transformer Accelerator",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 7,
+      "url": "https://arxiv.org/abs/2603.21576",
+      "title": "PRISM: Photonic Similarity Engine for KV Cache Block Selection in Long-Context LLM Inference",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "bottlenecked not by compute but by the O(n) memory bandwidth cost of scanning the KV cache at every decode step",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "url": "https://www.readsignal.io/article/olix-photonic-otpu-hbm-inference-economics-2026",
+      "title": "OLIX Photonic OTPU: the HBM bottleneck explained",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 9,
+      "url": "https://www.metirai.com/blog/olix-312-million-photonic-ai-inference-chips-2026",
+      "title": "OLIX raises $312M for photonic AI inference chips",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "That is a striking amount of capital for a company that has not shipped a chip.",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "url": "https://www.datacenterdynamics.com/en/news/uk-chip-startup-olix-raises-220m-for-development-of-photonic-ai-chips-that-forgo-the-need-for-hbm-report",
+      "title": "Olix raises $220M for photonic AI chips without HBM",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 11,
+      "url": "https://techcrunch.com/2026/01/22/from-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing",
+      "title": "Neurophos raises $110M for tiny optical processors",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 12,
+      "url": "https://www.theregister.com/on-prem/2026/01/24/neurophos-bets-on-optical-transistors-to-bend-moores-law/4236639",
+      "title": "Neurophos optical systolic array, Tulkas T100 claims",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "more like goal posts at this point",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "url": "https://aiwiki.ai/wiki/lumai",
+      "title": "Lumai - optical matrix-vector multiplication startup",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 14,
+      "url": "https://www.ai-market-watch.com/company/phonova",
+      "title": "PHONOVA - reconfigurable photonic computing chips",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 15,
+      "url": "https://www.ihp-microelectronics.com/services/research-and-prototyping-service/mpw-prototyping-service/schedule-price-list",
+      "title": "IHP MPW schedule and price list 2026 (incl. SG25H7_EPIC photonics)",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 16,
+      "url": "https://ihp-open-ip.readthedocs.io/en/latest",
+      "title": "IHP-Open-DesignLib: free MPW runs for open source SG13G2",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "a continuation for the provision of free area for the open source community is to be worked out",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "url": "https://wiki.f-si.org/images/5/50/FSiC2025_TapeOut.pdf",
+      "title": "One year of experience with IHP OpenMPW shuttles (FSiC2025)",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 18,
+      "url": "https://cornerstone.sotonfab.co.uk/mpw/mpw-schedule-costs",
+      "title": "CORNERSTONE MPW schedule and costs",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 19,
+      "url": "https://cornerstone.sotonfab.co.uk/mpw/how-it-works",
+      "title": "CORNERSTONE multi-project wafer service",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 20,
+      "url": "https://chipfoundry.io",
+      "title": "ChipFoundry - open silicon MPW shuttles and ChipIgnite",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 21,
+      "url": "https://tinytapeout.com",
+      "title": "Tiny Tapeout open shuttles",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 22,
+      "url": "https://github.com/v-er/800G-EPCD",
+      "title": "800G-EPCD: individual optical AFE tapeout on IHP OpenMPW Oct 2026",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "establishing a fully proven, physical IP foundation ready for future monolithic SG25H5EPIC scaling",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "url": "https://ollama.com/SparkLLM/Spark-X2.6-4B",
+      "title": "Spark-X2.6-4B on Ollama",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 24,
+      "url": "https://www.ai-market-watch.com/news/phonova-sends-server-and-edge-optical-computing-chips-for-fabrication-3dwvjz",
+      "title": "Source from dossier sweep — ai-market-watch.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 25,
+      "url": "https://www.aimphotonics.com/mpw-pricing",
+      "title": "Source from dossier sweep — aimphotonics.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 26,
+      "url": "https://app.tinytapeout.com/calculator?tiles=1&pcbs=1",
+      "title": "Source from dossier sweep — app.tinytapeout.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 27,
+      "url": "https://arxiv.org/abs/1603.08788",
+      "title": "Source from dossier sweep — arxiv.org",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 28,
+      "url": "https://arxiv.org/abs/2410.18038",
+      "title": "Source from dossier sweep — arxiv.org",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "compute-bound prefill and memory-bandwidth-bound decode",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "url": "https://arxiv.org/html/2509.16443",
+      "title": "Source from dossier sweep — arxiv.org",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 30,
+      "url": "https://arxiv.org/html/2509.16443v1",
+      "title": "Source from dossier sweep — arxiv.org",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "fabrication variability and shot-noise limit the practical dynamic range to approximately 6 ENOB",
+          "added": "2026-11-27"
+        },
+        {
+          "text": "cross-domain conversion and DRAM traffic often dominate the energy budget",
+          "added": "2026-11-27"
+        },
+        {
+          "text": "Batch size is one; KV-cache is empty (worst-case prefill throughput)",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "url": "https://beamq.com/1550nm-1551nm-dfb-laser-diode-fiber-output-power-4mw-p-1921.html",
+      "title": "Source from dossier sweep — beamq.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 32,
+      "url": "https://beamq.com/1550nm-dfb-laser-c-259_263.html",
+      "title": "Source from dossier sweep — beamq.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 33,
+      "url": "https://www.businesswire.com/news/home/20220512005064/en/Salience-Labs-Raises-$11.5-Million-Seed-to-Develop-Ultra-High-speed-Chips-Using-Photonics-for-AI-Applications",
+      "title": "Source from dossier sweep — businesswire.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 34,
+      "url": "https://www.businesswire.com/news/home/20241016498931/en/Lightmatter-Raises-$400M-Series-D-Quadruples-Valuation-to-$4.4B-as-Photonics-Leader-for-Next-Gen-AI-Data-Centers",
+      "title": "Source from dossier sweep — businesswire.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 35,
+      "url": "https://www.businesswire.com/news/home/20250310333743/en/Celestial-AI-Secures-$250-Million-Funding-to-Revolutionize-AI-Infrastructure-with-Its-Photonic-Fabric",
+      "title": "Source from dossier sweep — businesswire.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 36,
+      "url": "https://www.businesswire.com/news/home/20261014617850/en/Salience-Labs-Secures-$125-Million-in-Series-B-Funding-to-Scale-Photonic-Networking-Chips-for-AI-Datacenter-Infrastructure",
+      "title": "Source from dossier sweep — businesswire.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 37,
+      "url": "https://chipfoundry.io/ip-catalog",
+      "title": "Source from dossier sweep — chipfoundry.io",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 38,
+      "url": "https://www.datacenterdynamics.com/en/news/black-semiconductor-raises-2746m-for-graphene-chips",
+      "title": "Source from dossier sweep — datacenterdynamics.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 39,
+      "url": "https://www.datacenterdynamics.com/en/news/optical-switching-startup-salience-labs-raises-125m-with-amd-and-intel-participating-in-round",
+      "title": "Source from dossier sweep — datacenterdynamics.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 40,
+      "url": "https://www.digikey.ie/en/products/detail/analog-devices-inc/ADALM2000/7019661",
+      "title": "Source from dossier sweep — digikey.ie",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 41,
+      "url": "https://en.wikipedia.org/wiki/LightOn",
+      "title": "Source from dossier sweep — en.wikipedia.org",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 42,
+      "url": "https://europractice-ic.com/schedules-prices-2026",
+      "title": "Source from dossier sweep — europractice-ic.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 43,
+      "url": "https://www.fiber-resources.com/FiberArray/457.html",
+      "title": "Source from dossier sweep — fiber-resources.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 44,
+      "url": "https://www.frenchtechjournal.com/lighton-ipo-tear-down-europe-genai",
+      "title": "Source from dossier sweep — frenchtechjournal.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 45,
+      "url": "https://github.com/XHToken/Spark-X2.6",
+      "title": "Source from dossier sweep — github.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 46,
+      "url": "https://www.globenewswire.com/news-release/2026/04/28/3282858/0/en/lumai-launches-the-world-s-first-optical-computing-system-for-real-time-billion-parameter-llm-inference.html",
+      "title": "Source from dossier sweep — globenewswire.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 47,
+      "url": "https://www.ihp-microelectronics.com/services/research-and-prototyping-service/mpw-prototyping-service/low-cost-open-source-mpw-access-1",
+      "title": "Source from dossier sweep — ihp-microelectronics.com",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "Customers who choose to release their designs under the Apache License 2.0 can benefit from our lowest-cost MPW offering",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://www.ihp-microelectronics.com/services/research-services/mpw-prototyping-service",
+      "title": "Source from dossier sweep — ihp-microelectronics.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 49,
+      "url": "https://interestingengineering.com/innovation/worlds-first-optical-computing-system-ai",
+      "title": "Source from dossier sweep — interestingengineering.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 50,
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.73.58",
+      "title": "Source from dossier sweep — journals.aps.org",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 51,
+      "url": "https://knowm.ai/blog/chip-companies-von-neumann-bottleneck",
+      "title": "Source from dossier sweep — knowm.ai",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 52,
+      "url": "https://www.nature.com/articles/s41586-020-03063-0",
+      "title": "Source from dossier sweep — nature.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 53,
+      "url": "https://www.nature.com/articles/s41586-020-03070-1",
+      "title": "Source from dossier sweep — nature.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 54,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10199927",
+      "title": "Source from dossier sweep — ncbi.nlm.nih.gov",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "compute density of 7.3 TOPS/mm2 (Tera-operations per second per mm2 chip area), a compute efficiency of 10.0 TOPS/W",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5547135",
+      "title": "Source from dossier sweep — ncbi.nlm.nih.gov",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "Incoming WDM signals are weighted by reconfigurable, continuous-valued filters called photonic weight banks and then summed by total power detection.",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "url": "https://ollama.com/SparkLLM/Spark-X2.5-1.7B",
+      "title": "Source from dossier sweep — ollama.com",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "combines one full-attention layer with three sliding-window attention layers",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "url": "https://ollama.com/SparkLLM/Spark-X2.6-1.7B",
+      "title": "Source from dossier sweep — ollama.com",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "1.8GB · 1M context window · Text",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "url": "https://optics.org/news/photonic-computing-startup-lumai-lands-10m",
+      "title": "Source from dossier sweep — optics.org",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 59,
+      "url": "https://optlasers.com/tec-controllers",
+      "title": "Source from dossier sweep — optlasers.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 60,
+      "url": "https://www.ossila.com/collections/probe-station",
+      "title": "Source from dossier sweep — ossila.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 61,
+      "url": "https://qant.com/news/q-ant-unveils-npu-gen-2-plus-photonic-fourier-transforms-power-large-language-model",
+      "title": "Source from dossier sweep — qant.com",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "in a single pass of interfering light",
+          "added": "2026-11-27"
+        },
+        {
+          "text": "APIs for C and Python, example applications, documentation, and a CPU-based simulation environment",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "url": "https://qant.com/whitepaper",
+      "title": "Source from dossier sweep — qant.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 63,
+      "url": "https://qant.com/wp-content/uploads/2026/11/20261116_Whitepaper-Computing-Attention-with-Light.pdf",
+      "title": "Source from dossier sweep — qant.com",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "A 1B-parameter, 36-layer model runs on an AMD Instinct™ MI210, while the DFTs of the Fourier attention layer run in optics",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "url": "https://rootaccessguy.com/2026/11/qant-photonic-coprocessor-ai-inference.html",
+      "title": "Source from dossier sweep — rootaccessguy.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 65,
+      "url": "https://www.theregister.com/software/2026/05/03/inference-is-giving-ai-chip-startups-a-2nd-chance-to-shine/5229422",
+      "title": "Source from dossier sweep — theregister.com",
+      "accessed": "2026-11-27",
+      "quotes": [
+        {
+          "text": "still in its infancy",
+          "added": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "url": "https://www.thorlabs.com/item/FPC562",
+      "title": "Source from dossier sweep — thorlabs.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 67,
+      "url": "https://www.thorlabs.com/item/tlx1",
+      "title": "Source from dossier sweep — thorlabs.com",
+      "accessed": "2026-11-27"
+    },
+    {
+      "id": 68,
+      "url": "https://tinytapeout.com/faq",
+      "title": "Source from dossier sweep — tinytapeout.com",
+      "accessed": "2026-11-27"
+    }
+  ]
+}

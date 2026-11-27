@@ -1,0 +1,120 @@
+https://beamq.com/1550nm-dfb-laser-c-259_263.html
+
+[![(image for) Shop](https://beamq.com/includes/templates/template_default/images/logo.gif)](https://beamq.com/)
+
+#### Categories
+
+[Blue Laser Pointers](https://beamq.com/blue-laser-pointers-c-197.html) [Green Laser Pointers](https://beamq.com/green-laser-pointers-c-198.html) [Infrared Laser Pointers](https://beamq.com/infrared-laser-pointers-c-201.html) [Laser Dazzlers](https://beamq.com/laser-dazzlers-c-73.html) [Solid State Laser->](https://beamq.com/solid-state-laser-c-694.html) [Acousto Optic->](https://beamq.com/acousto-optic-c-288.html) [DFB Laser->](https://beamq.com/dfb-laser-c-259.html) [\|\_ Tunable Diode Laser](https://beamq.com/tunable-diode-laser-c-259_649.html) [\|\_ 760nm DFB Laser](https://beamq.com/760nm-dfb-laser-c-259_719.html) [\|\_ 780nm DFB Laser](https://beamq.com/780nm-dfb-laser-c-259_348.html) [\|\_ 808nm 850nm DFB Laser](https://beamq.com/808nm-850nm-dfb-laser-c-259_326.html) [\|\_ 915nm DFB Laser](https://beamq.com/915nm-dfb-laser-c-259_673.html) [\|\_ 980nm DFB Laser](https://beamq.com/980nm-dfb-laser-c-259_648.html) [\|\_ Laser Chips Housing Shell](https://beamq.com/laser-chips-housing-shell-c-259_711.html) [\|\_ 1064nm DFB Laser](https://beamq.com/1064nm-dfb-laser-c-259_695.html) [\|\_ 1270nm 1273nm 1278nm 1290nm](https://beamq.com/1270nm-1273nm-1278nm-1290nm-c-259_689.html) [\|\_ 1310nm DFB laser](https://beamq.com/1310nm-dfb-laser-c-259_261.html) [\|\_ 1392nm DFB Laser](https://beamq.com/1392nm-dfb-laser-c-259_325.html) [\|\_ 1490nm DFB laser](https://beamq.com/1490nm-dfb-laser-c-259_324.html) [\|\_ 1531nm DFB Laser](https://beamq.com/1531nm-dfb-laser-c-259_747.html) [\|\_ 1550nm DFB laser](https://beamq.com/1550nm-dfb-laser-c-259_263.html) [\|\_ 1590nm DFB Laser](https://beamq.com/1590nm-dfb-laser-c-259_670.html) [\|\_ 1610nm DFB Pigtail](https://beamq.com/1610nm-dfb-pigtail-c-259_664.html) [\|\_ 1653nm DFB Laser](https://beamq.com/1653nm-dfb-laser-c-259_672.html) [\|\_ 2000nm DFB Laser](https://beamq.com/2000nm-dfb-laser-c-259_349.html) [\|\_ 3000nm DFB Laser](https://beamq.com/3000nm-dfb-laser-c-259_671.html) [\|\_ 14-Pin Butterfly DFB](https://beamq.com/14pin-butterfly-dfb-c-259_260.html) [\|\_ 2-Pin DFB Laser](https://beamq.com/2pin-dfb-laser-c-259_262.html) [\|\_ DFB laser driver](https://beamq.com/dfb-laser-driver-c-259_408.html) [\|\_ Fiber Laser Butterfly](https://beamq.com/fiber-laser-butterfly-c-259_62.html) [\|\_ BOSA TOSA ROSA Laser](https://beamq.com/bosa-tosa-rosa-laser-c-259_700.html) [DPSS Solid State Laser->](https://beamq.com/dpss-solid-state-laser-c-66.html) [Laser Beam Modules->](https://beamq.com/laser-beam-modules-c-56.html) [Laser Diodes Brands->](https://beamq.com/laser-diodes-brands-c-297.html) [Laser Diodes Optical->](https://beamq.com/laser-diodes-optical-c-57.html) [Laser Diodes Stack->](https://beamq.com/laser-diodes-stack-c-329.html) [Tunable Diode Laser->](https://beamq.com/tunable-diode-laser-c-725.html) [AOM modulator->](https://beamq.com/aom-modulator-c-192.html) [Laser Applications->](https://beamq.com/laser-applications-c-389.html) [Laser Dazzler Defense->](https://beamq.com/laser-dazzler-defense-c-313.html) [Laser Optics->](https://beamq.com/laser-optics-c-72.html)
+
+#### Search
+
+Search
+
+[Advanced Search](https://beamq.com/index.php?main_page=search)
+
+#### Information
+
+[About Us](https://beamq.com/index.php?main_page=about_us) [Shipping & Returns](https://beamq.com/shippinginfo.html) [Privacy Notice](https://beamq.com/privacy.html) [Conditions of Use](https://beamq.com/conditions.html) [Contact Us](https://beamq.com/contact_us.html) [Order Status](https://beamq.com/index.php?main_page=order_status) [Site Map](https://beamq.com/site_map.html)
+
+1. [Home](https://beamq.com/)
+2.  :: [DFB Laser](https://beamq.com/dfb-laser-c-259.html)
+3.  :: 1550nm DFB laser
+
+# 1550nm DFB laser
+
+1550nm Lasers emit laser light in the short-wave infrared (SWIR) or the near-infrared (NIR) range for the SLEDs. These Lasers are grouped together around a center wavelength of 1550nm . The 1550nm Distributed Feedback Fiber-Coupled Laser Diodes DFB Laser provide up to 10mW (CW) output power.
+
+1550 nm is the ideal wavelength of choice due to its eye safe nature at high power. These high power lasers give users higher fidelity, longer distances and more acurate results than any other option.
+
+The main difference between FP and DFB lasers is the spectrum width. The spectrum width of 1550nm DFB laser is generally narrow, and it is a single longitudinal mode with distributed negative feedback. The 1550nm FP laser has a relatively wide spectrum and is a multi-longitudinal mode laser. Communications are conducted at wavelengths of 850 nm, 1300 nm, and 1550 nm, none of which are visible.
+
+Laser pulses of sufficient power at 1550 nm can damage the cornea and lens, but the thresholds are higher than for the retina at shorter wavelengths because the cornea and lens are less sensitive than the retina and the light is not focused within the eye as it is on the retina.
+
+1550nm Laser (also represented as 1.55um Laser) is one of three optical windows in optical fiber. These optical windows whose centers are at the wavelengths 850nm, 1300nm and 1550nm are where the optical fiber is most transparent, and thus most efficient for transmission.
+
+Add Selected to Cart
+
+Displaying **1** to **10** (of **14** Products)
+
+| Product Image | [Product Name-](https://beamq.com/1550nm-dfb-laser-c-259_263.html?page=1&sort=2a "Sort products descendingly by Product Name") | [Price](https://beamq.com/1550nm-dfb-laser-c-259_263.html?page=1&sort=3a "Sort products ascendingly by Price") |
+| --- | --- | --- |
+| [![(image for) 1550nm 40mW DFB 14PIN Fiber Coupled Butterfly Laser Diode](https://beamq.com/images/1550nm%2040mW%20DFB%2014PIN%20%20Fiber%20Coupled%20Butterfly%20Laser%20Diode%20.jpg)](https://beamq.com/1550nm-40mw-dfb-14pin-fiber-coupled-butterfly-laser-diode-p-3090.html "1550nm 40mW DFB 14PIN  Fiber Coupled Butterfly Laser Diode") | ##### [1550nm 40mW DFB 14PIN Fiber Coupled Butterfly Laser Diode](https://beamq.com/1550nm-40mw-dfb-14pin-fiber-coupled-butterfly-laser-diode-p-3090.html)<br>1550nm 40mW DFB 14PIN  Fiber Coupled Butterfly Laser Diode 1550nm DFB Fiber Coupled Butterfly Laser Diode is mainly used as the optical signal... | $1,190.00<br> [... more info](https://beamq.com/1550nm-40mw-dfb-14pin-fiber-coupled-butterfly-laser-diode-p-3090.html) |
+| [![(image for) 1550nm 20mW DFB 14PIN Fiber Coupled Butterfly Laser Diode](https://beamq.com/images/1550nm%2020mW%20DFB%2014PIN%20%20Fiber%20Coupled%20Butterfly%20Laser%20Diode%20.jpg)](https://beamq.com/1550nm-20mw-dfb-14pin-fiber-coupled-butterfly-laser-diode-p-3089.html "1550nm 20mW DFB 14PIN  Fiber Coupled Butterfly Laser Diode") | ##### [1550nm 20mW DFB 14PIN Fiber Coupled Butterfly Laser Diode](https://beamq.com/1550nm-20mw-dfb-14pin-fiber-coupled-butterfly-laser-diode-p-3089.html)<br>1550nm 20mW DFB 14PIN  Fiber Coupled Butterfly Laser Diode 1550nm DFB Fiber Coupled Butterfly Laser Diode is mainly used as the optical signal... | $390.00<br> [... more info](https://beamq.com/1550nm-20mw-dfb-14pin-fiber-coupled-butterfly-laser-diode-p-3089.html) |
+| [![(image for) 1550nm 1525nm-1585nm Super-Luminescent Light Emitting Diode SLED Wide Optical Bandwidth](https://beamq.com/images/1550nm%201525nm-1585nm%20Super-Luminescent%20Light%20Emitting%20Diode%20SLED%20Wide%20Optical%20Bandwidth.jpg)](https://beamq.com/1550nm-1525nm1585nm-superluminescent-light-emitting-diode-sled-wide-optical-bandwidth-p-2886.html "1550nm 1525nm-1585nm Super-Luminescent Light Emitting Diode SLED Wide Optical Bandwidth") | ##### [1550nm 1525nm-1585nm Super-Luminescent Light Emitting Diode SLED Wide Optical Bandwidth](https://beamq.com/1550nm-1525nm1585nm-superluminescent-light-emitting-diode-sled-wide-optical-bandwidth-p-2886.html)<br>1550nm 1525nm-1585nm Super-Luminescent Light Emitting Diode SLED Wide Optical Bandwidth Download the datasheet PDF Key Features Wide Optical... | $870.00<br>Add: |
+| [![(image for) 1550nm DFB Laser Chip with Butterfly Package Standard ITU Grid Wavelengths](https://beamq.com/images/1550nm%20DFB%20Laser%20Chip%20with%20Butterfly%20Package%20Standard%20ITU%20Grid%20Wavelengths.png)](https://beamq.com/1550nm-dfb-laser-chip-with-butterfly-package-standard-itu-grid-wavelengths-p-2862.html "1550nm DFB Laser Chip with Butterfly Package Standard ITU Grid Wavelengths") | ##### [1550nm DFB Laser Chip with Butterfly Package Standard ITU Grid Wavelengths](https://beamq.com/1550nm-dfb-laser-chip-with-butterfly-package-standard-itu-grid-wavelengths-p-2862.html)<br>1550nm DFB Laser Chip with Butterfly Package Standard ITU Grid Wavelengths 1550nm DFB laser Modules is a Dense Wavelength-Division Multiplexing... | $780.00<br>Add: |
+| [![(image for) 1512nm DFB Laser Diode TO-CAN TEC Thermistor Collimating Lens](https://beamq.com/images/1392nm%20DFB%20Laser%20Diode%20TO-CAN.png)](https://beamq.com/1512nm-dfb-laser-diode-tocan-tec-thermistor-collimating-lens-p-2834.html "1512nm DFB Laser Diode TO-CAN TEC Thermistor Collimating Lens") | ##### [1512nm DFB Laser Diode TO-CAN TEC Thermistor Collimating Lens](https://beamq.com/1512nm-dfb-laser-diode-tocan-tec-thermistor-collimating-lens-p-2834.html)<br>DFB Laser Diode TO-CAN TEC and thermistor inside collimating lens Stable 1512nm wavelength and high power output. Please contact us for details... | $690.00<br>Add: |
+| [![(image for) 1531nm DFB Laser Diode TO-CAN TEC Thermistor Collimating Lens](https://beamq.com/images/DFB%20Laser%20Diode%20TO-CAN%20TEC%20Thermistor%20Collimating%20Lens%20Stable%201273nm.png)](https://beamq.com/1531nm-dfb-laser-diode-tocan-tec-thermistor-collimating-lens-p-2835.html "1531nm DFB Laser Diode TO-CAN TEC Thermistor Collimating Lens") | ##### [1531nm DFB Laser Diode TO-CAN TEC Thermistor Collimating Lens](https://beamq.com/1531nm-dfb-laser-diode-tocan-tec-thermistor-collimating-lens-p-2835.html)<br>DFB Laser Diode TO-CAN TEC and thermistor inside collimating lens Stable 1531nm wavelength and high power output. Please contact us for details... | $790.00<br>Add: |
+| [![(image for) 1542nm DFB Diode Laser 14 pin Butterfly Package floating FC-APC without Isolator Linewidth](https://beamq.com/images/1542nm%20DFB%20Diode%20Laser%2014%20pin%20Butterfly%20Package.jpg)](https://beamq.com/1542nm-dfb-diode-laser-14-pin-butterfly-package-floating-fcapc-without-isolator-linewidth-p-2762.html "1542nm DFB Diode Laser 14 pin Butterfly Package floating FC-APC without Isolator Linewidth") | ##### [1542nm DFB Diode Laser 14 pin Butterfly Package floating FC-APC without Isolator Linewidth](https://beamq.com/1542nm-dfb-diode-laser-14-pin-butterfly-package-floating-fcapc-without-isolator-linewidth-p-2762.html)<br>1542nm DFB Diode Laser 14 pin Butterfly Package floating FC-APC without Isolator Linewidth < 10MHz DFB laser diode with 14-pins Butterfly package The... | $1,580.00<br>Add: |
+| [![(image for) 1550nm 10mW ORTEL DFB laser 1751A F285486](https://beamq.com/images/1550nm%2010mW%20ORTEL%20DFB%20laser%201751A%20F285486.jpg)](https://beamq.com/1550nm-10mw-ortel-dfb-laser-1751a-f285486-p-1919.html "1550nm 10mW ORTEL DFB laser 1751A F285486") | ##### [1550nm 10mW ORTEL DFB laser 1751A F285486](https://beamq.com/1550nm-10mw-ortel-dfb-laser-1751a-f285486-p-1919.html)<br>1550nm 10mW ORTEL DFB laser 1751A F285486 G1751-040-0010 1751A-2788SC10 | $799.00<br>Add: |
+| [![(image for) 1550nm 1551nm DFB laser diode fiber output power 4mW](https://beamq.com/images/1550nm%201551nm%20DFB%20laser%20diode%20fiber%20output%20power%204mW.jpg)](https://beamq.com/1550nm-1551nm-dfb-laser-diode-fiber-output-power-4mw-p-1921.html "1550nm 1551nm DFB laser diode fiber output power 4mW") | ##### [1550nm 1551nm DFB laser diode fiber output power 4mW](https://beamq.com/1550nm-1551nm-dfb-laser-diode-fiber-output-power-4mw-p-1921.html)<br>1550nm 1551nm DFB laser diode fiber output power 4mW Certification: CE Origin:  CN(Origin) Model Number: LSFLD15505NF Wavelength: 1550nm Laser... | $59.00<br>Add: |
+| [![(image for) 1550nm DFB Laser Electro-absorption Modulator EAM EML diode 10mW 10G](https://beamq.com/images/5%201550nm%20DFB%20Laser%20Electro-absorption.png)](https://beamq.com/1550nm-dfb-laser-electroabsorption-modulator-eam-eml-diode-10mw-10g-p-2640.html "1550nm DFB Laser Electro-absorption Modulator EAM EML diode 10mW 10G") | ##### [1550nm DFB Laser Electro-absorption Modulator EAM EML diode 10mW 10G](https://beamq.com/1550nm-dfb-laser-electroabsorption-modulator-eam-eml-diode-10mw-10g-p-2640.html)<br>The 1550nm 10mW 10G DFB Electro-absorption Modulator Laser EAM EML laser diode integrated with DFB laser diode for 10G bit/s optical transmission,... | $690.00<br> [... more info](https://beamq.com/1550nm-dfb-laser-electroabsorption-modulator-eam-eml-diode-10mw-10g-p-2640.html) |
+
+Displaying **1** to **10** (of **14** Products)
+
+### New Products For November - DFB Laser
+
+[![(image for) 1542nm DFB Diode Laser 14 pin Butterfly Package floating FC-APC without Isolator Linewidth](https://beamq.com/images/1542nm%20DFB%20Diode%20Laser%2014%20pin%20Butterfly%20Package.jpg)](https://beamq.com/1542nm-dfb-diode-laser-14-pin-butterfly-package-floating-fcapc-without-isolator-linewidth-p-2762.html "1542nm DFB Diode Laser 14 pin Butterfly Package floating FC-APC without Isolator Linewidth")
+
+[1542nm DFB Diode Laser 14 pin Butterfly Package floating FC-APC without Isolator Linewidth](https://beamq.com/1542nm-dfb-diode-laser-14-pin-butterfly-package-floating-fcapc-without-isolator-linewidth-p-2762.html)
+
+$1,580.00
+
+[![(image for) 1512nm DFB Laser Diode TO-CAN TEC Thermistor Collimating Lens](https://beamq.com/images/1392nm%20DFB%20Laser%20Diode%20TO-CAN.png)](https://beamq.com/1512nm-dfb-laser-diode-tocan-tec-thermistor-collimating-lens-p-2834.html "1512nm DFB Laser Diode TO-CAN TEC Thermistor Collimating Lens")
+
+[1512nm DFB Laser Diode TO-CAN TEC Thermistor Collimating Lens](https://beamq.com/1512nm-dfb-laser-diode-tocan-tec-thermistor-collimating-lens-p-2834.html)
+
+$690.00
+
+[![(image for) 1550nm DFB Laser Electro-absorption Modulator EAM EML diode 10mW 10G](https://beamq.com/images/5%201550nm%20DFB%20Laser%20Electro-absorption.png)](https://beamq.com/1550nm-dfb-laser-electroabsorption-modulator-eam-eml-diode-10mw-10g-p-2640.html "1550nm DFB Laser Electro-absorption Modulator EAM EML diode 10mW 10G")
+
+[1550nm DFB Laser Electro-absorption Modulator EAM EML diode 10mW 10G](https://beamq.com/1550nm-dfb-laser-electroabsorption-modulator-eam-eml-diode-10mw-10g-p-2640.html)
+
+$690.00
+
+[![(image for) DFB Laser Diode 1532.68nm Wavelength Stable TO-CAN TEC Thermistor Collimating Lens](https://beamq.com/images/DFB%20Laser%20Diode%20TO-CAN%20TEC%20Thermistor%20Collimating%20Lens%20Stable%201273nm.png)](https://beamq.com/dfb-laser-diode-153268nm-wavelength-stable-tocan-tec-thermistor-collimating-lens-p-2836.html "DFB Laser Diode  1532.68nm Wavelength Stable TO-CAN TEC Thermistor Collimating Lens")
+
+[DFB Laser Diode 1532.68nm Wavelength Stable TO-CAN TEC Thermistor Collimating Lens](https://beamq.com/dfb-laser-diode-153268nm-wavelength-stable-tocan-tec-thermistor-collimating-lens-p-2836.html)
+
+$790.00
+
+[![(image for) 1550nm 1551nm DFB laser diode fiber output power 4mW](https://beamq.com/images/1550nm%201551nm%20DFB%20laser%20diode%20fiber%20output%20power%204mW.jpg)](https://beamq.com/1550nm-1551nm-dfb-laser-diode-fiber-output-power-4mw-p-1921.html "1550nm 1551nm DFB laser diode fiber output power 4mW")
+
+[1550nm 1551nm DFB laser diode fiber output power 4mW](https://beamq.com/1550nm-1551nm-dfb-laser-diode-fiber-output-power-4mw-p-1921.html)
+
+$59.00
+
+[![(image for) 1550nm DFB laser photodiode coaxial pigtail](https://beamq.com/images/1310nm%20DFB%20laser%20photodiode%20coaxial%20pigtail%20FC.jpg)](https://beamq.com/1550nm-dfb-laser-photodiode-coaxial-pigtail-p-1914.html "1550nm DFB laser photodiode coaxial pigtail")
+
+[1550nm DFB laser photodiode coaxial pigtail](https://beamq.com/1550nm-dfb-laser-photodiode-coaxial-pigtail-p-1914.html)
+
+$98.00
+
+[![(image for) 1550nm 10mW ORTEL DFB laser 1751A F285486](https://beamq.com/images/1550nm%2010mW%20ORTEL%20DFB%20laser%201751A%20F285486.jpg)](https://beamq.com/1550nm-10mw-ortel-dfb-laser-1751a-f285486-p-1919.html "1550nm 10mW ORTEL DFB laser 1751A F285486")
+
+[1550nm 10mW ORTEL DFB laser 1751A F285486](https://beamq.com/1550nm-10mw-ortel-dfb-laser-1751a-f285486-p-1919.html)
+
+$799.00
+
+[![(image for) 1531nm DFB Laser Diode TO-CAN TEC Thermistor Collimating Lens](https://beamq.com/images/DFB%20Laser%20Diode%20TO-CAN%20TEC%20Thermistor%20Collimating%20Lens%20Stable%201273nm.png)](https://beamq.com/1531nm-dfb-laser-diode-tocan-tec-thermistor-collimating-lens-p-2835.html "1531nm DFB Laser Diode TO-CAN TEC Thermistor Collimating Lens")
+
+[1531nm DFB Laser Diode TO-CAN TEC Thermistor Collimating Lens](https://beamq.com/1531nm-dfb-laser-diode-tocan-tec-thermistor-collimating-lens-p-2835.html)
+
+$790.00
+
+[![(image for) Tunable Laser SM Fiber C-Band 1530nm-1565nm TEC Thermistor Inside 10-40nm Tuning Range](https://beamq.com/images/Tunable%20Laser%20SM%20Fiber%20C-Band%201530nm-1565nm%20TEC%20Thermistor%20Inside%2010-40nm%20Tuning%20Range.png)](https://beamq.com/tunable-laser-sm-fiber-cband-1530nm1565nm-tec-thermistor-inside-1040nm-tuning-range-p-2857.html "Tunable Laser SM Fiber C-Band 1530nm-1565nm TEC Thermistor Inside 10-40nm Tuning Range")
+
+[Tunable Laser SM Fiber C-Band 1530nm-1565nm TEC Thermistor Inside 10-40nm Tuning Range](https://beamq.com/tunable-laser-sm-fiber-cband-1530nm1565nm-tec-thermistor-inside-1040nm-tuning-range-p-2857.html)
+
+$960.00
+
+- [Laser Video](https://www.youtube.com/user/BeamqVideo/videos)
+- [DFB Laser](https://beamq.com/dfb-laser-ezp-350.html?chapter=3)
+- [Reviews](https://beamq.com/reviews.html)
+- [Laser Solution](https://beamq.com/laser-solution-ezp-4.html?chapter=4)
+- [Laser Diodes](https://beamq.com/laser-diodes-ezp-273.html?chapter=20)
+- [Solid State Laser](https://beamq.com/solid-state-laser-ezp-348.html?chapter=5)
+- [Self Defense](https://beamq.com/self-defense-ezp-205.html?chapter=10)
+- [Laser Chip Bare DIE](https://beamq.com/laser-chip-bare-die-ezp-370.html?chapter=7)
+- [Acousto Optic Modulators](https://beamq.com/acousto-optic-modulators-ezp-379.html?chapter=9)
+
+[Back to top](https://beamq.com/# "Back to top")

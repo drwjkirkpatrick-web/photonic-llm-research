@@ -1,0 +1,119 @@
+https://www.businesswire.com/news/home/20241016498931/en/Lightmatter-Raises-$400M-Series-D-Quadruples-Valuation-to-$4.4B-as-Photonics-Leader-for-Next-Gen-AI-Data-Centers
+
+Oct 16, 2024 9:00 AM Eastern Daylight Time
+
+# **Lightmatter Raises $400M Series D; Quadruples Valuation to $4.4B as Photonics Leader for Next-Gen AI Data Centers**
+
+Share
+
+* * *
+
+_Amid unprecedented demand for extreme-scale data centers, Lightmatter prepares for next phase of growth_
+
+MOUNTAIN VIEW, Calif.--( [BUSINESS WIRE](https://www.businesswire.com/))-- [Lightmatter](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Flightmatter.co%2F&esheet=54136465&newsitemid=20241016498931&lan=en-US&anchor=Lightmatter&index=1&md5=67c03185311924ef3b0e7bfa07722fcf), the leader in photonic supercomputing, announced today it has raised a $400 million Series D, valuing the company at $4.4 billion and bringing the total capital raised to date to $850 million. The round was led by new investors advised by T. Rowe Price Associates, Inc. with participation from existing investors, including Fidelity Management & Research Company and GV (Google Ventures). With this financing, Lightmatter will ready [Passage](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Flightmatter.co%2Fproducts%2Fpassage%2F&esheet=54136465&newsitemid=20241016498931&lan=en-US&anchor=Passage&index=2&md5=dbda0aa3658de661d7eb3e34acc90e4a) ™ for mass deployment in partner data centers, enabling the scaling required for sustained AI innovation.
+
+“We’re not just advancing AI infrastructure—we’re reinventing it,” said Lightmatter co-founder and CEO Nick Harris. “With Passage, the world’s fastest photonic engine, we’re setting a new standard for performance and breaking through the barriers that limit AI computing. This funding accelerates our ability to scale, delivering the supercomputers of tomorrow today.”
+
+**The Next Frontier in Computing Infrastructure**
+
+As frontier AI models expand and training clusters surpass 100,000 XPUs, traditional electronic interconnects are becoming a critical bottleneck. These interconnects can’t keep pace with the growing need for high-bandwidth, low-latency data movement, which is crucial for scaling AI workloads. Lightmatter’s Passage technology addresses this challenge by leveraging 3D-stacked photonics chips to move data. This breakthrough dramatically increases AI cluster bandwidth and performance, while reducing power consumption. Passage, the first photonic engine to deliver IO in 3D, frees XPU shoreline to support more memory, addressing another critical bottleneck for scaling AI performance. By transforming data movement across AI clusters, Lightmatter enables systems to scale efficiently, unlocking new levels of performance and preparing computing infrastructure for the demands of next-generation AI models.
+
+“Lightmatter has the technology, leadership, and team to bring the industry the future of computing through photonics,” said Tony Wang, portfolio manager of the T. Rowe Price Science & Technology Fund. “The demand for AI supercomputers that will power the next wave of frontier AI models is strong and growing. We’re pleased to back Lightmatter on their mission to help power AI infrastructure.”
+
+“AI is evolving faster than anyone could have predicted, pushing the limits of data center technology,” said Erik Nordlander, General Partner at GV. “Photonics isn’t just a breakthrough; it’s the future of million-xPU data centers for AI. We’ve proudly supported Lightmatter since the beginning, and after six years, our belief in their vision has only grown stronger. Lightmatter is the definitive leader in data center photonics, and we’re excited to stand behind them as they unlock the next era of AI innovation and scale.”
+
+**Lightmatter Accelerates Expansive Growth in Line with AI Market Needs**
+
+Lightmatter’s Series D fundraise comes on the heels of the [appointment of Simona Jankowski](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fwww.businesswire.com%2Fnews%2Fhome%2F20240701912425%2Fen%2FLightmatter-Announces-NVIDIA-Executive-Simona-Jankowski-as-Chief-Financial-Officer&esheet=54136465&newsitemid=20241016498931&lan=en-US&anchor=appointment+of+Simona+Jankowski&index=3&md5=4b8e1f27d24e498f00f1a484746e2b49) as Lightmatter’s Chief Financial Officer, the [appointment of Richard Beyer and Robin Washington to its Board of Directors](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fwww.businesswire.com%2Fnews%2Fhome%2F20240709361609%2Fen%2FLightmatter-Appoints-Richard-Beyer-and-Robin-Washington-to-its-Board-of-Directors&esheet=54136465&newsitemid=20241016498931&lan=en-US&anchor=appointment+of+Richard+Beyer+and+Robin+Washington+to+its+Board+of+Directors&index=4&md5=6d4f937fcdb8f72e9572e44e57461d3d), and incredible customer traction. Since the company’s last funding announcement in December 2023, Lightmatter expanded its footprint with an office in Toronto and continues to grow its team.
+
+**About Lightmatter**
+
+Lightmatter is leading the revolution in AI data center infrastructure and enabling the next giant leaps in human progress. The company invented the world's first 3D-stacked photonics engine, Passage, capable of connecting thousands to millions of processors at the speed of light in extreme-scale data centers for the most advanced AI and HPC workloads.
+
+## Contacts
+
+**Media Contact:**
+
+John O’Brien
+
+[lightmatter@sbscomms.com](mailto:lightmatter@sbscomms.com)
+
+Industry:
+
+- [Technology](https://www.businesswire.com/newsroom?industry=1000178)
+- [Semiconductor](https://www.businesswire.com/newsroom?industry=1050095)
+- [Engineering](https://www.businesswire.com/newsroom?industry=1000066)
+- [Manufacturing](https://www.businesswire.com/newsroom?industry=1000107)
+- [Software](https://www.businesswire.com/newsroom?industry=1000169)
+- [Internet](https://www.businesswire.com/newsroom?industry=1000098)
+- [Hardware](https://www.businesswire.com/newsroom?industry=1000087)
+- [Data Management](https://www.businesswire.com/newsroom?industry=1000056)
+- [Artificial Intelligence](https://www.businesswire.com/newsroom?industry=1778623)
+
+[![Lightmatter Logo](https://mms.businesswire.com/media/20241016498931/en/2273413/4/LM_Logo_Black.jpg)](https://lightmatter.co/)
+
+### Lightmatter
+
+* * *
+
+Release Versions
+
+[English](https://www.businesswire.com/news/home/20241016498931/en/Lightmatter-Raises-%24400M-Series-D-Quadruples-Valuation-to-%244.4B-as-Photonics-Leader-for-Next-Gen-AI-Data-Centers)
+
+* * *
+
+### Contacts
+
+**Media Contact:**
+
+John O’Brien
+
+[lightmatter@sbscomms.com](mailto:lightmatter@sbscomms.com)
+
+More News From Lightmatter
+
+Get RSS Feed
+
+[**Industry Leaders Formally Launch CPO System Architecture Initiative Within the Open Compute Project**](https://www.businesswire.com/news/home/20260813392064/en/Industry-Leaders-Formally-Launch-CPO-System-Architecture-Initiative-Within-the-Open-Compute-Project)
+
+MOUNTAIN VIEW, Calif.--( [BUSINESS WIRE](https://www.businesswire.com/))--Lightmatter today announced the launch of the Open Silicon Photonics for AI Systems initiative as an official workstream within the Open Compute Project (OCP), in collaboration with an expanded coalition that now includes nine new and 10 founding member companies, including Celestica, Dell Technologies, Flex, Foxconn Interconnect Technology, Global Unichip Corporation, Hyve Solutions, Keysight, Lightmatter, Qualcomm, Quanta Cloud Technology and others. Th...
+
+![LM_Logo_Black.jpg](https://mms.businesswire.com/media/20260813392064/en/2875625/21/LM_Logo_Black.jpg)
+
+[**Lightmatter Joins NVIDIA NVLink Fusion and Powers Next-Generation AI Infrastructure with Photonic Interconnects**](https://www.businesswire.com/news/home/20260602479000/en/Lightmatter-Joins-NVIDIA-NVLink-Fusion-and-Powers-Next-Generation-AI-Infrastructure-with-Photonic-Interconnects)
+
+TAIPEI, Taiwan--( [BUSINESS WIRE](https://www.businesswire.com/))--Lightmatter, the leader in photonic (super)computing, today announced it has joined the NVIDIA NVLink Fusion ecosystem to accelerate the deployment of high-performance optical connectivity for AI infrastructure. Through this collaboration, Lightmatter will deliver Co-Packaged Optics (CPO) and Near-Packaged Optics (NPO) products that are compatible with NVIDIA’s optical and SerDes technologies. By adapting Lightmatter’s bi-directional optical link architecture fo...
+
+![LM_Logo_Black.jpg](https://mms.businesswire.com/media/20260602479000/en/2822176/21/LM_Logo_Black.jpg)
+
+[**Lightmatter Unveils Guide DR: Industry First Liquid-Cooled Laser NIC that Quadruples Rack Density**](https://www.businesswire.com/news/home/20260521715044/en/Lightmatter-Unveils-Guide-DR-Industry-First-Liquid-Cooled-Laser-NIC-that-Quadruples-Rack-Density)
+
+MOUNTAIN VIEW, Calif.--( [BUSINESS WIRE](https://www.businesswire.com/))--Lightmatter, the leader in photonic (super)computing, today announced Guide® DR, a high-density laser in an innovative Laser Network Interface Card (“LNIC”) form factor built to OCP NIC 3.0 dimensions. The Guide DR LNIC is a modular, high-density laser array that enables approximately four times the rack density of conventional External Laser Small Form Factor Pluggables (ELSFPs). By relocating the light source from the faceplate into the chassis, the Gui...
+
+![LM_Logo_Black.jpg](https://mms.businesswire.com/media/20260521715044/en/2812655/21/LM_Logo_Black.jpg)
+
+[Back to Newsroom](https://www.businesswire.com/newsroom)
+
+[![Lightmatter Logo](https://mms.businesswire.com/media/20241016498931/en/2273413/4/LM_Logo_Black.jpg)](https://lightmatter.co/)
+
+### Lightmatter
+
+* * *
+
+Release Versions
+
+[English](https://www.businesswire.com/news/home/20241016498931/en/Lightmatter-Raises-%24400M-Series-D-Quadruples-Valuation-to-%244.4B-as-Photonics-Leader-for-Next-Gen-AI-Data-Centers)
+
+* * *
+
+### Contacts
+
+**Media Contact:**
+
+John O’Brien
+
+[lightmatter@sbscomms.com](mailto:lightmatter@sbscomms.com)
+
+## Wish your news had this kind of reach?
+
+[Sign Up](https://www.businesswire.com/sign-up/account) [Learn About Business Wire](https://www.businesswire.com/why-business-wire)

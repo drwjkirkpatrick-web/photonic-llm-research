@@ -1,0 +1,308 @@
+https://chipfoundry.io/ip-catalog
+
+36Commercial IP blocks
+
+6Licensing categories
+
+130nmSkyWater process node
+
+UnlimitedInstances per licence
+
+Why this portfolio
+
+## Commercial silicon IP, now available on chipIgnite
+
+Analog, mixed-signal and system-infrastructure cores — the class of IP that is normally the hardest part of a custom mixed-signal design to source, and the most expensive to build from scratch. Licensed as add-ons to a chipIgnite engagement and enabled in your design environment for the licensed project.
+
+#### Proven in volume, not prototyped
+
+Each block was designed into commercial mixed-signal microcontroller products and built in volume on this process node. None of it was authored for this catalog or lifted from a test chip.
+
+#### Characterized, not estimated
+
+Every macro carries production characterization data across process corners, so timing and electrical behavior are measured quantities — not simulation results.
+
+#### Field history behind it
+
+These blocks have spent years in shipping products, where marginal behavior and integration problems surface in ways pre-silicon verification does not reach.
+
+#### Frozen, not evolving
+
+The designs are fixed production assets. No roadmap churn beneath you, and no risk of being the first customer to exercise a corner of the design.
+
+Where IP comes from
+
+## Commercial IP and the rest of the marketplace
+
+chipIgnite designs draw on IP from three sources. They differ in what you receive and what you may do with it — and they mix freely within one design. All of it is listed in the [ChipFoundry marketplace](https://platform.chipfoundry.io/marketplace).
+
+| Source | What it is | What you receive | Fee basis |
+| --- | --- | --- | --- |
+| Commercial IPThis catalog | Commercially developed analog, mixed-signal and infrastructure macros with a volume production history. | Black-box views only | Per-project fee, category tiers |
+| Open-source IP | Digital and analog blocks published openly — peripherals, small memories, oscillators, converters, comparators and regulators. | Source you can read, modify and redistribute | FreePermissive open-source license |
+| Third-party IP | Blocks offered through the marketplace by other vendors. | Varies by vendor | Per vendor terms |
+
+**The three sources overlap by function.** Open-source oscillators, converters, comparators and regulators are available alongside the blocks listed here — Commercial IP does not replace the open-source catalog. What separates them is provenance and delivery, not what the block does.
+
+**On identifiers.** All ChipFoundry IP shares the `CF_` prefix regardless of how it is licensed. The prefix identifies the publisher, not the license terms or the delivered form — the [marketplace listing](https://platform.chipfoundry.io/marketplace) for each block states which of the three sources above it belongs to.
+
+Catalog
+
+## IP catalog
+
+The fee shown against each block is its individual license fee. See the licensing model below for how individual and group fees interact.
+
+### Category 1 · Precision Data Conversion & Input
+
+Converters, comparators and input buffers for the measurement path.
+
+Tier T1 · Group license$42,900
+
+| IP block | Description | Individual |
+| --- | --- | --- |
+| Delta-Sigma Modulator ADCCF\_ADC\_DSM20 | Delta-sigma modulator ADC, configurable 12-to-20-bit resolution. Oversampling architecture for high-resolution, low-bandwidth measurement.**Applications** · Precision sensing, weigh scales, thermocouple and bridge front-ends | $30,800 |
+| 12-bit SAR ADCCF\_ADC\_SAR12 | 12-bit successive-approximation ADC optimized for fast general-purpose conversion with low per-sample energy.**Applications** · Multi-channel scanning, control loops, general data acquisition | $33,900 |
+| Continuous-Time ComparatorCF\_CMP\_CT | Continuous-time comparator providing hardware-speed threshold detection independent of the CPU or conversion pipeline.**Applications** · Fault and over-current trip, zero-cross detect, wake-on-threshold | $18,500 |
+| High-Z Input BufferCF\_BUF\_HIZ | High input-impedance differential input buffer that minimizes loading on the signal source ahead of the converter.**Applications** · High-impedance sensors, pH and electrochemical probes, piezo inputs | $18,500 |
+
+### Category 2 · Signal Conditioning, Conversion & Routing
+
+Amplification, filtering, DAC output, clock synthesis and channel routing.
+
+Tier T2 · Group license$21,500
+
+| IP block | Description | Individual |
+| --- | --- | --- |
+| 8-bit Voltage/Current DACCF\_DAC\_VI8 | 8-bit digital-to-analog converter with both voltage and current output modes.**Applications** · Programmable references, bias generation, actuator drive | $12,400 |
+| 100 MHz System PLLCF\_PLL\_100M | Phase-locked loop generating a 100 MHz system clock from a 12 MHz input reference.**Applications** · Core clock synthesis, high-speed peripheral and serial timing | $12,400 |
+| M0 Subsystem PLLCF\_PLL\_M0 | Clock-multiplying PLL for the embedded M0 subsystem.**Applications** · M0 core and bus clock generation | $10,800 |
+| Class AB AmplifierCF\_AMP\_AB | Class AB amplifier suitable for general signal conditioning and as a programmable-gain front-end stage.**Applications** · Sensor gain stages, buffering, anti-alias driving | $12,400 |
+| Switched-Capacitor Filter/GainCF\_SCAP\_MF | Multi-function switched-capacitor block configurable as a filter, integrator or gain stage.**Applications** · Analog filtering, charge integration, correlated double sampling | $12,400 |
+| 7-bit DAC & LCD BiasCF\_DAC\_LCD7 | 500 kHz 7-bit DAC with additional LCD bias output taps; usable as a general reference DAC or as a display bias generator.**Applications** · Segment LCD bias, adjustable reference rails | $12,400 |
+| Analog Multiplexer ToolkitCF\_AMUX | Analog switch and multiplexer toolkit for configurable signal routing across multiple input channels.**Applications** · Multi-channel front-ends, self-test and calibration paths | $12,400 |
+
+### Category 3 · References, Regulation, Clocking & ROM
+
+Bias, supply, timing and fixed code storage.
+
+Tier T3 · Group license$14,300
+
+| IP block | Description | Individual |
+| --- | --- | --- |
+| Bandgap ReferenceCF\_BGR | Voltage and current bandgap reference providing temperature-stable bias to the surrounding analog blocks.**Applications** · Master reference for ADC, DAC, LDO and oscillator blocks | $7,700 |
+| 1.8 V LDO RegulatorCF\_LDO\_1V8 | Low-dropout regulator generating a 1.8 V core supply from a 5 V input rail.**Applications** · On-chip core supply, isolated analog rail generation | $7,700 |
+| Synchronous ROMCF\_ROM\_SYNC | Synchronous ROM macro family in 4K, 8K and 32K configurations.**Applications** · Boot code, lookup tables, fixed coefficient storage | $6,200 |
+| Analog Output BufferCF\_BUF\_OUT | Analog output buffer capable of driving external loads directly from a DAC output.**Applications** · Off-chip drive, cable and load buffering | $7,700 |
+| Voltage MonitorCF\_VMON | Voltage monitor providing brown-out detection and power-good signaling.**Applications** · Supply supervision, reset qualification, safety interlocks | $6,200 |
+| 32 kHz RTC OscillatorCF\_OSC\_RTC32K | 32 kHz real-time-clock oscillator for timestamping and sleep scheduling.**Applications** · RTC, event logging, low-power wake timing | $7,700 |
+| Crystal Oscillator InterfaceCF\_XOSC | Crystal oscillator interface supporting an external crystal for precision frequency accuracy.**Applications** · Communications timing, metrology, precision timebase | $6,200 |
+| M0 Oscillator APBCF\_OSC\_M0\_APB | Internal oscillator for the embedded M0 subsystem, with an APB register interface.**Applications** · M0-based subsystems, self-contained clocking | $6,200 |
+
+### Category 4 · System Infrastructure
+
+Startup, telemetry, on-chip power conversion and system timing.
+
+Tier T4 · Group license$8,600
+
+| IP block | Description | Individual |
+| --- | --- | --- |
+| POR & Initialization SequencerCF\_POR\_SEQ | Power-on-reset and initialization sequencer that brings the die up in a defined order.**Applications** · Reset generation, trim and startup sequencing | $4,700 |
+| On-Die Temperature SensorCF\_TSENS | On-die temperature sensor with an integrated ADC.**Applications** · Thermal protection, reference compensation, die telemetry | $4,700 |
+| 24 MHz RC OscillatorCF\_OSC\_RC24M | Internal main RC oscillator, 24 MHz saw-tooth, requiring no external crystal.**Applications** · Default system clock, crystal-less designs | $6,200 |
+| Low-Speed OscillatorCF\_OSC\_LS | Low-speed oscillator, selectable 100 kHz / 32 kHz / 1 kHz.**Applications** · Watchdog, sleep timers, RTC backup | $4,700 |
+| Boost DC-DC ConverterCF\_DCDC\_BOOST | On-chip boost DC-DC converter stepping 3.3 V up to 5 V and above.**Applications** · Solenoid and motor drive, charge pumps, sensor excitation | $4,700 |
+| Dual-Port RAMCF\_DPRAM | Dual-port memory supporting simultaneous read and write access from two masters.**Applications** · DMA buffers, inter-processor mailboxes, line buffers | $6,200 |
+| 5-Tap Clock Delay LineCF\_CLK\_DLY5 | Multi-tap clock delay line with five outputs for timing calibration.**Applications** · Clock deskew, timing trim, sampling-phase adjustment | $6,200 |
+
+### Category 5 · Compact Support Blocks
+
+Small-footprint reference, memory and clocking utility cells.
+
+Tier T5 · Group license$4,300
+
+| IP block | Description | Individual |
+| --- | --- | --- |
+| Precision Reference BufferCF\_REFBUF | 1 V / 1.2 V precision reference buffer that drives converter reference inputs.**Applications** · ADC and DAC reference drive, reference distribution | $3,100 |
+| Low-Noise Power SystemCF\_LNPWR | Low-noise power system providing an isolated analog supply.**Applications** · Clean rails for ADC, PLL and other noise-sensitive blocks | $1,600 |
+| 16×16 Register FileCF\_RF\_16X16 | 16 × 16 register-file RAM (256 bits) for fast scratch storage.**Applications** · Scratch pad, small FIFO, mailbox | $3,100 |
+| M0 Low-Speed OscillatorCF\_OSC\_LS\_M0 | Low-speed oscillator for the embedded M0 subsystem; watchdog and RTC compatible.**Applications** · M0 subsystem watchdog and sleep clocking | $3,100 |
+| M0 Crystal OscillatorCF\_XOSC\_M0 | Crystal oscillator for the embedded M0 subsystem.**Applications** · M0 subsystem precision clocking | $3,100 |
+| M0 ROM MacroCF\_ROM\_M0 | ROM macro for the embedded M0 subsystem with an M0 bus interface.**Applications** · M0 boot ROM, fixed firmware images | $1,600 |
+
+### Category 6 · Single-Port SRAM Macros
+
+Compiled single-port synchronous SRAM. One flat project fee covers all four capacities, in any combination, with unlimited instances — evaluated separately from Categories 1 to 5.
+
+Tier T6 · Flat project fee$2,500
+
+| IP block | Description | Individual |
+| --- | --- | --- |
+| 4 KB Single-Port SRAMCF\_SRAM\_1024x32 | 4 KB single-port synchronous SRAM macro (1024 words × 32 bits).**Applications** · Scratch buffers, stacks, small working memory | — |
+| 16 KB Single-Port SRAMCF\_SRAM\_4096x32 | 16 KB single-port synchronous SRAM macro (4096 words × 32 bits).**Applications** · Protocol stacks, line buffers, data logging | — |
+| 32 KB Single-Port SRAMCF\_SRAM\_8192x32 | 32 KB single-port synchronous SRAM macro (8192 words × 32 bits).**Applications** · Application working memory, sensor capture buffers | — |
+| 64 KB Single-Port SRAMCF\_SRAM\_16384x32 | 64 KB single-port synchronous SRAM macro (16384 words × 32 bits).**Applications** · Large working sets, frame and feature buffers | — |
+
+Licensing model
+
+## You pay for variety, never for instances
+
+Pricing is driven by the diversity of unique blocks you select within a category. Three cases cover every selection.
+
+1
+
+#### Single unique block
+
+You take one block from a category (or one block from each of several categories).
+
+→ The individual license fee for that block.
+
+2
+
+#### Multiple unique blocks
+
+You take two or more different blocks from the same category.
+
+→ Their individual fees added together, or the category group fee — whichever is lower.
+
+3
+
+#### Repeated instances
+
+You instantiate the same licensed block many times in one design.
+
+→ Nothing further. Instancing is unlimited.
+
+**The group fee is an option, not a requirement.** Taking it unlocks every other block in that category at no further cost, which is worth considering even when the individual fees are close — depending on the category, it generally becomes the cheaper option at two or three blocks. Categories are evaluated independently, so a design might pay individual fees in one and the group fee in another. Only Commercial IP counts toward these categories; open-source and third-party blocks are licensed on their own terms.
+
+| Tier | Category | Blocks | Individual license (per block) | Group license (whole category) |
+| --- | --- | --- | --- | --- |
+| T1 | Precision Data Conversion & Input | 5 | $18,500 – $37,000 | $42,900 |
+| T2 | Signal Conditioning, Conversion & Routing | 7 | $10,800 – $12,400 | $21,500 |
+| T3 | References, Regulation, Clocking & ROM | 8 | $6,200 – $7,700 | $14,300 |
+| T4 | System Infrastructure | 7 | $4,700 – $6,200 | $8,600 |
+| T5 | Compact Support Blocks | 6 | $1,600 – $3,100 | $4,300 |
+| T6 | Single-Port SRAM Macros | 4 | Flat project fee | $2,500 |
+
+**Pricing notes.** All figures are in USD, per-project license fees for a single chipIgnite design. Fees cover the design license only and are additional to chipIgnite shuttle, mask and assembly charges. Volume production terms — including any production NRE and running royalty that apply once a product passes prototype volumes — are quoted separately.
+
+**Commercial terms.** Licensing and fabrication are governed by the [chipIgnite Commercial Terms](https://chipfoundry.io/commercial-terms), which you accept when placing an order or making a reservation. No separate agreement is executed for IP add-ons. Preliminary: block availability, delivered views and license fees may change without notice.
+
+Deliverables & integration
+
+## What you receive
+
+Every block is delivered as a hard macro — already physically implemented, verified and characterized. You integrate against abstract views rather than source, and every title ships the same view set, prepared to a common standard, so integration effort does not vary from block to block.
+
+| View class | Typical delivered views |
+| --- | --- |
+| Blackbox view | LEF abstract carrying pin locations, layer blockages and macro boundary, plus a blackbox Verilog module for synthesis, place-and-route and connectivity checking. |
+| Timing model | Liberty (.lib) timing and power models characterized across the SkyWater 130nm process, voltage and temperature corners, for static timing analysis. |
+| Behavioral model | Verilog or Verilog-AMS behavioral models for full-chip functional simulation, including real-number models where analog behavior must be observed at the top level. |
+| Documentation | Integration guide, pin list, electrical specification and operating conditions for the macro. |
+
+**Source views are not part of the license grant.** Schematics, transistor-level netlists, RTL and full layout are not released. Macro layout is merged during final assembly and is not delivered to the licensee.
+
+**Fabrication route.** Licensed IP may be used and fabricated only through ChipFoundry, under ChipFoundry’s engagement with SkyWater Technology Foundry, Inc. ChipFoundry merges the licensed IP into the final GDS and verifies it before delivery to the foundry. You do not receive GDS for licensed IP and cannot submit it for manufacture independently or at another foundry.
+
+Availability & onboarding
+
+## Selecting add-ons for a chipIgnite run
+
+Blocks are being onboarded into the design environment in stages. Each title passes the same release process before publication, so a released block carries the full view set above rather than whatever happened to survive from its original development.
+
+1
+
+#### Identify the function
+
+Locate candidate blocks in the catalog for the functions your design needs.
+
+2
+
+#### Compare individual vs. group
+
+Add up the individual fees per category and compare against that category’s group fee.
+
+3
+
+#### Confirm release status
+
+Ask your chipIgnite contact to confirm the status of each candidate, and register interest in any title not yet onboarded. Onboarding is demand-led, and that request is the signal used to schedule the work.
+
+4
+
+#### Lock it into your quotation
+
+Confirm the block list and resulting fees. Licensed blocks are then enabled in your design environment for that project.
+
+**Portfolio scope.** This catalog covers analog, mixed-signal, clocking, power, SRAM and small-memory IP. Requirements outside this scope should be raised separately with your chipIgnite contact — they may be handled under a different licensing and delivery model.
+
+Also available · Free
+
+## Open-source digital IP
+
+Pre-verified digital logic and memory blocks you can drop straight into your User Project Area with a Wishbone connection to the Caravel harness.
+
+| IP block | Description | Price |
+| --- | --- | --- |
+| DFFRAM512B, 1KB, 2KB | Register-based memory (D-flip-flop RAM) options providing fast, low-latency temporary storage. | Free |
+| 32-bit Timer/PWMCF\_TMR32 | 32-bit timer and pulse-width modulation generator for timing control, interrupt generation and driving external devices. | Free |
+| UARTCF\_UART | Universal asynchronous receiver/transmitter with programmable baud rate and FIFOs for reliable serial communication. | Free |
+| I2S ReceiverCF\_I2S | Inter-IC Sound receiver block with a FIFO for connecting to and processing digital audio data streams. | Free |
+| I2C Master ControllerCF\_I2C | I²C master controller with APB/WB interface for serial communication with low-speed peripherals. | Free |
+| AES AcceleratorEF\_AES | Hardware acceleration for the symmetric block cipher AES (128/256-bit keys). | Free |
+| SHA-256 AcceleratorEF\_SHA256 | Hardware implementation of the SHA-256 cryptographic hash function. | Free |
+| eFPGAEF\_eFPGA | Embedded FPGA fabric for reconfigurable custom logic. | Free |
+| PSRAM ControllerEF\_PSRAM\_CTRL\_V2 | Controller for Quad I/O SPI PSRAM. | Free |
+| GPIO PeripheralCF\_GPIO | Peripheral module for managing and interfacing with Caravel’s configurable I/O pads. Necessary for connecting your custom logic to the chip’s pins. | Free |
+| Quad SPI Flash ControllerCF\_QSPI\_XIP\_CTRL | QSPI execute-in-place flash controller with a parameterized direct-mapped cache for high-throughput off-chip data storage access. | Free |
+| Quad SPI Flash WriterEF\_QSPI\_FLASH\_WRITER | Peripheral for programming Quad SPI flash memory. | Free |
+| Clock & Reset ManagerEF\_CLK\_RST\_V2 | Digital clock and reset manager featuring on-chip crystal oscillator control. | Free |
+
+Also available · Third-party
+
+## Additional analog & mixed-signal IP
+
+Blocks offered through the marketplace by other vendors, licensed on their own terms.
+
+| IP block | Description | Price |
+| --- | --- | --- |
+| Non-Volatile MemoryNeuromorphic\_X1 | 32×32 1T1R non-volatile ReRAM for low-power neuromorphic and edge-AI applications. | $5,500 |
+
+## Add Commercial IP to your chipIgnite run
+
+Tell us which functions your design needs and we will confirm availability, licensing and fees for your project.
+
+[Request a quotation](https://platform.chipfoundry.io/request-quote) [Browse the marketplace](https://platform.chipfoundry.io/marketplace)
+
+Cookie Settings
+
+This website uses cookies
+
+Settings
+
+Reject AllAccept All
+
+## Cookie Settings
+
+We use cookies to improve user experience. Choose what cookie categories you allow us to use. You can read more
+about our Cookie Policy by clicking on Cookie Policy below.
+
+Essential (required)
+
+These cookies enable strictly necessary cookies for security, language support and verification of identity.
+These cookies can’t be disabled.
+
+Functionality
+
+These cookies collect data to remember choices users make to improve and give a better
+user experience. Disabling can cause some parts of the site to not work properly.
+
+Performance & Analytics
+
+These cookies help us to understand how visitors interact with our website, help us measure and analyze traffic to improve our service.
+
+Targeting & Advertising
+
+These cookies help us to better deliver marketing content and customized ads.
+
+[View Cookie Policy](https://chipfoundry.io/privacy) Save

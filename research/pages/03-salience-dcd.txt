@@ -1,0 +1,139 @@
+https://www.datacenterdynamics.com/en/news/optical-switching-startup-salience-labs-raises-125m-with-amd-and-intel-participating-in-round/
+
+[Stream Now: DCD Broadcast - NTT Global Data Centers Facility Tour](https://www.datacenterdynamics.com/en/dcd-broadcasts/stream-now/)
+
+# Optical switching startup Salience Labs raises $125m with AMD and Intel participating in round
+
+Series B raise will support continued development and deployment of optical circuit switching technology
+
+October 16, 2026By[Charlotte Trueman](https://www.datacenterdynamics.com/en/profile/Charlotte-Trueman/)[Have your say](https://www.datacenterdynamics.com/en/news/optical-switching-startup-salience-labs-raises-125m-with-amd-and-intel-participating-in-round/#comments)
+
+[Facebook](https://www.datacenterdynamics.com/#facebook) [Twitter](https://www.datacenterdynamics.com/#twitter) [LinkedIn](https://www.datacenterdynamics.com/#linkedin) [Reddit](https://www.datacenterdynamics.com/#reddit) [Email](https://www.datacenterdynamics.com/#email) [Share](https://www.addtoany.com/share#url=https%3A%2F%2Fwww.datacenterdynamics.com%2Fen%2Fnews%2Foptical-switching-startup-salience-labs-raises-125m-with-amd-and-intel-participating-in-round%2F&title=Optical%20switching%20startup%20Salience%20Labs%20raises%20%24125m%20with%20AMD%20and%20Intel%20participating%20in%20round%20-%20DCD) [![Preferred source](https://www.datacenterdynamics.com/static/img/google_preferred_source.172e670ec003.png)](https://google.com/preferences/source?q=datacenterdynamics.com)
+
+Salience Labs has raised $125 million in a Series B funding round to support the development of photonic chips for AI data center connectivity.
+
+The round was led by Bullhound Capital and saw participation from AMD Ventures and Intel Capital, in addition to SBI Group, Hudson River Trading, and British Business Bank.
+
+![Salience Labs logo](https://media.datacenterdynamics.com/media/images/1791543365529.width-358.jpg)
+
+– Ben Wodecki/SDxCentral
+
+Existing [investors](https://www.datacenterdynamics.com/en/news/salience-labs-raises-30m-for-ai-data-center-optical-switch/), including Applied Ventures LLC, Oxford Science Enterprises, Cambridge Innovation Capital, and Silicon Catalyst Ventures, also participated in the Series B raise.
+
+In a statement, Salience Labs said the funding would allow it to accelerate the deployment of its optical circuit switching (OCS) technology, scale its volume manufacturing operations and expand its US presence in Silicon Valley.
+
+Founded in 2021, the Oxford, UK-based company focuses on the development of photonic solutions to support AI data center connectivity. Salience Labs debuted its all-optical 32-port switch in March 2026 and, in September, unveiled the 64-port version, an industry first for silicon photonics OCS technology.
+
+Looking ahead, the startup is hoping to scale its technology even further and ultimately offer 128- and 256-port configurations.
+
+Earlier this month, _DCD’s_ sister publication _SDxCentral_ visited Salience’s facility in Oxfordshire ahead of the company’s formal announcement of its raise.
+
+Speaking to the publication, Salience Labs’ co-founder and CEO, Vaysh Kewada, said: “There is a fundamental network limitation on the size of the scale-up domain. This is partly what is driving that deployment of optical connectivity, and at the same time, customers really need to get a good bang for the buck out of this expensive capex. What matters is utilization and latency.”
+
+“When you look at optical switch companies, yes, there's a growing number, but if you look at who has actually shown silicon, working silicon, it becomes a dwindling number and a handful, especially for a market that large. And this is where we're playing in a very interesting space.”
+
+_You can read about the visit and the full interview with Kewada_ [_here_](https://www.sdxcentral.com/news/amd-intel-back-optical-upstart-pushing-for-denser-photonics-inside-ai-racks/) _._
+
+Stay ahead of the latest investment & markets channel trends. Subscribe to DCD.
+
+[Create an Account to Subscribe Now](https://www.datacenterdynamics.com/en/create-account/)
+
+## More in Investment / M&A / Financing
+
+- ![European Union flag at European Commission Headquarters](https://media.datacenterdynamics.com/media/images/GettyImages-853752742.2e16d0ba.fill-280x185.jpg)
+
+10 Nov 2026
+
+
+
+
+
+
+
+# [EU AI gigafactories scheme asks applicants to resubmit funding bids for 'technical reasons'](https://www.datacenterdynamics.com/en/news/eu-ai-gigfactories-scheme-asks-applicants-to-resubmit-funding-bids-for-technical-reasons/)
+
+- ![Microsoft logo](https://media.datacenterdynamics.com/media/images/MicrosoftLogo.2e16d0ba.fill-280x185.jpg)
+
+04 Sep 2026
+
+
+
+
+
+
+
+# [Microsoft reveals Azure earnings for the first time, adjusts financial reporting practices](https://www.datacenterdynamics.com/en/news/microsoft-reveals-azure-earnings-for-the-first-time-adjusts-financial-reporting-practices/)
+
+- ![T&O_ Europe](https://media.datacenterdynamics.com/media/images/TO__Europe.2e16d0ba.fill-280x185.png)
+
+
+
+
+
+# Episode    [2027 Trends and Outlooks: Europe](https://www.datacenterdynamics.com/en/dcd-broadcasts/data-center-investment-markets/trends-outlooks/2027-trends-and-outlooks-europe/)
+
+
+## More in Networking
+
+- ![NOKIA pg 1_page-0001](https://media.datacenterdynamics.com/media/images/NOKIA_pg_1_page-0001.height-150.jpg)
+
+
+
+
+
+# [Redefining reliability in modern data center networking](https://www.datacenterdynamics.com/en/whitepapers/redefining-reliability-in-modern-data-center-networking/)
+
+- ![Samsung](https://media.datacenterdynamics.com/media/images/5d7d18f1-c620-492c-9344-88c9efc652_VtAvTip.2e16d0ba.fill-280x185.jpg)
+
+24 Sep 2026
+
+
+
+
+
+
+
+# [Samsung to fuel Korean robot ambitions as exclusive AI network provider](https://www.datacenterdynamics.com/en/news/samsung-to-fuel-korean-robot-ambitions-as-exclusive-ai-network-provider/)
+
+- ![Tim Haverkate, Lightpath](https://media.datacenterdynamics.com/media/images/headshot_upscaled_original_3200x32.8d51755f.fill-280x185.png)
+
+
+
+
+
+# [Power builds the campus, but fiber decides whether anyone moves in](https://www.datacenterdynamics.com/en/opinions/power-builds-the-campus-but-fiber-decides-whether-anyone-moves-in/)
+
+
+[Facebook](https://www.datacenterdynamics.com/#facebook) [Twitter](https://www.datacenterdynamics.com/#twitter) [LinkedIn](https://www.datacenterdynamics.com/#linkedin) [Reddit](https://www.datacenterdynamics.com/#reddit) [Email](https://www.datacenterdynamics.com/#email) [Share](https://www.addtoany.com/share#url=https%3A%2F%2Fwww.datacenterdynamics.com%2Fen%2Fnews%2Foptical-switching-startup-salience-labs-raises-125m-with-amd-and-intel-participating-in-round%2F&title=Optical%20switching%20startup%20Salience%20Labs%20raises%20%24125m%20with%20AMD%20and%20Intel%20participating%20in%20round%20-%20DCD) [![Preferred source](https://www.datacenterdynamics.com/static/img/google_preferred_source.172e670ec003.png)](https://google.com/preferences/source?q=datacenterdynamics.com)
+
+### Tags
+
+- [AMD](https://www.datacenterdynamics.com/en/tags/amd/)
+- [AMD Ventures](https://www.datacenterdynamics.com/en/tags/amd-ventures/)
+- [British Business Bank](https://www.datacenterdynamics.com/en/tags/british-business-bank/)
+- [Bullhound Capital](https://www.datacenterdynamics.com/en/tags/bullhound-capital/)
+- [Hudson River Trading](https://www.datacenterdynamics.com/en/tags/hudson-river-trading/)
+- [Intel](https://www.datacenterdynamics.com/en/tags/intel_1/)
+- [Intel Capital](https://www.datacenterdynamics.com/en/tags/intel-capital/)
+- [Optical Switches](https://www.datacenterdynamics.com/en/tags/optical-switches/)
+- [Oxford](https://www.datacenterdynamics.com/en/tags/oxford/)
+- [SBI Group](https://www.datacenterdynamics.com/en/tags/sbi-group/)
+- [Salience Labs](https://www.datacenterdynamics.com/en/tags/salience-labs/)
+- [UK](https://www.datacenterdynamics.com/en/tags/uk/)
+- [Vaysh Kewada](https://www.datacenterdynamics.com/en/tags/vaysh-kewada/)
+
+## Comments
+
+Copy link
+
+✓
+
+Thanks for sharing!
+
+Find any service
+
+[AddToAny](https://www.addtoany.com/ "Share Buttons")
+
+[More…](https://www.datacenterdynamics.com/en/news/optical-switching-startup-salience-labs-raises-125m-with-amd-and-intel-participating-in-round/#addtoany "Show all")
+
+A2A

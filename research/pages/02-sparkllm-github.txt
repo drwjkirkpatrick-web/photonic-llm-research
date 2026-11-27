@@ -1,0 +1,239 @@
+https://github.com/XHToken/Spark-X2.6
+
+[Skip to content](https://github.com/XHToken/Spark-X2.6#start-of-content)
+
+You signed in with another tab or window. [Reload](https://github.com/XHToken/Spark-X2.6) to refresh your session.You signed out in another tab or window. [Reload](https://github.com/XHToken/Spark-X2.6) to refresh your session.You switched accounts on another tab or window. [Reload](https://github.com/XHToken/Spark-X2.6) to refresh your session.Dismiss alert
+
+{{ message }}
+
+X2.6
+
+[**3** Branches](https://github.com/XHToken/Spark-X2.6/branches) [**0** Tags](https://github.com/XHToken/Spark-X2.6/tags)
+
+[Go to Branches page](https://github.com/XHToken/Spark-X2.6/branches)[Go to Tags page](https://github.com/XHToken/Spark-X2.6/tags)
+
+Go to file
+
+Code
+
+Open more actions menu
+
+## Latest commit
+
+[![FenjuFu](https://avatars.githubusercontent.com/u/92919259?v=4&size=40)](https://github.com/FenjuFu)[FenjuFu](https://github.com/XHToken/Spark-X2.6/commits?author=FenjuFu)
+
+[docs(faq): route maintained answers to the Wiki](https://github.com/XHToken/Spark-X2.6/commit/74b78d307f5f295666ffaa0dcc04fc558febadb7)
+
+Open commit details
+
+4 days agoNov 23, 2026
+
+[74b78d3](https://github.com/XHToken/Spark-X2.6/commit/74b78d307f5f295666ffaa0dcc04fc558febadb7) · 4 days agoNov 23, 2026
+
+## History
+
+[13 Commits](https://github.com/XHToken/Spark-X2.6/commits/X2.6/)
+
+Open commit details
+
+[View commit history for this file.](https://github.com/XHToken/Spark-X2.6/commits/X2.6/) 13 Commits
+
+## Folders and files
+
+| Name | Name | Last commit message | Last commit date |
+| --- | --- | --- | --- |
+| [assets](https://github.com/XHToken/Spark-X2.6/tree/X2.6/assets "assets") | [assets](https://github.com/XHToken/Spark-X2.6/tree/X2.6/assets "assets") | [Release Spark X2.6 1.7B](https://github.com/XHToken/Spark-X2.6/commit/27ef075943cd9af43c1d1138e2ee267f1a4f872c "Release Spark X2.6 1.7B  Signed-off-by: dongjiang1989 <dongjiang1989@126.com>") | last monthOct 28, 2026 |
+| [.gitignore](https://github.com/XHToken/Spark-X2.6/blob/X2.6/.gitignore ".gitignore") | [.gitignore](https://github.com/XHToken/Spark-X2.6/blob/X2.6/.gitignore ".gitignore") | [Initial commit for Spark-X2.5](https://github.com/XHToken/Spark-X2.6/commit/a7bc75173c714e2ad5cad0b5d083628461f18bff "Initial commit for Spark-X2.5") | 3 months agoAug 31, 2026 |
+| [CODE\_OF\_CONDUCT.md](https://github.com/XHToken/Spark-X2.6/blob/X2.6/CODE_OF_CONDUCT.md "CODE_OF_CONDUCT.md") | [CODE\_OF\_CONDUCT.md](https://github.com/XHToken/Spark-X2.6/blob/X2.6/CODE_OF_CONDUCT.md "CODE_OF_CONDUCT.md") | [Initial commit for Spark-X2.5](https://github.com/XHToken/Spark-X2.6/commit/a7bc75173c714e2ad5cad0b5d083628461f18bff "Initial commit for Spark-X2.5") | 3 months agoAug 31, 2026 |
+| [FAQ.md](https://github.com/XHToken/Spark-X2.6/blob/X2.6/FAQ.md "FAQ.md") | [FAQ.md](https://github.com/XHToken/Spark-X2.6/blob/X2.6/FAQ.md "FAQ.md") | [docs(faq): route maintained answers to the Wiki](https://github.com/XHToken/Spark-X2.6/commit/74b78d307f5f295666ffaa0dcc04fc558febadb7 "docs(faq): route maintained answers to the Wiki  Signed-off-by: FenjuFu <92919259+FenjuFu@users.noreply.github.com>") | 4 days agoNov 23, 2026 |
+| [LICENSE](https://github.com/XHToken/Spark-X2.6/blob/X2.6/LICENSE "LICENSE") | [LICENSE](https://github.com/XHToken/Spark-X2.6/blob/X2.6/LICENSE "LICENSE") | [Initial commit for Spark-X2.5](https://github.com/XHToken/Spark-X2.6/commit/a7bc75173c714e2ad5cad0b5d083628461f18bff "Initial commit for Spark-X2.5") | 3 months agoAug 31, 2026 |
+| [README.md](https://github.com/XHToken/Spark-X2.6/blob/X2.6/README.md "README.md") | [README.md](https://github.com/XHToken/Spark-X2.6/blob/X2.6/README.md "README.md") | [docs(faq): route maintained answers to the Wiki](https://github.com/XHToken/Spark-X2.6/commit/74b78d307f5f295666ffaa0dcc04fc558febadb7 "docs(faq): route maintained answers to the Wiki  Signed-off-by: FenjuFu <92919259+FenjuFu@users.noreply.github.com>") | 4 days agoNov 23, 2026 |
+| [SECURITY.md](https://github.com/XHToken/Spark-X2.6/blob/X2.6/SECURITY.md "SECURITY.md") | [SECURITY.md](https://github.com/XHToken/Spark-X2.6/blob/X2.6/SECURITY.md "SECURITY.md") | [Initial commit for Spark-X2.5](https://github.com/XHToken/Spark-X2.6/commit/a7bc75173c714e2ad5cad0b5d083628461f18bff "Initial commit for Spark-X2.5") | 3 months agoAug 31, 2026 |
+| View all files |
+
+## Repository files navigation
+
+[![](https://github.com/XHToken/Spark-X2.6/raw/X2.6/assets/xhtoken.png)](https://github.com/XHToken/Spark-X2.6/blob/X2.6/assets/xhtoken.png)
+
+# Spark-X2.6-4B & 1.7B: Advancing the Frontier of On-Device Agents for Real-World Tasks
+
+[Permalink: Spark-X2.6-4B & 1.7B: Advancing the Frontier of On-Device Agents for Real-World Tasks](https://github.com/XHToken/Spark-X2.6#spark-x26-4b--17b-advancing-the-frontier-of-on-device-agents-for-real-world-tasks)
+
+[![Slack](https://camo.githubusercontent.com/4923f29a6805f2c295dcd1d95c5dd02cd3f227b7d4f733239a5a816e0dffd031/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f536c61636b2d4a6f696e2d3441313534423f6c6f676f3d736c61636b266c6f676f436f6c6f723d7768697465)](https://join.slack.com/t/tokenspark/shared_invite/zt-432qf8l2f-5~dLyXv8uETr0P0UuC07nw)[![Discord](https://camo.githubusercontent.com/1027f6cb7b1e223b4cef17cc9d4e10c4177ab2cab61659babeb8d5429555820c/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f446973636f72642d4a6f696e2d3538363546323f6c6f676f3d646973636f7264266c6f676f436f6c6f723d7768697465)](https://discord.gg/kTDE2Hg8aw)[![YouTube](https://camo.githubusercontent.com/318fd0069b1cb1e32682206d24bb18dde488dbd48938afeee4159144f7fc2ba8/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f596f75547562652d5375627363726962652d4646303030303f6c6f676f3d796f7574756265266c6f676f436f6c6f723d7768697465)](https://www.youtube.com/@SparkLLM)[![dev.to](https://camo.githubusercontent.com/ab1ff91006b67bf6de02cc200989926aa9b1cd16b64be3979f1b7da0d42ba954/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6465762e746f2d466f6c6c6f772d3041304130413f6c6f676f3d646576646f74746f266c6f676f436f6c6f723d7768697465)](https://dev.to/sparkllm)[![Bluesky](https://camo.githubusercontent.com/7c4761e2bb74c6373a545d0c13d450217c9d4d8a8ab0f63ab3ac3d38d524e5d9/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f426c7565736b792d466f6c6c6f772d3032383546463f6c6f676f3d626c7565736b79266c6f676f436f6c6f723d7768697465)](https://bsky.app/profile/sparkllm.bsky.social)[![X](https://camo.githubusercontent.com/63259343eec4294b3bf898b844179e0ab25b1883ea39bc53fdbb758110812df7/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f582d466f6c6c6f772d3030303030303f6c6f676f3d78266c6f676f436f6c6f723d7768697465)](https://x.com/sparkllm)[![Zhihu](https://camo.githubusercontent.com/a4a86559f96db7de371bc4a20e888fe145ba12f82b716f097a2bcc1a7e9c9cbe/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5a686968752d466f6c6c6f772d3030383446463f6c6f676f3d7a68696875266c6f676f436f6c6f723d7768697465)](https://www.zhihu.com/people/zhiikz7qh7m)[![WeChat](https://camo.githubusercontent.com/9327bc543621dae9b0a73351a85a241d8addba802871910a4676a652c2ecd445/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5765436861742d4a6f696e2d3037433136303f6c6f676f3d776563686174266c6f676f436f6c6f723d7768697465)](https://github.com/XHToken/community/blob/main/docs/images/xhtoken-wechat.jpg)
+
+Welcome to the GitHub repository of Spark-X2.6 open model series. You can find official information about Spark-X2.6, and post your questions [here(Issues)](https://github.com/XHToken/Spark-X2.6/issues).
+
+[![](https://github.com/XHToken/Spark-X2.6/raw/X2.6/assets/benchmark_spark26_4b.svg)](https://github.com/XHToken/Spark-X2.6/blob/X2.6/assets/benchmark_spark26_4b.svg)
+
+## Frequently Asked Questions
+
+[Permalink: Frequently Asked Questions](https://github.com/XHToken/Spark-X2.6#frequently-asked-questions)
+
+See the [Spark-X2.6 FAQ / 常见问题](https://github.com/XHToken/Spark-X2.6/wiki/FAQ) for image-input support, local runtime choices, DSpark requirements and final-result validation.
+
+## Introduction
+
+[Permalink: Introduction](https://github.com/XHToken/Spark-X2.6#introduction)
+
+Building on the Spark-X2.5, we introduce **Spark-X2.6-4B&1.7B**, the latest generation of our compact, general-purpose language models for on-device deployment. Spark-X2.6 retains exactly the same architecture as Spark-X2.5, achieving its capability gains through improved post-training. It delivers substantial improvements in coding, agent, long-context, multilingual, reasoning, etc. These advances enable more capable and practical on-device AI for developers and users tackling real-world tasks.
+
+**Technical Highlights**:
+
+- **Stronger Coding, Agentic, and Long-Context Capabilities**: The models deliver substantial improvements in agentic workflows involving complex tool use, multi-step planning, and software engineering. They achieve state-of-the-art performance among similarly sized open-source models, matching or even surpassing models with approximately 9B parameters.
+- **Controllable Thinking Budget**: The models provide three configurable thinking levels—none, low, high—allowing applications to balance reasoning quality, latency, and inference cost dynamically.
+
+## Release
+
+[Permalink: Release](https://github.com/XHToken/Spark-X2.6#release)
+
+- \[2026/10/27\] 🚀 Global launch of the Spark-X2.6-1.7B.
+- \[2026/10/21\] 🚀 Global launch of the Spark-X2.6-4B on [Hugging Face](https://huggingface.co/collections/XHToken/spark-x26), [ModelScope](https://www.modelscope.cn/collections/XHToken/Spark-X26), [Ollama](https://ollama.com/SparkLLM).
+- \[2026/09/06\] 🤝 Added native model architecture support for Spark‑X2.5 & X2.6 (Spark2\_5ForCausalLM) in [llama.cpp](https://github.com/ggml-org/llama.cpp/releases/tag/b10829).
+- \[2026/09/01\] 🚀 Global launch of the Spark-X2.5 model series on [Hugging Face](https://huggingface.co/collections/XHToken/spark-x25), [ModelScope](https://www.modelscope.cn/collections/XHToken/Spark-X25), [Ollama](https://ollama.com/SparkLLM), [Modelers](https://modelers.cn/user/XHToken), and [SCNet](https://www.scnet.cn/ui/aihub/models/XHToken/Spark-X2.5-4B).
+
+## Model Downloads
+
+[Permalink: Model Downloads](https://github.com/XHToken/Spark-X2.6#model-downloads)
+
+Spark-X2.6-4B&1.7B is available on the following platforms. Choose the most suitable download source for your region and environment:
+
+| Platform | Download | Description |
+| --- | --- | --- |
+| Hugging Face | [Spark-X2.6 in Huggingface](https://huggingface.co/collections/XHToken/spark-x26) | Official Hugging Face model collection for Spark-X2.6 |
+| ModelScope | [Spark-X2.6 in ModelScope](https://www.modelscope.cn/collections/XHToken/Spark-X26) | Recommended download source for users in China |
+| Ollama | [Spark-X2.6 in Ollama](https://ollama.com/SparkLLM) | Download and run the model locally with Ollama |
+
+## Benchmarks
+
+[Permalink: Benchmarks](https://github.com/XHToken/Spark-X2.6#benchmarks)
+
+We evaluate our models and compare them with leading on-device models of similar size across a broad range of tasks, including agent, code, math, general and knowledge.
+
+### Spark-X2.6-4B
+
+[Permalink: Spark-X2.6-4B](https://github.com/XHToken/Spark-X2.6#spark-x26-4b)
+
+
+[... middle omitted — see footer ...]
+
+
+2. Run the model:
+
+
+```
+ollama run SparkLLM/Spark-X2.6-4B
+```
+
+### LM Studio
+
+[Permalink: LM Studio](https://github.com/XHToken/Spark-X2.6#lm-studio)
+
+1. Download and install LM Studio from [lmstudio.ai](https://lmstudio.ai/download) (0.4.0 or later).
+
+2. Search for "Spark-X2.6" in LM Studio and download the model.
+
+3. Load the model and start chatting.
+
+
+#### Run with the lms cli
+
+[Permalink: Run with the lms cli](https://github.com/XHToken/Spark-X2.6#run-with-the-lms-cli)
+
+```
+# List available models
+lms ls
+
+# Run chat with Spark-X2.6
+lms chat spark-x2.6
+```
+
+### Unsloth
+
+[Permalink: Unsloth](https://github.com/XHToken/Spark-X2.6#unsloth)
+
+[Download Unsloth Studio](https://unsloth.ai/)
+
+Note
+
+The latest Unsloth Studio supports native Spark-X2.6 GGUF inference.
+
+### Fine-Tuning
+
+[Permalink: Fine-Tuning](https://github.com/XHToken/Spark-X2.6#fine-tuning)
+
+We recommend using [Llama-Factory](https://github.com/XHToken/LlamaFactory) to fine-tune the model.
+
+## License
+
+[Permalink: License](https://github.com/XHToken/Spark-X2.6#license)
+
+The Spark-X2.6 model series is licensed under the [Apache 2.0 License](https://github.com/XHToken/Spark-X2.6/blob/X2.6/LICENSE).
+
+## Citation
+
+[Permalink: Citation](https://github.com/XHToken/Spark-X2.6#citation)
+
+If you find our work helpful, feel free to give us a cite.
+
+```
+@misc{sparkx2.6,
+    title  = {Spark-X2.6-4B&1.7B: Advancing the Frontier of On-Device Agents for Real-World Tasks},
+    author = {SparkLLM Team},
+    year   = {2026}
+}
+```
+
+## About
+
+Spark-x2.6 open model series. Pushing the Limits of Agentic Capabilities in On-Device Models
+
+[xhtoken.ai/](https://xhtoken.ai/)
+
+### Topics
+
+[agent](https://github.com/topics/agent) [ai](https://github.com/topics/ai) [ai-agent](https://github.com/topics/ai-agent) [ai-coding](https://github.com/topics/ai-coding) [ai-model](https://github.com/topics/ai-model) [huggingface](https://github.com/topics/huggingface) [llamacpp](https://github.com/topics/llamacpp) [llm](https://github.com/topics/llm) [llms](https://github.com/topics/llms) [mlx](https://github.com/topics/mlx) [mlx-lm](https://github.com/topics/mlx-lm) [modelscope](https://github.com/topics/modelscope) [ollama](https://github.com/topics/ollama) [sglang](https://github.com/topics/sglang) [spark](https://github.com/topics/spark) [sparkllm](https://github.com/topics/sparkllm) [transformer](https://github.com/topics/transformer) [vllm](https://github.com/topics/vllm)
+
+### Resources
+
+[Readme](https://github.com/XHToken/Spark-X2.6#readme-ov-file)
+
+[Apache-2.0 license](https://github.com/XHToken/Spark-X2.6#Apache-2.0-1-ov-file)
+
+### Code of conduct
+
+[Code of conduct](https://github.com/XHToken/Spark-X2.6#coc-ov-file)
+
+### Security policy
+
+[Security policy](https://github.com/XHToken/Spark-X2.6#security-ov-file)
+
+[Activity](https://github.com/XHToken/Spark-X2.6/activity)
+
+[Custom properties](https://github.com/XHToken/Spark-X2.6/custom-properties)
+
+### Stars
+
+**944** stars
+
+### Watchers
+
+**8** watching
+
+### Forks
+
+[**136** forks](https://github.com/XHToken/Spark-X2.6/forks)
+
+[Report repository](https://github.com/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2FXHToken%2FSpark-X2.6&report=XHToken+%28user%29)
+
+## [Contributors](https://github.com/XHToken/Spark-X2.6/graphs/contributors) 2 (2)
+
+- [![@dongjiang1989](https://avatars.githubusercontent.com/u/5010507?s=64&v=4)](https://github.com/dongjiang1989) [**dongjiang1989** dongjiang](https://github.com/dongjiang1989)
+- [![@FenjuFu](https://avatars.githubusercontent.com/u/92919259?s=64&v=4)](https://github.com/FenjuFu) [**FenjuFu** FenjuFu](https://github.com/FenjuFu)
+
+You can’t perform that action at this time.
+
+──────── [TRUNCATED] ────────
+Showing 11,156 chars (head) + 3,672 chars (tail) of 28,091 total clean characters.
+Full text saved to: /home/walker/.hermes/cache/web/github.com-79c8dad148.md
+To read the omitted middle: read_file path="/home/walker/.hermes/cache/web/github.com-79c8dad148.md" offset=114 limit=200  (the file is the complete page; raise/lower offset to page through it).
+─────────────────────────────

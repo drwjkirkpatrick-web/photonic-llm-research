@@ -1,0 +1,220 @@
+https://www.ihp-microelectronics.com/services/research-and-prototyping-service/mpw-prototyping-service/low-cost-open-source-mpw-access-1
+
+- [Schedule & Price List](https://www.ihp-microelectronics.com/services/research-and-prototyping-service/mpw-prototyping-service/schedule-price-list)
+- [Customer Access](https://dk.ihp-microelectronics.com/index.php "CUSTOMER ACCESS")
+- [Tradeshows](https://www.ihp-microelectronics.com/news-2/events)
+- [IHP Events](https://www.ihp-microelectronics.com/services/research-and-prototyping-service/workshops-and-tutorials)
+
+## Open-Silicon MPW Access − Democratizing Chip Design
+
+IHP's open-silicon Multi-Project Wafer (MPW) program provides an affordable path to fabricate your designs using our advanced technologies. Whether you're a startup, researcher, or open-source developer — submit your design and bring your ideas to life in silicon.
+
+Apply now to secure your spot in the next MPW run!
+
+
+### Low-Cost MPW Access for Open-Source Designs
+
+Customers who choose to release their designs under the **Apache License 2.0** can benefit from our **lowest-cost MPW offering**.
+
+To ensure full reproducibility and transparency, all submitted design data must be compatible with open-source EDA tools and published in IHP's dedicated GitHub repository.
+
+**Participation requires signing the Open Silicon MPW Program Participation Agreement.**
+
+[Download PDF](https://dk.ihp-microelectronics.com/includes/Open-source_MPW_shuttle_agreement.pdf)
+
+The MPW run will only start once the total area requested by all customers exceeds the minimum required area.
+
+After this threshold is reached, the price per customer will decrease as the total requested area increases, until the lowest price level is reached.
+
+The current progress toward the minimum area is displayed under **"Registration Status"**.
+
+
+### Low-Cost MPW Access for Private IP
+
+For customers who do not wish to disclose their intellectual property, IHP offers participation in the same open-silicon MPW program at **20% off the standard MPW price**.
+
+By participating in the OpenSource MPW run, participants agree that entire wafers may be exchanged between IHP and third parties as part of the program.
+
+
+### Turnaround
+
+- **SG13CMOS:** Approximately **4 months** processing time
+
+- **SG13G2:** Approximately **6 months** processing time
+
+
+### What's Included
+
+Every standard MPW submission includes:
+
+- **40 bare die samples**
+- Option to **rent a wafer** for measurement and evaluation
+
+
+## From Design to Package - Applied Packaging Technologies for Open Source MPW Runs
+
+Below you will find information and pricing for the Packaging Service at IHP valid only for open source designs in dedicated MPW run
+
+### General Conditions
+
+The prices listed below are valid for packaging and wire bonding under the following requirements:
+
+- Open Source Samples with 200µm thickness
+
+A setup fee of 320 € per bonding diagram will be charged.
+
+For QFN packages, we use standard epoxy-sealed lids.
+
+
+### Standard QFN Packages
+
+| Package | QFN 24 | QFN 28 | QFN 32 | QFN 48 | QFN 64 |
+| --- | --- | --- | --- | --- | --- |
+| Body size | 4 x 4 | 5 x 5 | 5 x 5 | 7 x 7 | 9 x 9 |
+| Lead pitch | 0,5 | 0,5 | 0,5 | 0,5 | 0,5 |
+| Maximum die size | 2 x 2 | 3 x 3 | 3 x 3 | 4,9 x 4,9 | 6,6 x 6,6 |
+
+### Package Pricing
+
+| Package | QFN 24 | QFN 28 | QFN 32 | QFN 48 | QFN 64 |
+| --- | --- | --- | --- | --- | --- |
+| 10 pieces | 690,00 € | 700,00 € | 710,00 € | 750,00 € | 790,00 € |
+| 20 pieces | 960,00 € | 980,00 € | 1.000,00 € | 1.080,00 € | 1.160,00 € |
+| 30 pieces | 1.230,00 € | 1.260,00 € | 1.290,00 € | 1.410,00 € | 1.530,00 € |
+| 40 pieces | 1.500,00 € | 1.540,00 € | 1.580,00 € | 1.740,00 € | 1.900,00 € |
+
+Overall Costs include setup, die attach, wire bonding, sealing and material.
+
+[MPW Submission Guidelines](https://github.com/IHP-GmbH/Open-Silicon-MPW/tree/main)
+
+|     |     |
+| --- | --- |
+| Run: | Open Source MPW CMOS5L 09.11.2026 |
+| Registration Deadline | 2026-11-05 (yyyy-mm-dd) |
+| Technologies | - SG13CMOS5L - 1209€ per ㎟ |
+|  |  |
+
+**Total amount used by all customers:**
+
+**SG13CMOS5L**
+
+Minimum area
+
+90㎟
+
+Lowest price
+
+900€ per ㎟
+
+|     |     |
+| --- | --- |
+| Run: | Open Source CMOS5L 14.03.2027 |
+| Registration Deadline | 2027-03-01 (yyyy-mm-dd) |
+| Technologies | - SG13CMOS5L - 1500€ per ㎟ |
+|  | [Register area](https://dk.ihp-microelectronics.com/NewOpenSourceRequest.php?Run=914) |
+
+**Total amount used by all customers:**
+
+**SG13CMOS5L**
+
+Minimal required area not reached yet
+
+Minimum area
+
+90㎟
+
+Lowest price
+
+900€ per ㎟
+
+|     |     |
+| --- | --- |
+| Run: | Open Source CMOS SG13G2 |
+| Registration Deadline | 2027-03-29 (yyyy-mm-dd) |
+| Technologies | - SG13G2 - 2800€ per ㎟ |
+|  | [Register area](https://dk.ihp-microelectronics.com/NewOpenSourceRequest.php?Run=915) |
+
+**Total amount used by all customers:**
+
+**SG13G2**
+
+|     |     |
+| --- | --- |
+| Run: | Open Source CMOS5L 08.08.2027 |
+| Registration Deadline | 2027-07-19 (yyyy-mm-dd) |
+| Technologies | - SG13CMOS5L - 1500€ per ㎟ |
+|  | [Register area](https://dk.ihp-microelectronics.com/NewOpenSourceRequest.php?Run=917) |
+
+**Total amount used by all customers:**
+
+**SG13CMOS5L**
+
+Minimal required area not reached yet
+
+Minimum area
+
+90㎟
+
+Lowest price
+
+900€ per ㎟
+
+|     |     |
+| --- | --- |
+| Run: | Open Source CMOS5L 14.11.2027 |
+| Registration Deadline | 2027-10-25 (yyyy-mm-dd) |
+| Technologies | - SG13CMOS5L - 1500€ per ㎟ |
+|  | [Register area](https://dk.ihp-microelectronics.com/NewOpenSourceRequest.php?Run=918) |
+
+**Total amount used by all customers:**
+
+**SG13CMOS5L**
+
+Minimal required area not reached yet
+
+Minimum area
+
+90㎟
+
+Lowest price
+
+900€ per ㎟
+
+### Technology overview
+
+**SG13G2 offers:**
+
+- High speed SiGe HBT´s featuring transit frequency of 350 GHz
+- Low/High voltage CMOS devices
+- Regular ESD diodes, NMOS clamps
+- S-varicap
+- Schottky diodes
+- Polysilicon resistors, tap devices
+- MIM capacitor
+- 7 layer aluminium BEOL with 5 thin metal layers and 2 thick (2µm and 3um) top metal layers
+
+**SG13CMOS** A RF CMOS technology which includes all features of SG13G2, but no bipolar HBTs.
+
+**SG13CMOS5L** A CMOS technology offered for open-source education designs and which includes front-end of SG13CMOS, but no isolated NMOS, no MIM capacitor further only 4 thin metal layer and one 2µm thick TopMetal. An open-source PDK is under development will be availabe begin of 2026.
+
+
+### PDK overview
+
+**The IHP-Open-PDK offers:**
+
+- 84 std cells, IO-cells, a few fixed size SRAM
+- Symbols for Xschem/Qucs-S
+- Ngspice models
+- Xyce models
+- Klayout support for layout, PyCells, DRC and LVS
+- Magic basic support
+- Netgen support for LVS
+- OpenROAD-flow-script support
+- LibreLane flow support
+- OpenEMS EM solver support
+- AWS Palace EM solver support
+- Measurements RAW data in MDM format
+
+[Click here to open the IHP 130nm BiCMOS Open Source PDK documentation link.](https://ihp-open-pdk-docs.readthedocs.io/en/latest/)
+
+![](https://dk.ihp-microelectronics.com/IHP%20_%20Services_files/arrowtop.svg)

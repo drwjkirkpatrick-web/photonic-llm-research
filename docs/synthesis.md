@@ -1,0 +1,33 @@
+# Synthesis — Stage 0 (parent-only deliverable)
+
+photonic-llm-research · compiled 2026-11-27 from dossiers 01–04 · parent: Hermes main session.
+Owner-measured baseline figures (14.4 tok/s, 11.30 W) are project-given and not independently citable. Everything else carries the source given in the originating dossier.
+
+## The single decision
+
+**Do not attempt a standalone photonic chip that runs Spark. Build a decode-side cost-model simulator of a hybrid photonic-electronic tile (Stage 1, $0), and register a free IHP SG13G2 electronic companion die at the 2027-03-29 OpenMPW deadline (Stage 2). Photonics fabrication is excluded from the $500 envelope; the industry's only real-hardware demonstration — Q.ANT's ~1B-parameter LLM on an AMD MI210 + photonic NPU — validates the hybrid pattern, not the standalone one.**
+
+## What the four dossiers established
+
+1. **The core is real; the system cost is elsewhere.** Photonic MACs are demonstrated physics: an optical convolver above ten TOPS (Xu et al., Nature 2021), an in-memory PCM dot-product engine at 7.3 TOPS/mm², 10 TOPS/W and 0.2 pJ/MAC (Zhou et al., Nat. Commun. 2023), MZI meshes at 0.3–3 pJ/MAC with ~6-bit effective precision across >20 tape-outs (LightCode's survey). But conversion dominates: an 8-bit ADC/DAC pair costs 25–80 fJ/sample, cross-domain conversion plus DRAM traffic can exceed photonic compute energy by 10x, and in one photonic transformer accelerator the ADC/DAC circuitry occupied over half the chip. The "free MACs" intuition is the fallacy this project must design against. (Dossier 01)
+2. **Decode is the workload, and it is memory-bound — the opposite of what photonic papers map.** Transformers spend >95% of time/energy in MVMs (LightCode), but at batch size one every weight is read once per token: Spark-X2.6-1.7B q4_k_m streams ~1.8 GB/token, arithmetic intensity ≈ 1.9 FLOP/byte. The owner's 4B baseline cross-checks at 3.5 GB × 14.4 tok/s = 50.4 GB/s effective. A statically-programmed mesh idles for most of the decode step; the published photonic mapping evidence is prefill-only (LightCode: batch one, empty KV cache). A decode-side cost model is therefore genuinely uncovered territory — the project's contribution opportunity. Photonic-core energy (0.34–5.1 mJ/token at 0.2–3 pJ/MAC) versus the Jetson's 0.78 J/token is the pitch; conversion and multiplexing are the toll that decides it. (Dossier 02)
+3. **The industry validates hybrid, and nothing else.** $2.6B flowed into photonic compute in 2026 (Knowm census), but exactly one player has real hardware running a real LLM workload: Q.ANT, at SC26, with a 1B-parameter 36-layer model on an MI210 where ~58,000 optical DFTs per token replace a Fourier attention layer. Lumai's Iris (Llama 8B/70B "real time," 90% energy) is a launch claim The Register calls an architecture "still in its infancy"; OLIX has $312M and no silicon; Neurophos's 470 petaOPS are self-described "goal posts"; PHONOVA traces to a single aggregator. Two former compute companies (Lightmatter, Salience Labs) pivoted to interconnect — where the revenue actually is. Nobody demonstrates sub-2B or edge-scale photonic LLM inference. (Dossier 03)
+4. **The cost cliff is the strategy.** Open electronics has a free tier (IHP OpenMPW: Apache 2.0 + published design, 40 bare dies, QFN packaging at €320 setup + €690 per ten parts, next SG13G2 open-source registration 2027-03-29); open photonics does not — CORNERSTONE's smallest block is £8,875 (heaters £14,700), IHP's photonic BiCMOS €9,000/mm², AIM $28,600+, imec €10,500 academic quarter-block. The $500 envelope buys a bench, not a photonics seat: laser ($59) + polarization controller ($372.42) + TEC ($134.10) alone is $565.52. The 800G-EPCD project proves one individual can take photonic-adjacent silicon (TIA + MZM driver) through a free IHP shuttle — the exact companion-die content (drivers, TIAs, heater DACs, ADCs) Stage 2 should copy. (Dossier 04)
+
+## Corrections to the original framing
+
+- **"Can we make a photonic chip to run Spark?"** — No. Corrected target: a photonic *co-processor tile* for the linear algebra of Spark-X2.6-1.7B decode, hosted by the Jetson, mirroring Q.ANT's demonstrated pattern.
+- **"Photonic = low energy"** — only the core. System energy is conversion-dominated; a naive tile loses to the Jetson's 0.78 J/token unless the partition avoids DAC/ADC traffic and multiplexing waste.
+- **"$500 bring-up for a photonic chip"** — impossible for fabrication; $500 covers either the optical front end or the instrumentation, not both. Silicon within budget means the free IHP electronic die; the photonic tile itself waits for a university partner, a funded run, or simulation only.
+- **Spark-1.7B exact architecture** (layers, hidden size) is not published on official non-HF pages; per-layer arithmetic currently rests on the 1.8 GB q4_k_m listing and the 1:3 full-to-sliding-window attention pattern. Refine when an official source appears.
+
+## Ranked roadmap
+
+1. **Stage 1 (now, $0): decode-side LightCode-style cost model.** Offload partitions: none / FFN-GEMMs of k layers / FFN+QKV, against the measured Jetson baseline; tile at 0.2–3 pJ/MAC, 25–80 fJ/sample converters, ~6 ENOB. Use Q.ANT's open SDK (C/Python APIs, CPU simulation). Kill criterion: if every partition loses on energy or latency once conversion is counted, the hybrid hypothesis dies and the project pivots to the PRISM-style KV angle (photonic similarity for KV-block selection, 16x traffic reduction at 64K context) or to documentation.
+2. **Stage 2 (register by 2027-03-29): free IHP SG13G2 companion die.** MZM driver, TIA, heater DACs, ADC front-end, digital control — sized by Stage 1's model, in the 800G-EPCD solo pattern. Apache 2.0, published. Bring-up within $500: $59 laser + TEC loop + ADALM2000 (€244.06) with rented/mounted dies.
+3. **Stage 3 (standing outreach): university partner for a photonics MPW slot.** CORNERSTONE at 50% (£4,437.50) or imec academic (€10,500) turns photonics from a five-figure wall into a feasible ask. Watch CORNERSTONE MPW#51 (launches March 2027).
+4. **Deferred: paid CORNERSTONE minimum block** (£8,875 = 17.75x the whole budget at parity). Requires an explicit budget decision, and only after Stage 1 proves a partition that wins.
+
+## Honest gaps (from dossier NOT FOUND registers)
+
+Per-heater tuning power, largest demonstrated computing mesh size, laser wall-plug efficiency share, photonic weight-update energy/time, Q.ANT×AMD demo speedup/precision (whitepaper form-gated), independent Lumai benchmarks, IHP free-seat funding beyond the 2024–2025 runs ("continuation ... is to be worked out"), FAU/probe-station pricing, and Spark-1.7B exact architecture. None block Stage 1; all are Stage-2+ inputs.

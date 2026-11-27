@@ -1,0 +1,285 @@
+https://www.theregister.com/on-prem/2026/01/24/neurophos-bets-on-optical-transistors-to-bend-moores-law/4236639
+
+[Jump to main content](https://www.theregister.com/on-prem/2026/01/24/neurophos-bets-on-optical-transistors-to-bend-moores-law/4236639#main)
+
+REG AD
+
+[Systems](https://www.theregister.com/tag/systems)
+
+# Bill Gates-backed startup aims to revive Moore's Law with optical transistors
+
+Neurophos is developing a massive optical systolic array clocked at 56GHz good for 470 petaFLOPS of FP4 compute
+
+
+Tobias Mann [TobiasMann](https://www.theregister.com/author/tobias-mann)
+
+[20](https://forums.theregister.com/forum/all/2026/01/24/neurophos_hopes_to_revive_moores_law/)
+
+PublishedSat 24 Jan 2026 // 11:30 UTC
+
+As Moore's Law slows to a crawl and the amount of energy required to deliver generational performance gains grows, some chip designers are looking to alternative architectures for salvation.
+
+Neurophos is among those trying to upend Moore's Law and make good on analog computing's long-promised yet largely untapped potential.
+
+The Austin, Texas-based AI chip startup says it's developing an optical processing unit (OPU) that in theory is capable of delivering 470 petaFLOPS of FP4 / INT4 compute — about 10x that of Nvidia's newly unveiled Rubin GPUs — while using roughly the same amount of power.
+
+REG AD
+
+Neurophos CEO Patrick Bowen tells _El Reg_ this is possible in part because of the micron-scale metamaterial optical modulators, essentially photonic transistors, that the company has spent the past several years developing.
+
+REG AD
+
+"The equivalent of the optical transistor that you get from Silicon Photonics factories today is massive. It's like 2 mm long. You just can't fit enough of them on chip in order to get a compute density that remotely competes with digital CMOS today," he explained.
+
+Neurophos' optical transistors, Bowen says, are roughly 10,000x smaller. "We got our first silicon back in May demonstrating that we could do that with a standard CMOS process, which means it's compatible with existing foundry technologies."
+
+Using these transistors, Neurophos claims to have developed the optical equivalent of a tensor core. "On chip, there is a single photonic tensor core that is 1,000 by 1,000 \[processing elements\] in size," he said.
+
+This is quite a bit bigger than what's typically seen in most AI accelerators and GPUs, which employ matrix multiplication engines that are at most 256x256 processing elements in size.
+
+However, rather than having dozens or even hundreds of these tensor cores, like we see in Nvidia's GPUs, Neurophos only needs one. Bowen tells us the tensor core on its first-gen accelerator will occupy roughly 25 mm2.
+
+The rest of the reticle-sized chip is "the boondoggle of what it takes to support this insane tensor core," Bowen said.
+
+Specifically, Neurophos needs a whack-ton of vector processing units and SRAM to keep the tensor core from starving for data. This is because the tensor core itself — and yes, again, there'll only be one of them on the entire reticle-sized die — is operating at around 56 gigahertz.
+
+But because the matrix-matrix multiplication is done optically, Bowen notes that the only power consumed by the tensor core is what's needed to drive the opto-electrical conversion from digital to analog and back again.
+
+REG AD
+
+Neurophos says its first OPU, codenamed the [Tulkas T100](https://www.neurophos.com/product), will feature a dual reticle design equipped with 768 GB of HBM that's capable of 470 petaOPS while consuming 1 to 2 kilowatts of power under load.
+
+As impressive as all this sounds, it's important to remember that these figures are more like goal posts at this point. The chip is still in active development with full production not expected to begin until mid-2028. Even then, Bowen doesn't expect it to ship in large volumes. "We're talking thousands of chips. Not tens of thousands of chips."
+
+While Neurophos believes its optical tensor cores can address a broad array of AI inference workloads, it expects its first chip will be used primarily as a prefill processor.
+
+As we've previously [discussed](https://www.theregister.com/2025/09/10/nvidia_rubin_cpx/), LLM inference can be broken into two phases: a compute intensive prefill stage in which input tokens are processed, and a memory bandwidth bound stage in which output tokens are generated.
+
+Over the past year or so, we've seen chip designers like Nvidia disaggregate prefill and decode into separate pools of GPUs. For its latest generation of GPUs, Nvidia has developed a dedicated prefill accelerator that it calls Rubin CPX.
+
+Bowen envisions the Tulkas T100 filling a similar role as Rubin CPX. "The current vision, which is subject to change, is basically we would put one rack of ours, which is 256 of our chips, and that would be paired with something like an NVL576 rack," he said.
+
+## MORE CONTEXT
+
+- [**AI is rewriting how power flows through the datacenter**](https://www.theregister.com/2025/12/22/ai_power_datacenter/)
+- [**Silicon photonics won't matter 'anytime soon' says Broadcom CEO**](https://www.theregister.com/2025/12/12/broadcom_q4_fy2025/)
+- [**GPUs aren't worth their weight in gold – it just feels like they are**](https://www.theregister.com/2025/11/28/gold_gpu_weights/)
+- [**Nvidia-backed photonics startup Ayar Labs eyes hyperscale customers with GUC design collab**](https://www.theregister.com/2025/11/16/ayar_guc_collab/)
+
+Long-term, Bowen aims to tackle the decode phase as well, but notes that a variety of technologies, including co-packaged optics, will need to be developed before the startup is ready to take on token generation.
+
+While the Tulkas T100 won't ship until at least 2028, Bowen says the company is actively working on a proof of concept (PoC) chip to validate the compute and power densities it's claiming.
+
+REG AD
+
+This week, Neurophos [completed](https://www.neurophos.com/110m-raise) a $110 million Series-A funding round led by Gates Frontier, with participation from Microsoft's venture fund and other investors, which Bowen says will fund development of this PoC. ®
+
+Sentiment and Budgets 2026 (all regions) \| Is your organization planning for a recession?
+
+![](https://images.typeform.com/images/gtWQYhJTSysG)
+
+Is your organization planning for a recession?\*
+
+Is your organization planning for a recession?
+
+Key
+A
+
+Yes
+
+Key
+B
+
+No
+
+Key
+C
+
+Don't know
+
+What is your organization's estimated technology budget for 2027?\*
+
+What is your organization's estimated technology budget for 2027?
+
+Key
+A
+
+Under $500K
+
+Key
+B
+
+$500K - $2M
+
+Key
+C
+
+$2M - $10M
+
+Key
+D
+
+$10M - $50M
+
+Key
+E
+
+$50M - $250M
+
+Key
+F
+
+Over $250M
+
+Key
+G
+
+Unsure
+
+[datacenter](https://www.theregister.com/tag/datacenter) [semiconductor](https://www.theregister.com/tag/semiconductor) [on\_prem](https://www.theregister.com/tag/on_prem) [machine learning](https://www.theregister.com/tag/machine%20learning) [fibre-optic](https://www.theregister.com/tag/fibre-optic) [systems](https://www.theregister.com/tag/systems) [ai](https://www.theregister.com/tag/ai)[20](https://forums.theregister.com/forum/all/2026/01/24/neurophos_hopes_to_revive_moores_law/)
+
+REG AD
+
+[![Aerial view of a large industrial site with DataVIta's DV1 datacenter undergoing expansion work](https://image.theregister.com/5289080.jpg?imageId=5289080&panox=0.00&panoy=0.00&panow=100.00&panoh=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=960&height=432&format=webp&format=jpg)\\
+\\
+**UK government rejects national consultation on AI datacenters**\\
+\\
+Ministers point to project-level environmental checks as petition passes 39,000 signatures](https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501)
+
+[**Lloyds and Bank of Scotland apps fall over on payday**\\
+\\
+Black horse down (again)](https://www.theregister.com/applications/2026/11/27/lloyds-and-bank-of-scotland-apps-fall-over-on-payday/5312566)
+
+[**The future of datacenters depends on behind-the-meter energy generation**\\
+\\
+PARTNER CONTENT: PARTNER CONTENT: Hyperscalers and colos have distinct power strategies, but for both, securing flexible, fast power relies on self-generated solutions](https://www.theregister.com/ai-and-ml/2026/11/17/partner-content-the-future-of-datacenters-depends-on-behind-the-meter-energy-generation/5307526)
+
+[**Europe's AI sovereignty push: Lots of cloud, not much silver lining**\\
+\\
+Datacenter spending is booming but the models, the chips, and the clout all live in US and Asia](https://www.theregister.com/ai-and-ml/2026/11/27/europes-ai-sovereignty-push-lots-of-cloud-not-much-silver-lining/5312120)
+
+[![](https://image.theregister.com/5311515.jpg?imageId=5311515&panox=0.00&panoy=0.00&panow=100.00&panoh=100.00&heightx=0.00&heighty=0.00&heightw=100.00&heighth=100.00&width=960&height=432&format=webp&format=jpg)\\
+\\
+**AWS got hit by an outage too. Here's why you didn't hear about it**\\
+\\
+If a service falls in the forest and nobody hears it...](https://www.theregister.com/columnists/2026/11/21/aws-got-hit-by-an-outage-too-heres-why-you-didnt-hear-about-it/5311511)
+
+[**AI boom leaves network operators waiting up to 18 months for kit**\\
+\\
+Optical equipment prices up around 50% this year as telcos compete with datacenters for components, says RETN](https://www.theregister.com/networks/2026/11/27/ai-boom-leaves-network-operators-waiting-up-to-18-months-for-kit/5312366)
+
+### TOP STORIES
+
+- [![](https://image.theregister.com/5311848.jpg?imageId=5311848&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=70&height=60)](https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831)
+[SC26\\
+**45°C inlets just killed the chiller. Most people haven't noticed yet**](https://www.theregister.com/hpc/2026/11/26/45c-inlets-just-killed-the-chiller-most-people-havent-noticed-yet/5311831)
+
+- [![](https://image.theregister.com/229180.jpg?imageId=229180&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=70&height=60)](https://www.theregister.com/security/2026/11/23/bluetooth-brakes-are-broken-as-researchers-find-anyone-can-control-them/5311748)
+[**Bluetooth brakes are broken as researchers find anyone can control them**](https://www.theregister.com/security/2026/11/23/bluetooth-brakes-are-broken-as-researchers-find-anyone-can-control-them/5311748)
+
+- [![](https://image.theregister.com/261547.jpg?imageId=261547&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=70&height=60)](https://www.theregister.com/offbeat/2026/11/25/government-may-apply-tv-license-fee-to-streaming-services-to-fund-the-bbc/5311928)
+[**Government may apply TV license fee to streaming services to fund the BBC**](https://www.theregister.com/offbeat/2026/11/25/government-may-apply-tv-license-fee-to-streaming-services-to-fund-the-bbc/5311928)
+
+- [![](https://image.theregister.com/5273664.jpg?imageId=5273664&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=70&height=60)](https://www.theregister.com/applications/2026/11/23/airbus-may-be-leaving-microsoft-office-but-for-its-36000-defense-staff-office-isnt-leaving-them/5311325)
+[**Airbus may be leaving Microsoft Office, but for its 36,000 defense staff, Office isn't leaving them**](https://www.theregister.com/applications/2026/11/23/airbus-may-be-leaving-microsoft-office-but-for-its-36000-defense-staff-office-isnt-leaving-them/5311325)
+
+- [![](https://image.theregister.com/5311515.jpg?imageId=5311515&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=70&height=60)](https://www.theregister.com/columnists/2026/11/21/aws-got-hit-by-an-outage-too-heres-why-you-didnt-hear-about-it/5311511)
+[**AWS got hit by an outage too. Here's why you didn't hear about it**](https://www.theregister.com/columnists/2026/11/21/aws-got-hit-by-an-outage-too-heres-why-you-didnt-hear-about-it/5311511)
+
+- [![](https://image.theregister.com/252539.jpg?imageId=252539&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=70&height=60)](https://www.theregister.com/personal-tech/2026/11/20/support-tech-fixed-malware-by-charging-client-less-for-their-services/5310959)
+[ON CALL \\
+**Support tech fixed malware by charging client less for their services**](https://www.theregister.com/personal-tech/2026/11/20/support-tech-fixed-malware-by-charging-client-less-for-their-services/5310959)
+
+
+### [AI](https://beta.theregister.com/tag/ai)
+
+- [**UK government rejects national consultation on AI datacenters** \\
+\\
+Ministers point to project-level environmental checks as petition passes 39,000 signatures\\
+\\
+2 hours ago](https://www.theregister.com/off-prem/2026/11/27/uk-government-rejects-national-consultation-on-ai-datacenters/5312501)
+- [**Huawei and crew tout homegrown EDA tools to overcome China’s fab deficit** \\
+\\
+Chip design software leans heavily into 3D packaging and multi-node assemblies\\
+\\
+1 day ago](https://www.theregister.com/systems/2026/11/25/huawei-and-crew-tout-homegrown-eda-tools-to-overcome-chinas-fab-deficit/5312205)
+- [**Dell and HPE both say they’ve become ‘different companies’** \\
+\\
+Still slinging hardware – now with added AI and attendant risks or opportunities\\
+\\
+2 days ago](https://www.theregister.com/systems/2026/11/25/dell-and-hpe-both-say-theyve-become-different-companies/5312003)
+- [**AI godfather Yann LeCun torches Anthropic CEO over AI gatekeeping**\\
+\\
+‘It’s like the Ottoman Empire banning the printing press for Arabic so they would keep in control of the dogma,’ he says\\
+\\
+2 days ago](https://www.theregister.com/ai-and-ml/2026/11/24/ai-godfather-yann-lecun-torches-anthropic-ceo-over-ai-gatekeeping/5311986)
+- [**US blacklists Megaspeed hours after Jensen Huang returns to Nvidia** \\
+\\
+Chip boss gets his old job back, but Washington isn't done investigating one of his former flame's businesses\\
+\\
+3 days ago](https://www.theregister.com/systems/2026/11/24/us-blacklists-megaspeed-hours-after-jensen-huang-returns-to-nvidia/5311901)
+
+### [Infosec](https://beta.theregister.com/security)
+
+- [**British social security system techies yank services offline following 'cyber incident'** \\
+\\
+Pensioners assured their funds will arrive as normal \\
+\\
+5 hours ago](https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522)
+- [**Free e-government platform that serves two billion people in ten countries has critical SQL injection bug** \\
+\\
+India’s Digital Infrastructure for Governance Impact and Transformation tool can leak data\\
+\\
+14 hours ago](https://www.theregister.com/security/2026/11/27/free-e-government-platform-that-serves-two-billion-people-in-ten-countries-has-critical-sql-injection-bug/5312449)
+- [**Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems** \\
+\\
+Agentic offensive framework automates familiar attack techniques, with weak defenses potentially breached in minutes\\
+\\
+20 hours ago](https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433)
+- [**UK privacy watchdog faces probe into its workplace culture** \\
+\\
+Independent review will examine leadership, accountability, and how staff concerns were handled before former commissioner John Edwards resigned\\
+\\
+23 hours ago](https://www.theregister.com/public-sector/2026/11/26/uk-privacy-watchdog-faces-probe-into-its-workplace-culture/5312380)
+- [**'Significant number of customer records' pwned in Flight Centre Travel Group breach** \\
+\\
+The latest attack in spate of similar incidents targeting booking systems globally\\
+\\
+1 day ago](https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360)
+
+### [FOSS](https://beta.theregister.com/tag/FOSS)
+
+- [**Indie web browser Ladybird enters alpha testing** \\
+\\
+Upstart engine gets downloadable macOS and Linux builds, but no security guarantees\\
+\\
+21 hours ago](https://www.theregister.com/software/2026/11/26/indie-web-browser-ladybird-enters-alpha-testing/5311914)
+- [**9/UX brings a classic Mac feel to 9front** \\
+\\
+A spatial classic Finder in the style of A/UX\\
+\\
+3 days ago](https://www.theregister.com/software/2026/11/24/9/ux-brings-a-classic-mac-feel-to-9front/5311844)
+- [**Ubuntu Core Desktop targets 28.04 debut, with default status in its sights** \\
+\\
+Canonical's stretch goal is to make the immutable OS standard in 30.04 – without retiring the traditional distro\\
+\\
+7 days ago](https://www.theregister.com/os-platforms/2026/11/20/ubuntu-core-desktop-targets-2804-debut-with-default-status-in-its-sights/5310837)
+- [**Inspiring FOSS project Crosspoint Reader has lessons about tech, communities, and LLMs** \\
+\\
+Cheap tiny e-readers and the perils of LLM-generated drive-by pull requests – plus much more\\
+\\
+9 days ago](https://www.theregister.com/software/2026/11/17/inspiring-foss-project-crosspoint-reader-has-lessons-about-tech-communities-and-llms/5310424)
+- [**Omaxian takes the Omarchy look down a different Linux backstreet** \\
+\\
+Devuan-based distro swaps Wayland for XLibre and i3, with Xfce waiting if the tiling gets tiresome\\
+\\
+11 days ago](https://www.theregister.com/os-platforms/2026/11/16/omaxian-takes-the-omarchy-look-down-a-different-linux-backstreet/5309750)
+- [**Microsoft’s Azure Linux dons Fedora to dress itself up for mainstream workloads** \\
+\\
+Version 4.0 of Redmond’s cloudy OS is free to use in its cloud. Repeat. Free to use\\
+\\
+11 days ago](https://www.theregister.com/os-platforms/2026/11/16/microsofts-azure-linux-dons-fedora-to-dress-itself-up-for-mainstream-workloads/5310016)
+
+✕
+
+Twitter Widget Iframe

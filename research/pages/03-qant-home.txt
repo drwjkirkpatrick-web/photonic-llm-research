@@ -1,0 +1,383 @@
+https://qant.com/
+
+[Skip to content](https://qant.com/#main)
+
+[Technology](https://qant.com/#problem) [Applications](https://qant.com/#use-cases) [Insights](https://qant.com/#latest) [Career](https://qant.com/#careers) [Contact](https://qant.com/#contact)
+
+Latest news
+
+- [Q.ANT Unveils NPU Gen 2+: Photonic Fourier Transforms Power Large Language Model](https://qant.com/news/q-ant-unveils-npu-gen-2-plus-photonic-fourier-transforms-power-large-language-model/)
+- [Computing with light goes to work: Q.ANT partners with Almere and Flevoland](https://qant.com/news/computing-with-light-goes-to-work-q-ant-partners-with-almere-and-flevoland/)
+- [Q.ANT and IONOS Launch Photonic Computing Pilot](https://qant.com/news/q-ant-and-ionos-launch-photonic-computing-pilot/)
+- [Q.ANT Unveils NPU Gen 2+: Photonic Fourier Transforms Power Large Language Model](https://qant.com/news/q-ant-unveils-npu-gen-2-plus-photonic-fourier-transforms-power-large-language-model/)
+- [Computing with light goes to work: Q.ANT partners with Almere and Flevoland](https://qant.com/news/computing-with-light-goes-to-work-q-ant-partners-with-almere-and-flevoland/)
+- [Q.ANT and IONOS Launch Photonic Computing Pilot](https://qant.com/news/q-ant-and-ionos-launch-photonic-computing-pilot/)
+
+# AI with the power of light.
+
+Q.ANT pioneers photonic computing to make AI faster, more energy-efficient and cheaper.
+
+Today’s AI models mostly rely on multiply and add. Light can do more. Our processors compute the complex, non-linear math of AI natively in light, making AI models more expressive and more powerful. That gives developers a new tool for algorithmic innovation: leaner models that need less data and fewer parameters, freeing up compute capacity and addressing energy constraints.
+
+Join us on the journey to the new compute.
+
+[Get the SDK](https://qant.com/#sdk) [Apply for hardware access](https://qant.com/#access)
+
+- Running today
+More than 50,000 hours> 50,000-191,698,557 h
+
+of photonic compute in live data-center operation
+
+- Deployed at
+4 sites
+
+LRZ, Jülich Supercomputing Centre, KIT and IONOS
+
+- International team
+> 100
+
+Q.ANTies in Stuttgart, Austin and Munich. Founded in 2018 by Michael Förtsch.
+
+
+## Our Partners
+
+- Running at
+- ![LRZ Leibniz Supercomputing Centre](https://qant.com/assets/img/logo-lrz.webp)
+- ![Jülich Supercomputing Centre](https://qant.com/assets/img/logo-juelich.webp)
+- ![KIT Karlsruhe Institute of Technology](https://qant.com/assets/img/logo-kit.webp)
+- ![IONOS](https://qant.com/assets/img/logo-ionos.webp)
+- Building with
+- ![IMS CHIPS](https://qant.com/assets/img/logo-ims-chips.webp)
+- ![Daisytuner](https://qant.com/assets/img/logo-daisytuner.webp)
+- Backed by
+- ![Cherry Ventures](https://qant.com/assets/img/logo-cherry.webp)
+- ![UVC Partners](https://qant.com/assets/img/logo-uvc.webp)
+- ![imec.xpand](https://qant.com/assets/img/logo-imec-xpand.webp)
+- ![L-Bank](https://qant.com/assets/img/logo-l-bank.webp)
+- ![TRUMPF](https://qant.com/assets/img/logo-trumpf.webp)
+- ![LEA Partners](https://qant.com/assets/img/logo-lea-partners.webp)
+- ![Venionaire Capital](https://qant.com/assets/img/logo-venionaire.webp)
+- ![Verve Ventures](https://qant.com/assets/img/logo-verve.webp)
+- ![Grazia Equity](https://qant.com/assets/img/logo-grazia.webp)
+- ![Onsight Ventures](https://qant.com/assets/img/logo-onsight.svg)
+- ![Duquesne Family Office](https://qant.com/assets/img/logo-duquesne.webp)
+- Running at
+- ![](https://qant.com/assets/img/logo-lrz.webp)
+- ![](https://qant.com/assets/img/logo-juelich.webp)
+- ![](https://qant.com/assets/img/logo-kit.webp)
+- ![](https://qant.com/assets/img/logo-ionos.webp)
+- Building with
+- ![](https://qant.com/assets/img/logo-ims-chips.webp)
+- ![](https://qant.com/assets/img/logo-daisytuner.webp)
+- Backed by
+- ![](https://qant.com/assets/img/logo-cherry.webp)
+- ![](https://qant.com/assets/img/logo-uvc.webp)
+- ![](https://qant.com/assets/img/logo-imec-xpand.webp)
+- ![](https://qant.com/assets/img/logo-l-bank.webp)
+- ![](https://qant.com/assets/img/logo-trumpf.webp)
+- ![](https://qant.com/assets/img/logo-lea-partners.webp)
+- ![](https://qant.com/assets/img/logo-venionaire.webp)
+- ![](https://qant.com/assets/img/logo-verve.webp)
+- ![](https://qant.com/assets/img/logo-grazia.webp)
+- ![](https://qant.com/assets/img/logo-onsight.svg)
+- ![](https://qant.com/assets/img/logo-duquesne.webp)
+
+## AI’s next leap will not come from more of the same.
+
+The problem
+
+### AI is on track to outgrow the world’s power supply.
+
+If today’s growth continues, AI alone would need as much electricity as the entire planet produces within only few years. Faster chips won’t fix that, because most of the energy is not spent on computing but on the huge amount of data moved within the system.
+
+The gap is closing fastSchematicThe gap is closing fast: AI electricity demand against world electricity productionWorld electricity production grows slowly. The electricity demand of AI rises steeply and, if trends continue, reaches world production around 2030. The hatched gap between the two is closing fast.2020202520302035World electricity productionAI, if trends continue
+
+The energy bill
+
+Arithmetic (MAC)~1 pJ
+
+On-chip SRAM read~1–3 pJ
+
+Fetch from DRAM>100 pJ
+
+Move across the rack~500 pJ
+
+Approximate energy per operation. Bars illustrative, not to scale
+
+Why we exist
+
+The problem
+
+## If moving data is the real cost, the answer is to move less of it. Today’s AI algorithms break the rich math of AI into countless multiplications and additions to accommodate common technology limitations.
+
+The solution
+
+Photonic computing performs non-linear functions natively, in a single pass. Denser math shrinks the data footprint, and it opens a design space rarely explored: leaner models, new architectures, new ways to learn. Less data movement means less memory and less energy required.
+
+## Where you can make a difference.
+
+No one has written the playbook for photonic AI yet. We are writing it in the open, with researchers, partners and developers who want to build what comes after.
+
+- forecast
+
+01
+
+### Time-series prediction
+
+
+
+Non-linear forecasting models run on the NPU with 65% fewer parameters at the same prediction accuracy and with significantly less compute.
+
+
+
+  - Sales and demand forecasting in retail
+  - Predictive maintenance in industry
+  - Load management and grid frequency monitoring
+
+- 02
+
+### Industrial vision
+
+
+
+Defect detection and classification models achieve the same detection performance on the NPU with 40% fewer parameters, for faster inline inspection.
+
+
+
+  - Quality assurance and defect detection
+  - OCR and document classification
+  - Real-time object detection
+
+- noiseimage
+
+03
+
+### LLM and foundation model inference
+
+
+
+The NPU accelerates linear and non-linear operations of large language models in a single optical step, without the bottlenecks of conventional GPU inference pipelines.
+
+
+
+  - Inference with open-source LLMs
+  - Embeddings and semantic search
+  - High-throughput RAG pipelines
+
+- vehicle 0.97
+
+04
+
+### Physical AI and robotics
+
+
+
+Control and sensing models benefit from the low latency of photonic processing, wherever response time matters.
+
+
+
+  - Robot control and motion planning
+  - Sensor fusion and environment modelling
+  - Autonomous systems with real-time requirements
+
+- 05
+
+### Scientific simulation
+
+
+
+The NPU natively accelerates Fourier transforms and partial differential equations, without the detour via conventional semiconductor architectures.
+
+
+
+  - Climate and fluid-flow simulation
+  - Quantum physics and materials research
+  - Industrial R&D with heavy simulation workloads
+
+- FFT(x) · one pass
+
+06
+
+### World models
+
+
+
+World models need non-linear operations at scale. That is exactly what the photonic architecture of the NPU Gen 2 is designed for.
+
+
+
+  - Simulation-based reinforcement learning
+  - Generative environment models
+  - Autonomous agents with a planning horizon
+
+![Developer at a desk with code on one screen and a Q.ANT image-generation demo on the other](https://qant.com/assets/img/entwickler-1792.webp)
+
+The Q.ANT SDK at work
+
+## Get the SDK. Code for light.
+
+New math. New models. Your move.
+
+Only multiply and add was yesterday’s toolbox. The Q.ANT SDK gives you native non-linear functions, computed with light. Design architectures around richer operations instead of approximating them, build models that do more with fewer parameters and less data. This is where algorithmic innovation begins: new model architectures, new network designs, new ways to rethink computing.
+
+Get the SDK. Run your first models, built for light. Show us what’s possible.
+
+[SDK on GitHub](https://github.com/Q-ANT-GmbH/qant_native_computing_toolkit)
+
+### The SDK includes
+
+- **API** C and Python
+- **Sample applications** Image learning, image generation, time series prediction, object detection
+- **Documentation** From native functions to high-level operations
+- **Simulation backend** Runs on a standard CPU, so developers can build and validate applications on their own systems
+
+[Get access to our whitepapers](https://qant.com/whitepaper/) Computing Attention with Light: First LLM Inference with a Photonic Accelerator alongside a GPU
+
+![IONOS](https://qant.com/assets/img/logo-ionos.webp)
+
+Test photonic computing on photonic hardware
+
+## IONOS × Q.ANT launch the world’s first Photonic Computing Pilot.
+
+First access for companies, researchers, and developers to Q.ANT’s photonic processor, to explore Photonic Computing.
+
+Apply for photonic hardware access
+
+[**International applicants** Pilot program in English](https://qant.com/ionos-pilot/) [**Bewerbung aus Deutschland** Zur deutschen IONOS-Seite](https://www.ionos.de/server/qant-photonic-computing)
+
+## Get your hands on deep tech.
+
+We think outside the CMOS box. So we built a new one: a photonic server right next to the servers you already know.
+
+At the core of our servers, our Native Processing Unit (NPU) runs on light, giving you access to complex, non-linear functions natively implemented on the chip.
+
+1. Available now
+
+![Q.ANT NPU Gen 2 PCIe card](https://qant.com/assets/img/npu-gen2-foto-1200.webp)
+
+
+### NPU Gen 2
+
+
+Second generation, with 8 optical cores. Enhanced analog units for nonlinear functions.
+
+[Request hardware](https://qant.com/#contact) [Read the LRZ test report](https://doi.org/10.5281/zenodo.24112408)
+
+2. Available now
+
+![Q.ANT NPU Gen 2+ PCIe card](https://qant.com/assets/img/npu-gen2plus-foto-1200.webp)
+
+
+### NPU Gen 2+
+
+
+Third generation, with 16 optical cores. Discrete Fourier Transform (DFT) as photonic power function.
+
+
+Available as proof of concept. Comes as Native Processing Server NPS in 19-inch server format, plug and play, no cooling required.
+
+## Insights from the frontier of photonic computing.
+
+Research, collaborations, developer notes and announcements, written by the people building it.
+
+NewsEventsWhitepapersStudiesCurated readsPodcastsLinkedIn Q.ANTLinkedIn Michael Förtsch
+
+### Latest news
+
+[![The Q.ANT NPU Gen 2+ PCIe card, held up in front of the Q.ANT logo](https://qant.com/assets/news/q-ant-unveils-npu-gen-2-plus-photonic-fourier-transforms-power-large-language-model-600.webp)**Press release** Nov 17, 2026Q.ANT Unveils NPU Gen 2+: Photonic Fourier Transforms Power Large Language ModelQ.ANT, the pioneer in commercial photonic computing, today unveiled the NPU Gen 2+, the latest generation of its Native Processing Unit (NPU) technology, at SC26 in Chicago.Read more](https://qant.com/news/q-ant-unveils-npu-gen-2-plus-photonic-fourier-transforms-power-large-language-model/) [![Representatives of Q.ANT, Innovally, Horizon Flevoland and Dutch government at the Netherlands Pavilion at SEMICON Europa 2026 in Munich](https://qant.com/assets/news/computing-with-light-goes-to-work-q-ant-partners-with-almere-and-flevoland-600.webp)**News** Nov 11, 2026Computing with light goes to work: Q.ANT partners with Almere and FlevolandA German deep-tech company, a Dutch region with ambition and a handshake at the Netherlands Pavilion in Munich: today Q.ANT, Innovally and Horizon Flevoland celebrated their Memorandum of Understanding (MoU) at SEMICON Europa. Together, the partners will develop, test and scale concrete applications of photonic computing in and from Almere and Flevoland.Read more](https://qant.com/news/computing-with-light-goes-to-work-q-ant-partners-with-almere-and-flevoland/) [![Q.ANT’s photonic computing hardware installed in a server rack at an IONOS data center](https://qant.com/assets/news/q-ant-and-ionos-launch-photonic-computing-pilot-600.webp)**Press release** Nov 9, 2026Q.ANT and IONOS Launch Photonic Computing PilotQ.ANT, a pioneer in commercial photonic computing, today announced the launch of a joint pilot program with IONOS, the leading digitalization partner and trusted cloud enabler for small and medium-sized businesses, to bring photonic computing to commercial bare metal server environments for the first time.Read more](https://qant.com/news/q-ant-and-ionos-launch-photonic-computing-pilot/)
+
+[All news](https://qant.com/news/)
+
+### Upcoming event
+
+Supercomputing 2026 · Chicago, USA
+
+15–20 Nov 2026
+
+McCormick Place Convention Center
+
+![SC26 – Chicago, IL. hpc unites.](https://qant.com/assets/img/sc26-logo-663.webp)
+
+#### Meet Q.ANT at SC26.
+
+Experience analog photonic processing, demonstrated on site with running AI models, promising energy and cost efficiency for AI and HPC.
+
+[Book a meeting](https://zeeg.me/qant/sc-2026) [More about SC26](https://qant.com/events/sc-2026/)
+
+### Whitepapers
+
+[![Cover of the whitepaper “Exploring Early AI Applications on Q.ANT’s photonic Native Processing Servers”](https://qant.com/assets/img/whitepaper-anwendungen-1000.webp)06 / 2026 · Whitepaper · ApplicationsExploring Early AI Applications on Q.ANT’s Photonic NPSFrom classification and segmentation with pre-trained weights to image learning with non-standard network architectures.Request the whitepaper](https://qant.com/whitepaper/?paper=early-ai) [![Cover of the whitepaper “Computing Attention with Light: First LLM Inference with a Photonic Accelerator alongside a GPU”](https://qant.com/assets/img/whitepaper-attention-1000.webp)11 / 2026 · Whitepaper · With AMDComputing Attention with Light: First LLM Inference with a Photonic Accelerator alongside a GPUAn AMD Instinct™ MI210 GPU and a Q.ANT NPU Gen 2+ jointly run inference of a large language model with around 1B parameters.Request the whitepaper](https://qant.com/whitepaper/?paper=amd-hybrid)
+
+[All whitepapers](https://qant.com/whitepaper/)
+
+### Studies
+
+[![Q.ANT Native Processing Servers in a rack at the Leibniz Supercomputing Centre (LRZ)](https://qant.com/assets/img/lrz-npu-rack-1240.webp)**Technical report · LRZ** Nov 12, 2026A System-Level Evaluation of Q.ANT Native Processing Units in an HPC EnvironmentThis report evaluates the first two generations of Q.ANT’s Native Processing Unit (NPU) technology within the context of the DAQC project extension at the Leibniz Supercomputing Centre (LRZ). The assessment focuses on the performance, energy efficiency, and applicability of photonic analog computing accelerators for high-performance computing (HPC) and artificial intelligence (AI) workloads.Read the report on Zenodo](https://doi.org/10.5281/zenodo.24112408)
+
+### Curated reads
+
+[![A Q.ANT NPU Gen 2+ processor card held up to the camera in front of the Q.ANT logo](https://qant.com/assets/medien/datacenter-insider-npu-gen-2-plus-900.webp)**DataCenter-Insider** Nov 25, 2026Qant zeigt photonische Beschleunigung für KI-ModelleDaniel Schrader on the NPU Gen 2+ shown at SC26 in Chicago: Fourier transforms computed with light, coupled with an AMD GPU to make AI inference more efficient. Commercial systems are planned for the second half of 2027.In GermanRead the article](https://www.datacenter-insider.de/qant-zeigt-photonische-beschleunigung-fuer-ki-modelle-a-1dcf31cecaff288afbb019aeb8b5bd48/) [![Close-up of a photonic chip on a green circuit board](https://qant.com/assets/medien/ieee-spectrum-optical-computing-900.webp)**IEEE Spectrum** Nov 17, 2026AI Is Giving Optical Computing Another ShotThe push to cut AI inference’s energy use could pay off in unexpected ways. Dina Genkina on photonic NPUs, free-space optics and integrated photonics, with Q.ANT among the companies covered.Read the article](https://spectrum.ieee.org/optical-computing-ai) [![](https://qant.com/assets/faz/wave-recovery-1240.webp)**FAZ.NET, Premium Digitalwirtschaft** Sep 23, 2026German chips that compute AI at the speed of lightF.A.Z. Digitalwirtschaft tested Q.ANT’s photonic processors exclusively ahead of launch: smaller AI models at the same performance. By Martin Wendiggensen.Read the article](https://qant.com/landingpage/faz/en/)
+
+### Podcasts
+
+[![Cover of the Bitkom podcast Due Diligence #DeepTech with Michael Förtsch and Carla Hirsch](https://qant.com/assets/medien/podcast-bitkom-due-diligence-900.webp)**Bitkom · Due Diligence #DeepTech** Jul 29, 2026Rechnen mit Licht: Photonic Computing als KI-InfrastrukturCarla Hirsch talks with Michael Förtsch, founder and CEO of Q.ANT, about photonic computing and how it changes the way we think about computing, AI infrastructure and energy use.In GermanListen to the episode](https://www.bitkom.org/mediathek/podcasts/Rechnen-mit-Licht-Photonic-Computing-als-KI-Infrastruktur-mit-Dr-Michael-Foertsch-QANT) [![Cover of Inside IONOS episode 74, Souveräne KI at re:publica 2026, with four guests](https://qant.com/assets/medien/podcast-inside-ionos-74-900.webp)**Inside IONOS #74** May 26, 2026re:publica 2026: souveräne KIRecorded live at re:publica 2026 in Berlin: Andreas Maurer and his guests, among them Michael Förtsch, on how sovereign cloud stacks can speed up the AI shift in Europe.In GermanListen to the episode](https://open.spotify.com/episode/0eAshyroZn9g8eK2fbe5gi) [![Michael Förtsch speaking into a studio microphone](https://qant.com/assets/medien/podcast-tomorrow-thinking-900.webp)**Tomorrow Thinking** May 5, 2026Michael Förtsch, CEO Q.ANT: Globale Microchip-Revolution aus StuttgartCan a Stuttgart start-up reinvent the global AI infrastructure? Artist and curator Johann Alexis von Haehling talks with Michael Förtsch about processors that compute with light instead of electricity.In GermanWatch the episode](https://www.youtube.com/watch?v=wuxCF5PvPRM)
+
+[All podcasts in the news list](https://qant.com/news/#archive)
+
+### Latest from Q.ANT on LinkedIn
+
+[![](https://qant.com/assets/linkedin/qant-7531597687977332736.webp)**Q.ANT** Nov 26, 2026What would you do with a Discrete Fourier Transform computed in light?Our open-source SDK now includes the Discrete Fourier Transform, which our NPU Gen 2+ computes natively in a single optical pass. Three reasons to try it: ➡️…Read on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7531597687977332736/) [![](https://qant.com/assets/linkedin/qant-7529439016274948096.webp)**Q.ANT** Nov 20, 2026We came to Chicago with a red cloth and something underneath it.Everyone wanted a peek. Here’s what they saw: 👉 We unveiled our latest processor generation NPU Gen 2+, which computes optical Discrete Fourier Transforms natively in…Read on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7529439016274948096/) [![](https://qant.com/assets/linkedin/qant-7528925086985347073.webp)**Q.ANT** Nov 18, 2026What does it take to evaluate a new kind of processor?Months of hands-on testing in an operational data center environment. Thank you Leibniz Supercomputing Centre for the thorough evaluation of our photonic processors and…Read on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7528925086985347073/)
+
+[All posts by Q.ANT on LinkedIn](https://www.linkedin.com/company/qant/posts/)
+
+### Latest from Dr. Michael Förtsch on LinkedIn
+
+[![](https://qant.com/assets/linkedin/mf-7528472063859376128.webp)**Dr. Michael Förtsch** Nov 17, 2026Attention to attention 📢 Q.ANT paves ways to improve the current Transformer architecture - powered by…Q.ANT and AMD. Every time an AI writes a word, it re-reads everything it has written so far. That's why AI's real bottleneck isn't computing power. It's memory - and…Read on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7528472063859376128/) [![](https://qant.com/assets/img/npu-hand-1200.webp)**Dr. Michael Förtsch** Nov 17, 2026Your ear does something every second that a computer chip needs long chains of calculations for: it splits…sound into its frequencies. Light can do the same. In a single pass. This week at #SC26 in Chicago, the leading supercomputing conference, we launch the Q.ANT NPU Gen…Read on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7528336837585702912/) [![](https://qant.com/assets/linkedin/mf-7526280865765781506.webp)**Dr. Michael Förtsch** Nov 11, 2026Q.ANT goes to the Netherlands. Four months from first visit to signature at SEMICON Europe.Today, we announced our collaboration in an MoU with Innovally and Horizon Flevoland. Over the next 12 to 18 months, we will build a joint roadmap for industrial…Read on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7526280865765781506/)
+
+[All posts by Dr. Michael Förtsch on LinkedIn](https://www.linkedin.com/in/michaelfoertsch/recent-activity/all/)
+
+Career
+
+## Join the team.
+
+Series A funded. Chip deployed. Grow team.
+
+Our photonic processors already run in leading data centers, built end to end from our own Stuttgart pilot line to the SDK. With our [Series A](https://qant.com/press-releases/qant-raises-62-million-euro-to-transform-the-future-of-computing-with-photonic-processing/) in place, we’re looking for the people who take photonic computing to scale, in Stuttgart, Munich and Austin.
+
+[Career at Q.ANT](https://qant.com/career/)
+
+StuttgartMunichAustin
+
+- **Stuttgart** Headquarters and pilot line
+- **Munich** Office
+- **Austin** Office
+
+## Let’s talk!
+
+Questions about developing applications, the NPU, computing time, the SDK, a partnership or how to back Q.ANT? Write to us.
+
+First name (required)
+
+Last name (required)
+
+Work email (required)
+
+Enter an e-mail address like name@company.com.
+
+Company (required)
+
+IndustryPlease selectAcademia & ResearchAerospaceAutomotiveChemicals & ExtractionCommercial Data CenterConsultingDefenceEnergy & utilitiesFinance & InsuranceGeneral Mfg.GovernmentHigh-TechInvestmentIndustryIT-HardwareMarketing, Media & EventsMobility, transportation & logisticsPharma & HealthcarePhotonic ComputingPrivateQuantum ComputingResearch Data CenterSoftwareTelco
+
+TopicDeveloping applications and the SDKComputing time via IONOSNPU and NPS hardwareResearch partnershipInvesting in Q.ANTPress
+
+Message (required)
+
+I agree to receiving notifications from Q.ANT.I have read and agree to the [privacy statement](https://qant.com/privacy-policy/). (required)
+
+Website
+
+Please fill in all required fields and agree to the privacy statement.
+
+Send message
+
+## Follow the light.

@@ -1,0 +1,281 @@
+https://chipfoundry.io/
+
+Security Question
+
+Enter the numbers from the image above
+
+Error
+
+Sign Up
+
+[Explore the Catalog](https://chipfoundry.io/ip-catalog)
+
+![](https://chipfoundry.io/lib_lnlnuhLgkYnZdkSC/rd39eo6eoupqdmas.png)
+
+The Platform for Bringing Your Custom Chip Ideas to Life
+
+[Get Started Here](https://chipfoundry.io/#getstarted)
+
+Subscribe
+
+![Computer chip design](https://umsousercontent.com/lib_lnlnuhLgkYnZdkSC/j115bz4dnsyg06bt.png)
+
+ChipFoundry Partner Strip
+
+
+
+![Skywater](https://umsousercontent.com/lib_uXGJurYNpDDjOyjo/ybmg0iffgujv792c.png)
+
+![Cadence](https://umsousercontent.com/lib_uXGJurYNpDDjOyjo/xky90hra17lfn734.png)
+
+![Tiny Tapeout](https://umsousercontent.com/lib_uXGJurYNpDDjOyjo/vi7nlb9fl0qhf3y0.png)
+
+![OpenPOWER](https://umsousercontent.com/lib_uXGJurYNpDDjOyjo/g1duuxoewjzg4amy.png)
+
+![ChipMango](https://umsousercontent.com/lib_uXGJurYNpDDjOyjo/inmha9gl6fuumozz.png)
+
+![OpenSUSI](https://umsousercontent.com/lib_uXGJurYNpDDjOyjo/bqd839i75dnfh4jk.png)
+
+![Skywater](https://umsousercontent.com/lib_uXGJurYNpDDjOyjo/ybmg0iffgujv792c.png)
+
+![Cadence](https://umsousercontent.com/lib_uXGJurYNpDDjOyjo/xky90hra17lfn734.png)
+
+![Tiny Tapeout](https://umsousercontent.com/lib_uXGJurYNpDDjOyjo/vi7nlb9fl0qhf3y0.png)
+
+![OpenPOWER](https://umsousercontent.com/lib_uXGJurYNpDDjOyjo/g1duuxoewjzg4amy.png)
+
+![ChipMango](https://umsousercontent.com/lib_uXGJurYNpDDjOyjo/inmha9gl6fuumozz.png)
+
+![OpenSUSI](https://umsousercontent.com/lib_uXGJurYNpDDjOyjo/bqd839i75dnfh4jk.png)
+
+### Book your project for the CI2612 shuttle!
+
+Reserve your spot on the next shuttle for 2026.
+
+[Reserve Now](https://chipfoundry.io/reservations)
+
+### New SoC Platform! Double Wide OpenFrame
+
+For more space and more GPIOs, we have released a double wide OpenFrame
+
+[Learn More](https://platform.chipfoundry.io/marketplace/item/openframe-double-wide)
+
+### Try out ChipIgnite SoC Builder
+
+Design and Tapeout your custom SoC through our **AI-Powered** design service solution.
+
+[Learn More](https://chipfoundry.io/soc-builder)
+
+chipIgnite - ASIC Design Platform
+
+-260Interest
+
+-81Planned
+
+-53Reserved
+
+-41Committed
+
+Check out metrics from previous shuttles [here](https://platform.chipfoundry.io/shuttle-metrics).
+
+### Rapid Prototyping
+
+Delivers quick and affordable prototyping and small-batch manufacturing.
+
+Development based on open-source tools
+
+Reference designs and automated design flows
+
+Limited expertise needed
+
+Large design community
+
+### Education
+
+Hands-on chip design experience for students & attracting new talent.
+
+Open-source PDK, no legal agreements
+
+Collaboration across teams and organizations
+
+Design flows that enable accelerated learning and rapid research development
+
+### Product Developers
+
+Lowers the barrier to creating intelligent systems by eliminating the need for design expertise or initial capital.
+
+Cost-effective fabrication
+
+Access to open-source technology
+
+Large, collaborative design community
+
+Ideal for prototyping and production
+
+### [![](https://chipfoundry.io/lib_lnlnuhLgkYnZdkSC/rd39eo6eoupqdmas.png)](https://chipfoundry.io/chipignite)
+
+Chip Design, Fabrication and Bring-up for Product Companies, Startups and university programs
+
+**$14,950**per tapeout
+
+**The chipIgnite offering includes:**
+
+- Pre-built SoC design with RISC-V subsystem and peripherals
+
+- Up to 15mm² of die space with a standard I/O ring
+
+- 38 fully -configurable I/Os supporting both digital and analog signaling
+
+- Option of 100 QFN-packaged parts or Bare Die
+
+- Plug and play development board with software support
+
+- Complete RTL-to-GDSII Open Source design flow
+
+
+### [chipDiscover](https://chipfoundry.io/chipdiscover)
+
+Ideal for students, makers, university courses, or anyone curious about chip design.
+
+**Contact Us to Learn More**
+
+**The chipDiscover Kit includes:**
+
+- FPGA-base development board
+
+- Jump Starter documentations and online guides
+
+- Free access to design tools for implementing your project.
+
+- Option to manufacture your project with Tiny Tapeout
+
+- Digital Datasheet & Testing Instructions
+
+- Open-source PDK, no legal agreements
+
+
+**Accelerated Design**
+
+Leverage proven reference designs and automated flows to go from idea to implementation—fast.
+
+Beginner-Friendly
+
+No IC design experience? No problem. Our guided platform empowers anyone to create working silicon.
+
+**Rapid Prototyping**
+
+Move from concept to chip in weeks—not months—thanks to our streamlined development and tapeout
+
+**Cost-Effective**
+
+Save significantly compared to traditional ASIC development paths with our accessible, transparent pricing.
+
+![](https://umsousercontent.com/lib_lnlnuhLgkYnZdkSC/6kf0oi8snb3db7fh.png?w=1200&h=900&fit=max)
+
+[Learn More](https://chipfoundry.io/how-it-works)
+
+**Undergraduate and Graduate Courses**
+
+Provide tapeout and fabrication of student projects.
+
+Get silicon back in the following session so students can bring-up and test their projects.
+
+**Capstone projects**
+
+Support undergraduate capstone projects with silicon fabrication.
+
+Students can demonstrate their projects with working implementations.
+
+**Graduate research**
+
+Support graduate research and publications
+
+demonstrating results from fabricated designs.
+
+![ChatGPT Image Apr 18, 2025 at 08_37_51 PM-a.png](https://umsousercontent.com/lib_lnlnuhLgkYnZdkSC/05bly811eliqs74f.png)
+
+Our ongoing engagement with ChipFoundry's MPW program has been a consistently positive experience. The team continues to provide outstanding support, guiding us through every challenge with deep expertise in the open-source flow. Their reliability has not only streamlined our current processes but has also established ChipFoundry as a key partner for our future development cycles and upcoming shuttles.
+
+
+![Wernher von Braun Advanced Research Center Logo](https://umsousercontent.com/lib_uXGJurYNpDDjOyjo/7uzgalop07549hm6.png)
+
+Wernher von Braun Advanced Research Center
+
+|  | CI2612 | CI2705 | CI2709 |
+| --- | --- | --- | --- |
+| Engineering Samples | 100 QFN | 100 QFN | 100 QFN |
+| Evaluation Board | Yes | Yes | Yes |
+| Commitment Date | November 4, 2026 | March 20, 2027 | July 24, 2027 |
+| Tapeout Date | December 7, 2026 | May 19, 2027 | September 22, 2027 |
+| Delivery Date | May 25, 2027 | November 3, 2027 | March 8, 2028 |
+| Bare Die Option | ✓ | ✓ | ✓ |
+
+Check the status of current shuttles [here](https://platform.chipfoundry.io/status?filter=current).
+
+[Start Here](https://chipfoundry.io/reservations)
+
+## Get in touch to start
+
+We will get back to you shortly
+
+
+chipIgnite - ASIC Design Platform
+
+# Request Shuttle Information
+
+Interested in reserving a slot on an upcoming shuttle? Tell us about your project and we'll get you started.
+
+Do not fill this out
+
+First Name \*
+
+Last Name \*
+
+Email \*
+
+Organization
+
+Role\-\- Select your role --IC DesignerEngineering ManagerProfessor / ResearcherStudentProcurement / PurchasingExecutive / FounderOther
+
+Target Shuttle\-\- Select a shuttle --CI2712CI2709CI2705CI2612To Be Determined
+
+Tell us about your project
+
+I do not wish to receive marketing emails or newslettersSubmit
+
+This site is protected by reCAPTCHA and the Google [Privacy Policy](https://policies.google.com/privacy) and [Terms of Service](https://policies.google.com/terms) apply.
+
+Cookie Settings
+
+This website uses cookies
+
+Settings
+
+Reject AllAccept All
+
+## Cookie Settings
+
+We use cookies to improve user experience. Choose what cookie categories you allow us to use. You can read more
+about our Cookie Policy by clicking on Cookie Policy below.
+
+Essential (required)
+
+These cookies enable strictly necessary cookies for security, language support and verification of identity.
+These cookies can’t be disabled.
+
+Functionality
+
+These cookies collect data to remember choices users make to improve and give a better
+user experience. Disabling can cause some parts of the site to not work properly.
+
+Performance & Analytics
+
+These cookies help us to understand how visitors interact with our website, help us measure and analyze traffic to improve our service.
+
+Targeting & Advertising
+
+These cookies help us to better deliver marketing content and customized ads.
+
+[View Cookie Policy](https://chipfoundry.io/privacy) Save
+
+StripeM-Inner

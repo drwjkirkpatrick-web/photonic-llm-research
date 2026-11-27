@@ -1,0 +1,83 @@
+https://rootaccessguy.com/2026/11/qant-photonic-coprocessor-ai-inference.html
+
+[Skip to content](https://rootaccessguy.com/2026/11/qant-photonic-coprocessor-ai-inference.html#wp--skip-link--target)
+
+# Can a chip that computes with light take some work off an AI GPU?
+
+November 17, 2026
+
+[Emerging Technologies](https://rootaccessguy.com/emerging-technologies) · By Brian Fulcher
+
+If you run AI models for customers, a chip can finish one calculation quickly and still leave the server doing a lot of work to deliver each answer. At SC26 in Chicago, Q.ANT reported a test of a different way to divide that work. A chip used light to handle one mathematical operation while an AMD graphics processing unit helped run the language model.
+
+**Prototype or demonstration.** This label applies to the optical Fourier operation in the Gen 2+ language-model test.
+
+Last reviewed November 17, 2026.
+
+![A circuit board with a fiber cable beside a larger graphics card on a laboratory bench.](https://i0.wp.com/rootaccessguy.com/wp-content/uploads/2026/11/photonic-coprocessor-ai-inference-concept.png?resize=1672%2C941&ssl=1)AI-generated conceptual illustration of a photonic coprocessor alongside a graphics card.
+
+## What changed
+
+On November 17, 2026, [Q.ANT announced the NPU Gen 2+ and reported the SC26 demonstration](https://qant.com/news/q-ant-unveils-npu-gen-2-plus-photonic-fourier-transforms-power-large-language-model/). The public summary of its [technical paper with AMD](https://qant.com/whitepaper/?paper=amd-hybrid) identifies an AMD Instinct MI210 GPU and a language model with around one billion parameters. Inference is the work of running an already-trained model. Q.ANT says its optical processor performed discrete Fourier transforms in a model design that used them in place of a conventional attention layer.
+
+## How the optical part works
+
+A discrete Fourier transform rewrites a series of numbers as a mixture of repeating patterns. That makes it useful in signal processing. It can also mix information across the pieces of text a model processes. The [2022 FNet research paper](https://aclanthology.org/2022.naacl-main.319/) is an earlier example of Fourier mixing in a language model. Q.ANT’s test combined a GPU with a coprocessor that implements the transform optically.
+
+The optical circuit uses how light waves combine to carry out that calculation. The model still has other computations to do, and values have to move between the electronic and optical parts of the system. The speed of the transform is one piece of the time it takes to deliver an answer.
+
+## What can be used today
+
+[IONOS announced a separate pilot on November 9, 2026](https://www.ionos.com/newsroom/news/ionos-and-q-ant-launch-photonic-computing-pilot/). Approved applicants can test workloads on the earlier Gen 2 processor in a German data centre. Q.ANT says it is extending its developer toolkit for Gen 2+ and plans commercial systems combining the two processors in the second half of 2027. The launch account gives no current public purchase or hosted access to the specific Gen 2+ demonstration setup.
+
+## What the demo leaves open
+
+The public summaries describe a working hybrid test and leave open how it compares with a GPU-only server on the same task at the same output quality. A Fourier-based model can behave differently from a model that uses conventional attention. The public material reviewed here gave no comparable whole-server energy per answer, latency or sustained throughput figure. The full technical paper is offered by request, so its methods and any additional figures were unavailable for this review.
+
+## Root Access Take
+
+For infrastructure teams, the useful question is what a split between electronics and optics costs to operate. The comparison should include data transfers, conversion to and from light, and the software changes needed to use the accelerator. A successful demonstration gives teams a workload to measure. The case for deployment depends on the total service cost and whether users get comparable answers.
+
+## What to watch next
+
+Look for independent tests on the same task at matched output quality, with whole-server power, response times and throughput reported together. It will also matter whether developers can run the Fourier operation on their own workloads and reproduce the results outside the conference setting.
+
+## Primary sources
+
+[Q.ANT’s November 17 SC26 announcement.](https://qant.com/news/q-ant-unveils-npu-gen-2-plus-photonic-fourier-transforms-power-large-language-model/)
+
+[Q.ANT and AMD technical paper listing and public summary, November 2026.](https://qant.com/whitepaper/?paper=amd-hybrid)
+
+[IONOS announcement of the Gen 2 pilot, November 9, 2026.](https://www.ionos.com/newsroom/news/ionos-and-q-ant-launch-photonic-computing-pilot/)
+
+[FNet research paper, July 2022.](https://aclanthology.org/2022.naacl-main.319/)
+
+Related reading on Root Access Guy. [Why AI networks are bringing light closer to the chip.](https://rootaccessguy.com/2026/10/co-packaged-optics-ai-networking-explained.html)
+
+### Like this:
+
+LikeLoading…
+
+## Share this article
+
+- [Share on X (Opens in new window)X](https://rootaccessguy.com/2026/11/qant-photonic-coprocessor-ai-inference.html?share=twitter&nb=1)
+- [Share on Facebook (Opens in new window)Facebook](https://rootaccessguy.com/2026/11/qant-photonic-coprocessor-ai-inference.html?share=facebook&nb=1)
+- [Share on LinkedIn (Opens in new window)LinkedIn](https://rootaccessguy.com/2026/11/qant-photonic-coprocessor-ai-inference.html?share=linkedin&nb=1)
+- [Share on WhatsApp (Opens in new window)WhatsApp](https://rootaccessguy.com/2026/11/qant-photonic-coprocessor-ai-inference.html?share=whatsapp&nb=1)
+- [Share on Email (Opens in new window)Email](mailto:?subject=%5BShared%20Post%5D%20Can%20a%20chip%20that%20computes%20with%20light%20take%20some%20work%20off%20an%20AI%20GPU%3F&body=https%3A%2F%2Frootaccessguy.com%2F2026%2F11%2Fqant-photonic-coprocessor-ai-inference.html&share=email)
+- [Share on Bluesky (Opens in new window)Bluesky](https://rootaccessguy.com/2026/11/qant-photonic-coprocessor-ai-inference.html?share=bluesky&nb=1)
+- [Share using Native toolsShare / copy linkCopied to clipboard](https://rootaccessguy.com/2026/11/qant-photonic-coprocessor-ai-inference.html)
+
+Subscribe
+
+[Toggle photo metadata visibility](https://rootaccessguy.com/2026/11/qant-photonic-coprocessor-ai-inference.html#)[Toggle photo comments visibility](https://rootaccessguy.com/2026/11/qant-photonic-coprocessor-ai-inference.html#)
+
+Loading Comments...
+
+Write a Comment...
+
+Email (Required)Name (Required)Website
+
+[Download image](https://rootaccessguy.com/2026/11/qant-photonic-coprocessor-ai-inference.html#)
+
+%d

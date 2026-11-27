@@ -1,0 +1,104 @@
+https://aiwiki.ai/wiki/lumai
+
+[Skip to content](https://aiwiki.ai/wiki/lumai#main-content)
+
+## Citation and evidence
+
+Close ×
+
+[Skip to article outline](https://aiwiki.ai/wiki/lumai#article-outline)
+
+Article outline7
+
+**Lumai** is a British optical-computing startup developing [AI accelerator](https://aiwiki.ai/wiki/ai_accelerator) hardware that performs the matrix mathematics behind [neural network](https://aiwiki.ai/wiki/neural_network) s using beams of light rather than electric current. Spun out of physics research at the University of Oxford and based near Oxford, the company is trying to address one of the most stubborn problems in modern AI: the electrical power and cost of running large models at scale. Its pitch is that moving the heaviest arithmetic of [AI inference](https://aiwiki.ai/wiki/inference) out of silicon transistors and into photonics can deliver far more computation per watt than conventional electronic chips.[\[1\]](https://aiwiki.ai/wiki/lumai#cite_note-1)[\[2\]](https://aiwiki.ai/wiki/lumai#cite_note-2)
+
+![Lumai logo](https://aiwiki.ai/images/site-2026-10-28-lumai-logo-9915bb3d86fc-tile.png)Lumai logo, from the official website [lumai.ai](https://lumai.ai/). Trademark of its owner.
+
+Lumai sits in a small but growing field betting that optical computing is finally ready for commercial AI workloads. What sets its approach apart is the use of free-space optics, where light travels through open three-dimensional space rather than being confined to waveguides [etched](https://aiwiki.ai/wiki/etched) onto a chip, which the company argues sidesteps the scaling limits that have held back integrated silicon photonics.[\[3\]](https://aiwiki.ai/wiki/lumai#cite_note-3)
+
+## Origins and founders [Edit this section](https://aiwiki.ai/wiki/lumai/edit?section=origins-and-founders "Edit this section")
+
+Lumai was incorporated in January 2022 as a University of Oxford spinout, building on optical-neural-network research carried out in the university's Department of Physics. Lumai's own materials trace the underlying research and spinout activity to 2021.[\[2\]](https://aiwiki.ai/wiki/lumai#cite_note-2)[\[4\]](https://aiwiki.ai/wiki/lumai#cite_note-4)
+
+The founding team brought together five people with backgrounds in optics, [machine learning](https://aiwiki.ai/wiki/machine_learning), and physics: Tim Weil, Xianxin Guo, Thomas Barrett, James Spall, and A. I. (Alex) Lvovsky, a professor in Oxford's Department of Physics known for work in quantum optics and optical machine learning.[\[1\]](https://aiwiki.ai/wiki/lumai#cite_note-1)[\[5\]](https://aiwiki.ai/wiki/lumai#cite_note-5) Guo and Spall did much of the foundational research; their 2022 paper in the journal Optica, co-authored with Lvovsky, described a way to train optical neural networks in which the computations are carried out optically and the training gradients are approximated using passive optical components.[\[6\]](https://aiwiki.ai/wiki/lumai#cite_note-6) That work, along with a pending US patent titled "Optical multiplication system and optical multiplication method," underpins the company's technology.[\[3\]](https://aiwiki.ai/wiki/lumai#cite_note-3)
+
+Tim Weil served as the founding chief executive. By the time Lumai launched its first commercial system in 2026, Xianxin Guo had taken over as chief executive and co-founder, while Phillip Burr led product.[\[2\]](https://aiwiki.ai/wiki/lumai#cite_note-2)[\[7\]](https://aiwiki.ai/wiki/lumai#cite_note-7) The company completed Intel Ignite's London accelerator program and won "Best Overall Technology" at the Global OCP Future Technologies Symposium.[\[3\]](https://aiwiki.ai/wiki/lumai#cite_note-3)
+
+## How optical matrix multiplication works [Edit this section](https://aiwiki.ai/wiki/lumai/edit?section=how-optical-matrix-multiplication-works "Edit this section")
+
+Most of the computation in a [transformer](https://aiwiki.ai/wiki/transformers)-based model is [matrix multiplication](https://aiwiki.ai/wiki/matrix_multiplication): large grids of numbers multiplied and summed, over and over. On a [GPU](https://aiwiki.ai/wiki/gpu) or other electronic accelerator, this work is done by transistors switching billions of times per second, and a large share of the energy goes into moving data rather than into the math itself.
+
+Lumai's idea is to let physics do the arithmetic. Numbers are encoded onto light, for example in the brightness or amplitude of beams, and when those beams pass through optical elements and combine, the multiplication and accumulation happen as a consequence of how light behaves. The company calls the core of its processor an "optical matrix multiplier," and more precisely it performs optical matrix-vector multiplication, the dominant operation in inference.[\[1\]](https://aiwiki.ai/wiki/lumai#cite_note-1)[\[3\]](https://aiwiki.ai/wiki/lumai#cite_note-3) Because many values can travel through the same optical volume in parallel, a single pass can carry out a large number of multiply-accumulate operations at once.
+
+The distinctive part is that Lumai uses free-space optics in three dimensions. Instead of squeezing light through waveguides patterned on a two-dimensional chip, as integrated silicon photonics does, Lumai sends beams through a 3D volume. The company frames this as a way to "overcome the two-dimensional constraints of conventional chips" and to get past the scaling problems that have limited integrated photonics.[\[2\]](https://aiwiki.ai/wiki/lumai#cite_note-2)[\[3\]](https://aiwiki.ai/wiki/lumai#cite_note-3) Working in three dimensions and across multiple wavelengths, in principle, gives more room to grow the size of the matrices being computed.
+
+The systems are not purely optical. Lumai uses a hybrid electro-optical architecture: a digital electronic section handles system control, data movement, and the parts of the model that are not large matrix multiplications, while an optical tensor engine handles the bulk of the inference math.[\[2\]](https://aiwiki.ai/wiki/lumai#cite_note-2)[\[8\]](https://aiwiki.ai/wiki/lumai#cite_note-8) This split is common in practical optical-computing designs, because tasks such as memory, control logic, and [nonlinear](https://aiwiki.ai/wiki/nonlinear) [activation function](https://aiwiki.ai/wiki/activation_function) s are still easier to do electronically.
+
+## Performance claims and roadmap [Edit this section](https://aiwiki.ai/wiki/lumai/edit?section=performance-claims-and-roadmap "Edit this section")
+
+Lumai's headline claims are ambitious and should be read as company projections rather than independently audited benchmarks. The company says its design can deliver up to 50 times the performance of silicon-only accelerators while using about 10 percent of the power, and can cut the cost of inference to roughly one-tenth of current solutions.[\[1\]](https://aiwiki.ai/wiki/lumai#cite_note-1)[\[2\]](https://aiwiki.ai/wiki/lumai#cite_note-2) It has also cited a longer-term technology speed limit of up to 10^17 (100 quadrillion) operations per second.[\[5\]](https://aiwiki.ai/wiki/lumai#cite_note-5)
+
+Trade press has put more concrete numbers on the near-term product. According to EE Times, an early Lumai accelerator was planned as a PCIe card delivering around 8,000 INT8 TOPS (8 peta-operations per second) while drawing about 500 watts, roughly 16 TOPS per watt, with a 4U air-cooled rack shelf holding two optical processors for about 16,000 TOPS combined. Volume production was still a couple of years out, and future generations could improve through higher speeds, wider vectors, and wavelength multiplexing.[\[8\]](https://aiwiki.ai/wiki/lumai#cite_note-8)
+
+In April 2026, Lumai announced its first commercial system, the Lumai Iris inference server, which it described as the first optical computing system to run billion-parameter [large language models](https://aiwiki.ai/wiki/large_language_model) in real time. The company said the system ran real-time inference on Meta's [Llama](https://aiwiki.ai/wiki/llama) 3.1 8B and 70B models, with what it described as up to 90 percent lower energy consumption than conventional architectures.[\[7\]](https://aiwiki.ai/wiki/lumai#cite_note-7)[\[9\]](https://aiwiki.ai/wiki/lumai#cite_note-9) The Iris line is planned as a family of servers named Nova, Aura, and Tetra; Iris Nova was the first to ship for evaluation by [hyperscaler](https://aiwiki.ai/wiki/hyperscaler) s, [neocloud](https://aiwiki.ai/wiki/neocloud) s, enterprises, and research institutions.[\[7\]](https://aiwiki.ai/wiki/lumai#cite_note-7)
+
+Expand table
+
+| Item | Detail | Source / status |
+| --- | --- | --- |
+| Approach | Free-space 3D optical matrix-vector multiplication | Company / EE Times |
+| Architecture | Hybrid electro-optical; optical tensor engine plus digital control | Company / The Register |
+| Headline claim | ~50x performance, ~10% power vs silicon-only | Company projection |
+| Early card (planned) | ~8,000 INT8 TOPS, ~500 W, ~16 TOPS/W, PCIe | EE Times reporting |
+| First product (2026) | Lumai Iris (Nova, Aura, Tetra); ran Llama 3.1 8B and 70B | Company announcement |
+| 2029 target | Iris Tetra at ~1 exaOPS within a 10 kW power budget | The Register |
+
+## Expanded article table
+
+Close ×
+
+For the long term, Lumai told The Register it expects its Iris Tetra systems to reach about one exaOPS within a 10 kilowatt power budget by 2029.[\[10\]](https://aiwiki.ai/wiki/lumai#cite_note-10) These roadmap figures depend on milestones the company has not yet demonstrated, so they remain targets rather than shipped specifications.
+
+## Funding [Edit this section](https://aiwiki.ai/wiki/lumai/edit?section=funding "Edit this section")
+
+Lumai's growth has been backed by a series of investments. Early support came from IP Group and Runa Capital, and in February 2023 the company won a £1.1 million Innovate UK Smart Grant to commercialise its work on all-optical network training and "deep optics."[\[4\]](https://aiwiki.ai/wiki/lumai#cite_note-4)[\[11\]](https://aiwiki.ai/wiki/lumai#cite_note-11)
+
+In April 2025, at the Optical Fiber Communication conference in San Francisco, Lumai announced a round of more than $10 million led by Constructor Capital, with continued backing from IP Group and new investors PhotonVentures, Journey Ventures, LIFTT, Qubits Ventures, State Farm Ventures, and TIS Inc.[\[1\]](https://aiwiki.ai/wiki/lumai#cite_note-1)[\[12\]](https://aiwiki.ai/wiki/lumai#cite_note-12) The company said it would use the money to advance product development, roughly double its headcount, and expand its presence in the United States.[\[1\]](https://aiwiki.ai/wiki/lumai#cite_note-1)
+
+## Competitive and technical context [Edit this section](https://aiwiki.ai/wiki/lumai/edit?section=competitive-and-technical-context "Edit this section")
+
+
+[... middle omitted — see footer ...]
+
+07. [^1](https://aiwiki.ai/wiki/lumai#cite_ref-7) [^2](https://aiwiki.ai/wiki/lumai#cite_ref-7-2) [^3](https://aiwiki.ai/wiki/lumai#cite_ref-7-3) HPCwire / AIwire. "Lumai Debuts Iris Optical Compute System for Real-Time LLM Inference." April 28, 2026. [hpcwire.com/...-system-for-real-time-llm-inference](https://www.hpcwire.com/aiwire/2026/04/28/lumai-debuts-iris-optical-compute-system-for-real-time-llm-inference/ "https://www.hpcwire.com/aiwire/2026/04/28/lumai-debuts-iris-optical-compute-system-for-real-time-llm-inference/")
+08. [^1](https://aiwiki.ai/wiki/lumai#cite_ref-8) [^2](https://aiwiki.ai/wiki/lumai#cite_ref-8-2) [^3](https://aiwiki.ai/wiki/lumai#cite_ref-8-3) EE Times. "Lumai Tackles Photonic's Issues with Free Space Optics." [eetimes.com/...onics-issues-with-free-space-optics](https://www.eetimes.com/lumai-tackles-photonics-issues-with-free-space-optics/ "https://www.eetimes.com/lumai-tackles-photonics-issues-with-free-space-optics/")
+09. [^](https://aiwiki.ai/wiki/lumai#cite_ref-9) Interesting Engineering. "UK firm unveils world's first optical system for real-time LLM inference." 2026. [interestingengineering.com/...-computing-system-ai](https://interestingengineering.com/innovation/worlds-first-optical-computing-system-ai "https://interestingengineering.com/innovation/worlds-first-optical-computing-system-ai")
+10. [^1](https://aiwiki.ai/wiki/lumai#cite_ref-10) [^2](https://aiwiki.ai/wiki/lumai#cite_ref-10-2) The Register. "Inference is giving AI chip startups a 2nd chance to shine." May 3, 2026. [theregister.com/...inference\_is\_giving\_ai\_chip](https://www.theregister.com/2026/05/03/inference_is_giving_ai_chip/ "https://www.theregister.com/2026/05/03/inference_is_giving_ai_chip/")
+11. [^](https://aiwiki.ai/wiki/lumai#cite_ref-11) eeNews Europe. "UK funds startup Lumai for optical AI." [eenewseurope.com/...s-startup-lumai-for-optical-ai](https://www.eenewseurope.com/en/uk-funds-startup-lumai-for-optical-ai/ "https://www.eenewseurope.com/en/uk-funds-startup-lumai-for-optical-ai/")
+12. [^](https://aiwiki.ai/wiki/lumai#cite_ref-12) Tech.eu. "Lumai secures over $10M investment for optical processing tech." April 2, 2025. [tech.eu/...-investment-for-optical-processing-tech](https://tech.eu/2025/04/02/lumai-secures-over-10m-investment-for-optical-processing-tech/ "https://tech.eu/2025/04/02/lumai-secures-over-10m-investment-for-optical-processing-tech/")
+
+Show all 12 references
+
+## Improve this article
+
+Add missing citations, update stale details, or write a clearer explanation. Anyone can edit: changes go live when you publish, and every edit is checked by an editor.
+
+5 revisions·v5 · 1,690 words · [full history](https://aiwiki.ai/wiki/lumai/history)
+
+Fact-checks are independent of edits: a reviewer re-verifies the article against its sources and stamps the date. [How we verify](https://aiwiki.ai/policies/verifiability)
+
+Research and drafting on this wiki are AI-assisted, under named human editorial standards. [How AI is used here](https://aiwiki.ai/policies/ai-transparency)
+
+Cite this page: AI Wiki. "Lumai." aiwiki.ai, updated 28 Oct 2026. CC BY 4.0. https://aiwiki.ai/wiki/lumai
+
+Report an issue [Edit article](https://aiwiki.ai/wiki/lumai/edit)
+
+## What links here
+
+[Nvidia](https://aiwiki.ai/wiki/nvidia)
+
+──────── [TRUNCATED] ────────
+Showing 10,767 chars (head) + 3,275 chars (tail) of 21,766 total clean characters.
+Full text saved to: /home/walker/.hermes/cache/web/aiwiki.ai-e0a1439f04.md
+To read the omitted middle: read_file path="/home/walker/.hermes/cache/web/aiwiki.ai-e0a1439f04.md" offset=68 limit=200  (the file is the complete page; raise/lower offset to page through it).
+─────────────────────────────

@@ -1,0 +1,1122 @@
+https://europractice-ic.com/schedules-prices-2026/
+
+Manage Consent
+
+We use cookies to optimize our website and our service.
+
+FunctionalFunctional
+Always active
+
+The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.
+
+PreferencesPreferences
+
+The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.
+
+StatisticsStatistics
+
+The technical storage or access that is used exclusively for statistical purposes.The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.
+
+MarketingMarketing
+
+The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.
+
+- [Manage options](https://europractice-ic.com/cookie-policy-eu/#cmplz-manage-consent-container)
+- [Manage services](https://europractice-ic.com/cookie-policy-eu/#cmplz-cookies-overview)
+- [Manage {vendor\_count} vendors](https://europractice-ic.com/cookie-policy-eu/#cmplz-tcf-wrapper)
+- [Read more about these purposes](https://cookiedatabase.org/tcf/purposes/)
+
+AcceptDenyPreferencesSave preferences [Preferences](https://europractice-ic.com/cookie-policy-eu/#cmplz-manage-consent-container)
+
+- [Cookie Policy](https://europractice-ic.com/cookie-policy-eu/)
+- [Privacy Policy](https://europractice-ic.com/privacy-policy/)
+- [{title}](https://europractice-ic.com/schedules-prices-2026/#)
+
+# SCHEDULES & PRICES
+
+# 2026
+
+[Home](https://europractice-ic.com/ "Home")
+
+Schedules 2026
+
+[Go to Schedules & Prices 2027](https://europractice-ic.com/schedules-prices-2027)
+
+# 2026 RUN SCHEDULES AND PRICES
+
+On this page you can find General  MPW and mini@sic run schedules and prices for **2026**.
+
+If you need the **2025** schedules, please [click here](https://europractice-ic.com/schedules-prices-2025/).
+
+What are Standard and Discounted prices?
+
+There are two prices in the Europractice lists: Discounted and Standard.
+
+##### DISCOUNTED PRICE
+
+Three conditions should be met for Discounted prices:
+
+- Customer is an academic institution or a research facility from one of the 27 EU countries together with Albania, Armenia, Azerbaijan, Bosnia-Herzegovina, Georgia, Iceland, Israel, Liechtenstein, North Macedonia, Moldova, Montenegro, Norway, Switzerland, Turkey, Serbia, the UK and Ukraine.
+- Customer is a registered Europractice member who has paid the Full-IC annual membership fee.
+- The intended design will be done for educational purposes or for publicly funded research.
+
+##### STANDARD PRICE
+
+Standard prices apply to all other customers.
+
+Expand All
+
+Collapse All
+
+To reserve your seat on a run, please register your design in the [Registration Form](https://portal.imec-int.com/) or [contact](https://europractice-ic.com/contact-us/) the Europractice partner responsible for the technology.
+
+ams OSRAM
+
+MPW
+
+MPW
+
+| ams OSRAM MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ams OSRAM 0.18µ CMOS at C18C6SG<br>6M/1P/HR/MIM/TW (Triple-well), 1.8V/3.3V |  |  |  |  |  | 2 |  |  |  | 19 |  |  |
+| ams OSRAM 0.18µ CMOS <br>6M/1P/HR/MIM/TW (Triple-well), 1.8V/5.0V |  |  |  |  |  |  |  |  |  | 19 |  |  |
+| ams OSRAM 0.35µ CMOS C35B4C3 4M/2P/HR/5V IO |  |  | 23 |  |  |  | 13 |  |  |  | 2 |  |
+| ams OSRAM 0.35µ CMOS C35B4O1 4M/2P/HR/5V IO <br>ARC photodiode in EPI layer |  |  | 23 |  |  |  | 13 |  |  |  | 2 |  |
+| ams OSRAM 0.35µ HV CMOS H35B4D3 120V 4M/2P/HP |  |  |  |  | 29 |  |  |  |  |  | 23 |  |
+| ams OSRAM 0.35µ HV CMOS OPTO 4M/2P/HP<br>BARC photodiode in Epi layer |  |  |  |  | 29 |  |  |  |  |  | 23 |  |
+| Passive Interposer<br>(TSV, RDL, Bumping) |  |  | 23 |  |  |  |  |  |  |  | 2 |  |
+
+**Important notes:** Dates are **GDS submission** deadlines. **Design Registration** and **Export Control** must be done at least **2 weeks** in advance.
+
+| ams OSRAM<br>MPW Pricelist | Standard<br>EUR / mm² | Discounted<br>EUR / mm² |
+| --- | --- | --- |
+| ams OSRAM 0.18µ CMOS atC18C6SH 6M/1P/HRP/TW (Triple-well), 1.8V/3.3V | 1,650 3 | 1,500 3 |
+| ams OSRAM 0.35µ CMOS C35B4C3 4M/2P/HR/5V IO | 640 1 | 580 1 |
+| ams OSRAM 0.35µ CMOS C35OPTO 4M/2P/5V | 800 2 | 700 2 |
+| ams OSRAM 0.35µ HV CMOS H35B4D3 120V 4M | 880 1 | 800 1 |
+
+**Important notes:**
+
+1 Price = area (mm2) \\* price/mm2 with min. fabrication cost equivalent to 10mm2
+
+2 Price = area (mm2) \\* price/mm2 with min. fabrication cost equivalent to 20mm2
+
+3 Price = area (mm2) \\* price/mm2 with min. fabrication cost equivalent to 5.5mm2
+
+EM Microelectronic
+
+MPW
+
+MPW
+
+| EM Microelectronic MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| EM Microelectronic ALP011 |  |  |  | 10 |  |  |  | 28 |  |  |  |  |
+
+**Important note:** Please note that it is mandatory for participants in a run to complete their reservation **3 weeks** before the first submission deadline to CIME-P indicated in the table above.
+
+| EM Microelectronic <br>MPW Pricelist | Standard<br>EUR / mm² | Additional area<br>beyond 5 mm² | Discount<br>EUR / project |
+| --- | --- | --- | --- |
+| EM Microelectronic ALP011 | 2,925 | 1,950 | 600 |
+
+Fraunhofer IISB
+
+MPW
+
+MPW
+
+| Fraunhofer IISB | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 4H-SiC CMOS HIGH TEMPERATURE |  |  |  | 13 |  |  |  |  |  |  |  |  |
+
+**Important notes:**
+
+Dates are **GDS** submission deadlines. To participate in a process run, customers must have a valid NDA and register at least 4 weeks in advance. Please consult the latest PDK release for complete specifications and guidelines. For NDA, PDK download, and registration please contact [silicon-asic@iis.fraunhofer.de](mailto:silicon-asic@iis.fraunhofer.de) .
+
+| Fraunhofer IISB<br>Pricelist | Standard<br>EUR / block | Discount<br>EUR / block |
+| --- | --- | --- |
+| 4H-SiC CMOS HIGH TEMPERATURE (2.5mm x 5mm)1 | 10,900 | 9,900 |
+| 4H-SiC CMOS HIGH TEMPERATURE (5mm x 5mm)2 | 21,250 | 19,250 |
+
+**Important notes:**
+
+1 Max. design surface: 2.35mm x 4.85mm
+
+2 Max. design surface: 4.85mm x 4.85mm
+
+Larger chip sizes and pricing are available on request.
+
+GlobalFoundries
+
+MPW
+
+MPW
+
+mini@sic
+
+mini@sic
+
+| GLOBALFOUNDRIES MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GLOBALFOUNDRIES SiGe 8XP |  |  | 17 |  |  |  |  | 31 |  |  |  |  |
+| GLOBALFOUNDRIES 130nm BCDlite – Gen2 |  | 8 |  |  |  |  |  | 24 |  |  |  |  |
+| GLOBALFOUNDRIES 55 nm BCDlite/BCD/LPX |  |  | 23 |  |  | 1 |  | 31 |  |  |  |  |
+| GLOBALFOUNDRIES 45RFE |  |  |  | 20 |  |  |  |  | 15 |  |  |  |
+| GLOBALFOUNDRIES 45nm RFSOI |  | 9 |  |  |  |  | 14 |  |  |  |  |  |
+| GLOBALFOUNDRIES 45nm SPCLO – Silicon Photonics |  |  |  | 13 |  |  |  | 11 |  |  |  | 21 |
+| GLOBALFOUNDRIES 28 nm SLPe |  |  | 2 |  |  | 1 |  |  | 7 |  |  |  |
+| GLOBALFOUNDRIES 28 nm SLPe – FeFET |  |  | 2 |  |  | 1 |  |  | 7 |  |  |  |
+| GLOBALFOUNDRIES 22 nm FDSOI | 27 |  | 16 |  | 4 | 30 |  | 17 |  | 5 | 16 | 21 |
+| GLOBALFOUNDRIES 12 nm LP+ |  |  | 26 |  |  |  | 28 |  |  | 5 |  | 1 |
+| GLOBALFOUNDRIES 180 MCU (open-source PDK) |  |  |  | 26 |  |  | 19 |  |  |  |  |  |
+
+**Important notes:** Dates are **Registration** deadlines after which designs cannot be accepted.
+
+Final GDSII file must be submitted within **6 weeks** after this date.
+
+A **cancellation fee** is applicable if the registration is cancelled later than 2 weeks after the Registration deadline or if the customer is unable to provide a DRC-clean GDS before the Tapeout deadline.
+
+| GLOBALFOUNDRIES <br>MPW Pricelist | Standard<br>EUR / mm² | Discounted<br>EUR / mm² |
+| --- | --- | --- |
+| GLOBALFOUNDRIES SiGe 8XP | 5,060 1 | 4,600 1 |
+| GLOBALFOUNDRIES 130 nm BCDlite | 1,760 1 | 1,600 1 |
+| GLOBALFOUNDRIES 55 nm BCDlite | 5,170 2 | 4,700 2 |
+| GLOBALFOUNDRIES 45RFE | 9,350 1 | 8,500 1 |
+| GLOBALFOUNDRIES 45RFSOI | 9,350 1 | 8,500 1 |
+| GLOBALFOUNDRIES 45nm SPCLO -Silicon Photonics (price per fixed block 5mm x 5mm) | 242,000 | 220,000 |
+| GLOBALFOUNDRIES 28 nm SLPe | 12,430 3 | 11,300 3 |
+| GLOBALFOUNDRIES 28 nm SLPe – FeFET | 15,080 3 | 13,950 3 |
+| GLOBALFOUNDRIES 22 nm FDSOI | 17,820 3 | 16,200 3 |
+| GLOBALFOUNDRIES 12 nm LP+ | 27,500 3 | 25,000 3 |
+| GLOBALFOUNDRIES 180 MCU (Open PDK) | 913 4 | 830 4 |
+
+**Important notes:**
+
+1 Price = area (mm²) \* price/mm² with min. fabrication cost equivalent to 12 mm². Any edge length between 1.0 mm to 11 mm is possible. The mentioned die size is referred to the Pre-Shrink die size.
+
+2 Price = area (mm²) \* price/mm² with min. fabrication cost equivalent to 9 mm². Any edge length between 1.0 mm to 11 mm is possible. The mentioned die size is referred to the Pre-Shrink die size.
+
+3 Price = area (mm²) \* price/mm² with min. fabrication cost equivalent to 4 mm². The mentioned die size is referred to the Pre-Shrink die size.
+
+4 Price = area (mm²) \* price/mm² with min. fabrication cost equivalent to 6 mm². The mentioned die size is referred to the Pre-Shrink die size.
+
+| GLOBALFOUNDRIES MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| GLOBALFOUNDRIES SiGe 8XP |  |  | 17 |  |  |  |  | 31 |  |  |  |  |
+| GLOBALFOUNDRIES 130nm BCDlite – Gen2 |  | 8 |  |  |  |  |  | 24 |  |  |  |  |
+| GLOBALFOUNDRIES 55 nm BCDlite/BCD/LPX |  |  | 23 |  |  | 1 |  | 31 |  |  |  |  |
+| GLOBALFOUNDRIES 45RFE |  |  |  | 20 |  |  |  |  | 15 |  |  |  |
+| GLOBALFOUNDRIES 45nm RFSOI |  | 9 |  |  |  |  | 14 |  |  |  |  |  |
+| GLOBALFOUNDRIES 45nm SPCLO – Silicon Photonics |  |  |  | 13 |  |  |  | 11 |  |  |  | 21 |
+| GLOBALFOUNDRIES 28 nm SLPe |  |  | 2 |  |  | 1 |  |  | 7 |  |  |  |
+| GLOBALFOUNDRIES 28 nm SLPe – FeFET |  |  | 2 |  |  | 1 |  |  | 7 |  |  |  |
+| GLOBALFOUNDRIES 22 nm FDSOI | 27 |  | 16 |  | 4 | 30 |  | 17 |  | 5 | 16 | 21 |
+| GLOBALFOUNDRIES 12 nm LP+ |  |  | 26 |  |  | 28 |  |  |  | 5 |  | 1 |
+| GLOBALFOUNDRIES 180 MCU (open-source PDK) |  |  |  | 26 |  |  | 19 |  |  |  |  |  |
+
+**Important notes:**
+
+_The mini@sic model of GlobalFoundries is available only f **or universities and research institutes**._
+
+Dates are **Registration** deadlines after which designs cannot be accepted.
+
+Final GDSII file must be submitted within **6 weeks** after this date.
+
+A **cancellation fee** is applicable if the registration is cancelled later than 2 weeks after the Registration deadline or if the customer is unable to provide a DRC-clean GDS before the Tapeout deadline.
+
+| GLOBALFOUNDRIES <br>mini@sic Pricelist | Standard<br>EUR / mm 2 | Discounted<br>EUR / mm 2 |
+| --- | --- | --- |
+| GLOBALFOUNDRIES SiGe 8XP | 7,260 1 | 6,600 1 |
+| GLOBALFOUNDRIES 130nm BCDlite – Gen2 | 3,080 2 | 2,800 2 |
+| GLOBALFOUNDRIES 55 nm BCDlite | 7,920 1 | 7,200 1 |
+| GLOBALFOUNDRIES 45RFE | 12,320 1 | 11,200 1 |
+| GLOBALFOUNDRIES 45RFSOI | 12,320 1 | 11,200 1 |
+| GLOBALFOUNDRIES 45nm SPCLO -Silicon Photonics | 154,000 4 | 140,000 4 |
+| GLOBALFOUNDRIES 28 nm SLPe | 18,370 3 | 16,700 3 |
+| GLOBALFOUNDRIES 28 nm SLPe – FeFET | 22,070 3 | 19,400 3 |
+| GLOBALFOUNDRIES 22 nm FDSOI | 23,980 3 | 21,800 3 |
+| GLOBALFOUNDRIES 12 nm LP+ | 36,300 3 | 33,000 3 |
+
+**Important notes:**
+
+1 Price = area (mm²) \* price/mm² with min. fabrication cost equivalent to 2.5 mm². The mentioned die size is referred to the Pre-Shrink die size.
+
+2 Price = area (mm²) \* price/mm² with min. fabrication cost equivalent to 5 mm². The mentioned die size is referred to the Pre-Shrink die size.
+
+3 Price = area (mm²) \* price/mm² with min. fabrication cost equivalent to 1 mm².The mentioned die size is referred to the Pre-Shrink die size.
+
+4 Price = fixed block size of 5mm x 2.455mm or 2.455mm x 5mm.
+
+IHP
+
+MPW
+
+MPW
+
+mini@sic
+
+mini@sic
+
+| IHP MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SG25H7\_EPIC A photonic BiCMOS technology |  |  |  |  |  |  |  |  |  | 2 |  |  |
+| IHP SG13S SiGe:C Bipolar/Analog, Ft/Fmax= 250/340GHz, 7M/MIM, optional with TSV |  |  |  |  | 5 |  | 27 |  |  |  |  | 7 |
+| IHP MEMRES (RRAM) fully CMOS integrated memristive module for SG13G2 technology |  |  |  |  | 5 |  |  |  |  |  |  | 7\*\*\* |
+| IHP SG13SCu FEOL process SG13S together with 8 layer Cu BEOL from X-FAB |  |  |  |  |  |  | 27 |  |  |  |  | 7 |
+| IHP SG13CMOS SiGe:C includes all features of SG13G2 but not HBT |  |  | 6\* |  |  | 19\* |  |  |  | 23\* |  |  |
+| IHP SG13CMOS5L SiGe:C A CMOS technology offered for open-source education designs, includes FEOL SG13CMOS |  |  | 6\* |  |  | 19\* |  |  |  | 23\* |  |  |
+| IHP SG13G2 SiGe:C Bipolar/Analog, Ft/Fmax= 350/450GHz, 7M/MIM, optional with TSV |  |  |  |  | 5 |  | 27 |  |  |  |  | 7 |
+| IHP SG13CMOS, includes all features of SG13G2 but not HBT, CMOS 7M/MIM, based on SG13G2 PDK |  |  |  |  | 5 |  | 27 |  |  |  |  | 7 |
+| IHP SG13G2Cu FEOL process SG13G2 together with 8 layer Cu BEOL from X-FAB |  | 13 |  |  |  |  | 27 |  |  |  |  | 7 |
+| IHP SG13G3 FEOL, the same FEOL process SG13G3Cu, with Al-BEOL option |  |  |  |  |  |  | 27 |  |  |  |  | 7 |
+| IHP SG13G3Cu SiGe:C Bipolar/Analog, highest performance HBT’s, FEOL process with Cu BEOL from X-FAB |  | 13 |  |  |  |  | 27 |  |  |  |  | 7 |
+| IHP SG25H7\_PIC Incl. additional photonic design layers along with BiCMOS BEOL layers on SOI wafers | 16 |  |  |  |  |  |  |  |  |  |  |  |
+| IHP BEOL SG13 (M1 and Metal Layers Above), optional TSV |  |  |  |  | 15\*\* |  |  |  |  |  |  |  |
+| IHP INTM4TM2 Interposer technology, 2 thin and 2 thick Al-BEOL layer on a HRes substrate |  |  | 16 |  |  |  |  | 10 |  |  |  |  |
+| IHP SG13G2 SiGe:C Bipolar/Analog, Ft/Fmax= 350/450GHz, 7M/MIM, optional with TSV |  |  |  |  |  |  |  |  | 7\* |  |  |  |
+
+**Important notes:** Dates are **Registration** and **Export Control** information deadlines. Please download the [Export Control file here](https://europractice-ic.com/wp-content/uploads/2025/01/Export_Control_Fraunhofer_v1.docx).
+
+Design registration can be only canceled upon request without extra fee within 3 weeks after deadline.
+
+Final GDSII file must be submitted within **14 calendar days** after design registration.
+
+Final chip area incl. Sealring\_complete must be provided **7 calendar days** after the registration.
+
+The final chip area may not deviate by more than 5% from the registered area including the sealring.
+
+Standard wafer thickness 300 um. Another back lapping option is available on request.
+
+As default 40 diced samples will be delivered. For designs using TSV module and SG25\_H7PIC, 25 samples will be
+
+delivered by default.
+
+MEMRES is available for IHP SG13G2 technology with extra charge.
+
+TSV is available for IHP SG13S and SG13G2 technologies with extra charge.
+
+**Bumping for Flip Chip assembling bumps (Ni/Au, Ball size 80 μm) and Cu Pillar are available for all IHP technologies with extra charge; SG13C on request.**
+
+Local Backside Etching (LBE) is not offered for EPIC runs and runs with Cu-BEOL.
+
+\*  Low costs Open-Source MPW Runs with special conditions and signed Open Silicon MPW Program Participation Agreement is required. More details under the link [Open Source Request](https://dk.ihp-microelectronics.com/OpenSourceRequest.php)
+
+\*\*  BEOL plus TSV will be offered for max chip size 3 x 3 mm²
+
+\\*\\*\\* Only available on request, if minimum area is ordered. Please check schedule continuously from now until November 20th to see whether MEMRES will definitely be offered
+
+Hard registration and submission deadline; the final chip area and Sealring\_ complete must be provided within the registration
+
+| IHP <br>MPW Pricelist | Standard<br>EUR / mm² | Discounted<br>EUR / mm² |
+| --- | --- | --- |
+| SG25H7\_EPIC A monolithic photonic BiCMOS technology | 9,000 1,3 | 7,650 1,3 |
+| IHP SG13S SiGe:C Bipolar/Analog, HBT, CMOS, Ft/Fmax= 250/340GHz, 7M/MIM | 6,300 1 | 5,3551 |
+| IHP SG13SCu FEOL process SG13S together with 8 layer Cu BEOL from X-FAB | 6,300 1 | 5,355 1 |
+| IHP SG13CMOS SiGe:C includes all features of SG13G2 but not HBT | 4,5001 | 3,8251 |
+| IHP SG13G2 SiGe:C Bipolar/Analog, HBT, CMOS,Ft/Fmax= 350/450GHz | 7,3001 | 6,205 1 |
+| IHP SG13G2Cu FEOL process SG13G2 together with 8 layer Cu BEOL from X-FAB | 7,300 1 | 6,205 1 |
+| IHP SG13G3 FEOL, the same FEOL process SG13G3Cu, with Al-BEOL option | 9,000 1 | 7,650 1 |
+| IHP SG13G3Cu SiGe:C Bipolar/Analog, Ft/Fmax= 470/650GHz FEOL process with Cu BEOL from X-FAB | 9,000 1 | 7,650 1 |
+| IHP SG25H7\_PIC Incl. additional photonic design layers along with BiCMOS BEOL layers on SOI wafers. | 4,500 1,3 | 3,825 1,3 |
+| IHP BEOL SG13 (M1 and Metal Layers Above) | 1,300 1 | 1170 1 |
+| IHP INTM4TM2 Interposer technology, 2 thin and 2 thick Al-BEOL layer on a HRes substrate, MIM capacitor, Thin film Res. | 900 | 765 |
+| **IHP Special Services** |
+| Cu Pillar | on request2 | on request2 |
+| Bumping (available for all IHP technologies), SG13C on request | on request2 | on request2 |
+| Localized Back side Etching (available for IHP technologies with AL BEOL only), not offered for EPIC/PIC runs | 5,0002 | 4,250 2 |
+| TSV to ground (SG13S / G2) | 12,500 2,3 | 10,625 2,3 |
+| MEMRES Module, CMOS integrated memristive module, on time fee offered for SG13G2 | 2,5002 | 2,0002 |
+| MEMRES Module additional fee per mm² | 6001 | 5101 |
+| **Price for Open Source Runs** |
+| SG13CMOS (closed source) | 3,600 | 3,060 |
+| SG13G2 (closed source) | 5,840 | 4,964 |
+| SG13CMOS & SG13CMOS5L(open source) | 1,5004 | 1,5001 |
+| SG13CMOS & SG13CMOS5L(open source) | 1,0005 | 1,0005 |
+| SG13G2 (open source) | 2,8004 | 2,8004 |
+
+**Important notes:**
+
+1 Price = area (mm2) \\* price/mm2 with min. fabrication cost equivalent to 0.8mm2.
+
+The final chip area is inclusive of the boundary layer outside of seal ring.
+
+2 One-off fee
+
+3 Delivery quantity: 25 dies.
+
+4 price is valid for cumulative area > 100 mm²
+
+5 price is valid for cumulative area > 150 mm²
+
+Fabrication of a chip area less than 0.8mm2 and X & Y ratio larger than 1:3 is on request.
+
+**Standard MPW price** is for designs created by companies for educational purposes or publicly funded research for
+
+non-EU & EU- countries.
+
+**Discounted MPW price** is meant for designs created by academic and research institutions for educational purposes or publicly funded research for non-EU countries.
+
+| IHP Mini@sic | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SG25H7\_EPIC A photonic BiCMOS technology |  |  |  |  |  |  |  |  |  | 2 |  |  |
+| IHP SG13S SiGe:C Bipolar/Analog, Ft/Fmax= 250/340GHz, 7M/MIM, optional with TSV |  |  |  |  | 5 |  | 27 |  |  |  |  | 7 |
+| IHP MEMRES (RRAM) fully CMOS integrated memristive module for SG13G2 technology |  |  |  |  | 5 |  |  |  |  |  |  | 7\*\*\* |
+| IHP SG13SCu FEOL process SG13S together with 8 layer Cu BEOL from X-FAB |  |  |  |  |  |  | 27 |  |  |  |  | 7 |
+| IHP SG13CMOS SiGe:C includes all features of SG13G2 but not HBT |  |  | 6\* |  |  | 19\* |  |  |  | 23\* |  |  |
+| IHP SG13CMOS5L SiGe:C A CMOS technology offered for open-source education designs, includes FEOL SG13CMOS |  |  | 6\* |  |  | 19\* |  |  |  | 23\* |  |  |
+| IHP SG13G2 SiGe:C Bipolar/Analog, Ft/Fmax= 350/450GHz, 7M/MIM, optional with TSV |  |  |  |  | 5 |  | 27 |  |  |  |  | 7 |
+| IHP SG13CMOS, includes all features of SG13G2 but not HBT, CMOS 7M/MIM, based on SG13G2 PDK |  |  |  |  | 5 |  | 27 |  |  |  |  | 7 |
+| IHP SG13G2Cu FEOL process SG13G2 together with 8 layer Cu BEOL from X-FAB |  | 13 |  |  |  |  | 27 |  |  |  |  | 7 |
+| IHP SG13G3 FEOL, the same FEOL process SG13G3Cu, with Al-BEOL option |  |  |  |  |  |  | 27 |  |  |  |  | 7 |
+| IHP SG13G3Cu SiGe:C Bipolar/Analog, highest performance HBT’s, FEOL process with Cu BEOL from X-FAB |  | 13 |  |  |  |  | 27 |  |  |  |  | 7 |
+| IHP SG25H7\_PIC Incl. additional photonic design layers along with BiCMOS BEOL layers on SOI wafers | 16 |  |  |  |  |  |  |  |  |  |  |  |
+| IHP BEOL SG13 (M1 and Metal Layers Above), optional TSV |  |  |  |  | 15\*\* |  |  |  |  |  |  |  |
+| IHP INTM4TM2 Interposer technology, 2 thin and 2 thick Al-BEOL layer on a HRes substrate |  |  | 16 |  |  |  | 27 |  |  |  |  |  |
+| IHP SG13G2 SiGe:C Bipolar/Analog, Ft/Fmax= 350/450GHz, 7M/MIM, optional with TSV |  |  |  |  |  |  |  |  | 7\* |  |  |  |
+
+**Important notes:**
+
+Dates are **Registration** and **Export Control** information deadlines. Please download the [Export Control file here](https://europractice-ic.com/wp-content/uploads/2025/01/Export_Control_Fraunhofer_v1.docx).
+
+Design registration can be only canceled upon request without extra fee within 3 weeks after deadline.
+
+Final GDSII file must be submitted within **14 calendar days** after design registration.
+
+Final chip area incl. Sealring\_complete must be provided **7 calendar days** after the registration.
+
+The final chip area may not deviate by more than 5% from the registered area including the sealring.
+
+Standard wafer thickness 300 um. Another back lapping option is available on request.
+
+As default 40 diced samples will be delivered. For designs using TSV module and SG25\_H7PIC, 25 samples will be
+delivered by default.
+
+MEMRES is available for IHP SG13G2 technology with extra charge.
+
+TSV is available for IHP SG13S and SG13G2 technologies with extra charge.
+
+**Bumping for Flip Chip assembling bumps (Ni/Au, Ball size 80 μm) and Cu Pillar are available for all IHP technologies with extra charge; SG13C on request.**
+
+Local Backside Etching (LBE) is not offered for EPIC runs and runs with Cu-BEOL.
+
+\*  Low costs Open-Source MPW Runs with special conditions and signed Open Silicon MPW Program Participation Agreement is required. More details under the link [Open Source Request](https://dk.ihp-microelectronics.com/OpenSourceRequest.php)
+
+\*\*  BEOL plus TSV will be offered for max chip size 3 x 3 mm²
+
+\\*\\*\\* Only available on request, if minimum area is ordered. Please check schedule continuously from now until November 20th to see whether MEMRES will definitely be offered
+Hard registration and submission deadline; the final chip area and Sealring\_ complete must be provided within the registration
+
+| IHP <br>MPW Pricelist | Standard<br>EUR / mm² | Discounted<br>EUR / mm² |
+| --- | --- | --- |
+| SG25H7\_EPIC A monolithic photonic BiCMOS technology | 7,6501,3 | 6,750 1,3 |
+| IHP SG13S SiGe:C Bipolar/Analog, HBT, CMOS, Ft/Fmax= 250/340GHz, 7M/MIM | 5,355 1 | 4,4101 |
+| IHP SG13SCu FEOL process SG13S together with 8 layer Cu BEOL from X-FAB | 5,355 1 | 4,410 1 |
+| IHP SG13CMOS SiGe:C includes all features of SG13G2 but not HBT | 3,8251 | 3,6001 |
+| IHP SG13G2 SiGe:C Bipolar/Analog, HBT, CMOS,Ft/Fmax= 350/450GHz | 6,2051 | 5,110 1 |
+| IHP SG13G2Cu FEOL process SG13G2 together with 8 layer Cu BEOL from X-FAB | 6,205 1 | 5,110 1 |
+| IHP SG13G3 FEOL, the same FEOL process SG13G3Cu, with Al-BEOL option | 7,650 1 | 6,300 1 |
+| IHP SG13G3Cu SiGe:C Bipolar/Analog, Ft/Fmax= 470/650GHz FEOL process with Cu BEOL from X-FAB | 7,650 1 | 6,300 1 |
+| IHP SG25H7\_PIC Incl. additional photonic design layers along with BiCMOS BEOL layers on SOI wafers. | 3,825 1,3 | 3,600 1,3 |
+| IHP BEOL SG13 (M1 and Metal Layers Above) | 1,170 1 | 1170 1 |
+| IHP INTM4TM2 Interposer technology, 2 thin and 2 thick Al-BEOL layer on a HRes substrate, MIM capacitor, Thin film Res. | 765 | 720 |
+| **IHP Special Services** |
+| Cu Pillar | on request2 | on request2 |
+| Bumping (available for all IHP technologies), SG13C on request | on request2 | on request2 |
+| Localized Back side Etching (available for IHP technologies with AL BEOL only), not offered for EPIC/PIC runs | 4,2502 | 2,500 2 |
+| TSV to ground (SG13S / G2) | 10,625 2,3 | 7,500 2,3 |
+| MEMRES Module, CMOS integrated memristive module, on time fee offered for SG13G2 | 2,0002 | 2,0002 |
+| MEMRES Module additional fee per mm² | 5101 | 4501 |
+| **Price for Open Source Runs** |
+| SG13CMOS (closed source) | 3,060 | 2,880 |
+| SG13G2 (closed source) | 4,964 | 4,672 |
+| SG13CMOS & SG13CMOS5L(open source) | 1,5004 | 1,5001 |
+| SG13CMOS & SG13CMOS5L(open source) | 1,0005 | 1,0005 |
+| SG13G2 (open source) | 2,8004 | 2,8004 |
+
+**Important notes:**
+
+1 Price = area (mm2) \\* price/mm2 with min. fabrication cost equivalent to 0.8mm2.
+
+The final chip area is inclusive of the boundary layer outside of seal ring.
+
+2 One-off fee
+
+3 Delivery quantity: 25 dies.
+
+4 price is valid for cumulative area > 100 mm²
+
+5 price is valid for cumulative area > 150 mm²
+
+Fabrication of a chip area less than 0.8mm2 and X & Y ratio larger than 1:3 is on request.
+
+**Standard MPW price** is meant for designs created by academic and research institutions for educational purposes or publicly funded research for non-EU countries.
+
+**Discounted**
+**MPW price** is
+meant for designs created by academic and research institutions for educational purposes or publicly funded
+research for EU countries.
+
+STMicroelectronics
+
+MPW
+
+MPW
+
+| STMicroelectronics MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| ST BCD8s-SOI |  |  |  |  |  |  | 3 |  |  |  |  |  |
+| ST BCD8sP |  |  |  |  |  |  |  |  |  | 9 |  |  |
+| ST BiCMOS55X |  |  |  | 3 |  |  |  |  |  | 2 |  |  |
+| ST BiCMOS9MW |  |  |  |  |  |  |  | 21 |  |  |  |  |
+| ST C090D |  |  |  |  | 22 |  |  |  |  |  | 6 |  |
+| ST CMOS28FDSOI |  |  |  |  |  |  |  |  |  |  |  |  |
+| ST HCMOS9A |  |  |  |  |  | 5 |  |  |  |  |  |  |
+| ST P28 |  |  | 20 |  |  |  |  |  |  |  | 27 |  |
+
+**Important notes:** Dates are **GDS submission** deadlines. Design registration has to be done at least **4 weeks** in advance.
+
+| STMicroelectronics<br>MPW Pricelist | Standard<br>EUR / mm² | Additional area<br>beyond X mm² | Discount<br>EUR / project |
+| --- | --- | --- | --- |
+| ST BiCMOS55X | 5,500 | 4,2502 | 1,200 |
+| ST BiCMOS9MW | 3,500 | 2,9502 | 1,000 |
+| ST CMOS28FDSOI | 9,000 | 6,7501 | 1,500 |
+| ST HCMOS9A | 3,550 | 3,1502 | 700 |
+| ST P28 | 12,150 | 9,1001 | 1,500 |
+
+**Important notes:**
+
+All prices have a minimum charge of 1.25mm² including seal-ring.
+
+Area = X\*Y including seal-ring. The mentioned die size is referred to the Pre-Shrink die size.
+
+Additional areas:
+
+1 Between 2 and 10 mm²
+
+2 Between 5 and 10 mm²
+
+Reduced rate for additional mm² above 10mm²
+
+TSMC
+
+MPW
+
+MPW
+
+mini@sic
+
+mini@sic
+
+[Detailed Submission Schedule](https://europractice-ic.com/wp-content/uploads/2025/11/TSMC_EP_MPW_schedule2026_v1_4.pdf)
+
+| TSMC MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TSMC 0.13µm CMOS BCD plus (12-inch) |  |  |  |  | 31 |  |  |  |  |  |  |  |
+| TSMC 0.13µm CMOS Logic or MS/RF, GP or LP (12-inch) |  |  |  |  | 31 |  |  |  |  |  |  |  |
+| TSMC 90nm CMOS Logic or MS/RF, GP or LP |  |  |  |  |  |  |  | 16 |  |  |  |  |
+| TSMC 65nm CMOS Logic or MS/RF, GP or LP |  |  | 8 | 19 |  | 14 | 19 |  | 13 | 18 | 15 | 22 |
+| TSMC 55nm CMOS Logic or MS/RF, GP or LP or ULP |  |  |  |  |  | 14 |  |  |  |  |  |  |
+| TSMC 40nm CMOS Logic or MS/RF, LP <br>(no triple gate oxide) | 15 | 19 |  | 9 | 7 | 11 |  | 6 | 10 | 8 |  | 10 |
+| TSMC 40nm CMOS Logic or MS/RF, GP <br>(no triple gate oxide) |  | 19 |  |  |  |  |  |  | 10 |  |  |  |
+| TSMC 28nm CMOS Logic or RF HPC/HPC+ |  | 1 | 1 |  | 3<br>31 |  |  | 9 | 6 |  | 8 | 6 |
+| TSMC 22nm CMOS Logic or RF ULL (w/ or wo/ ReRam) |  |  | 1 | 12 | 10 | 28 |  | 2<br>30 |  |  | 1<br>29 |  |
+| TSMC 16nm CMOS Logic or RF FinFET Compact | 29 |  |  | 5 | 28 |  |  | 6 |  | 1 | 26 |  |
+| TSMC 7nm CMOS Logic or RF FinFET |  |  |  | 5 |  |  |  |  | 13 |  |  |  |
+
+[Discover University FinFET Program](https://europractice-ic.com/tsmc-university-finfet-program/)
+
+**Important notes:**
+
+Dates are **final gds deadlines**.
+
+For a more detailed schedule please click on the “Detailed Submission Schedule” on top.
+
+Several TSMC shuttles are extremely loaded. For any technology, please make your design registration as early as possible. We will work with you and do our best to get your design on the run. If required, a waiting list will be created.
+
+Bumping is available upon request for all 12-inch technologies.
+
+Please note that eFuse for 65 nm  is only supported in Fab12. Please select the correct shuttle.
+
+Contact [eptsmc@imec.be](mailto:eptsmc@imec.be) if any of the following options are used: Bumping, MTP/OTP.
+
+Prices for TSMC technologies can be calculated through the online Price Request Form:
+
+[Request TSMC Prices](https://europractice-ic.com/tsmc-price-request/)
+
+Exceptionally, prices for the **TSMC University FinFET Program can be found here:**
+
+[University FinFET Program Prices](https://europractice-ic.com/tsmc-university-finfet-program/#PricesTSMCfinfet)
+
+When 4 or more independent sub-designs are registered in one MPW submission to optimise the minimum charged area, an additional verification charge of 1,000 USD is applicable. This is regardless of the request and charges for sub die sawing (6 USD per additional die obtained from the base MPW submission).
+
+[Detailed Submission Schedule](https://europractice-ic.com/wp-content/uploads/2025/11/TSMC_EPmini@sicschedule2026V1_3c.pdf)
+
+| TSMC mini@sic | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TSMC 0.13µm CMOS BCD plus |  |  |  |  | 19 |  |  |  |  |  |  |  |
+| TSMC 65nm CMOS Low Power MS/RF |  | 24 |  | 28 |  |  | 7 |  | 1 |  | 3 | 15 |
+| TSMC 40nm CMOS Low Power MS/RF |  |  | 30 |  |  |  |  |  | 28 |  |  |  |
+| TSMC 28nm CMOS RF HPC+ |  | 17 |  | 21 | 19 |  | 28 |  |  | 27 |  |  |
+| TSMC 16nm CMOS RF FinFET Compact |  |  | 24 |  |  |  |  |  |  |  | 16 |  |
+
+**Important notes:**
+
+Dates are final gds deadlines. For a more detailed schedule please click on the “Detailed Submission Schedule” on top.
+
+Several TSMC shuttles are extremely loaded. For any technology, please make your design registration as early as possible. We will work with you and do our best to get your design on the run. If required, a waiting list will be created.
+
+\\* Please note that this date is tentative and may be adjusted.
+
+Please check additional **technology options** for TSMC mini@sic:
+
+[TSMC Tech Options](https://europractice-ic.com/wp-content/uploads/2021/09/TSMC-Tecnology-Options-v10.pdf)
+
+Please check additional technology options for the **TSMC University FinFET Program**:
+
+[University FinFET Program Tech Options](https://europractice-ic.com/tsmc-university-finfet-program/#PricesTSMCfinfet)
+
+| TSMC mini@sic Pricelist | Standard prices | Discounted prices |
+| --- | --- | --- |
+|  | EUR / min area | EUR / extra area | EUR / min area | EUR / extra area |
+| TSMC 130 BCD+ (min area = 6 mm2) | 14,054 | 232 / 0.1 mm2 | 12,554 | 191 / 0.1 mm2 |
+| TSMC 65 LP MS RF (min area = 1 mm2) | 4,491 | 419 / 0.1 mm2 | 3,691 | 360 / 0.1 mm2 |
+| TSMC 40 LP MS RF (min area = 3 mm2) 1 | 21,386 | 664 / 0.1 mm2 | 18,386 | 602 / 0.1 mm2 |
+| TSMC 28 HPC+ RF (min area = 1 mm2) 1 | 10,609 | 919.19 / 0.1 mm2 | 8,509 | 834 / 0.1 mm2 |
+| TSMC 16 FFC RF (min area = 1mm2)  2, 3 | 30,592 | 2,826.96 / 0.1 mm2 | 26,592 | 2,568 / 0.1 mm2 |
+
+**Important notes:**
+
+The prices are area based, and the aspect ratio is free to choose but it is strongly recommended not to have sides less than 1mm.
+
+Subdicing is not supported on mini@sic.
+
+Design registration must be done at least 3 months in advance, preferably at the moment of reservation.
+
+1 The areas in the table for 28nm and 40nm are on-silicon dimensions. This means the designed area can be (area/0.81).
+
+2 The areas in the table for 16nm indicates on-silicon dimensions. This means the designed area can be (area/0.9604).
+
+Please check additional **technology options** for TSMC mini@sic:
+
+[TSMC Tech Options](https://europractice-ic.com/wp-content/uploads/2021/09/TSMC-Tecnology-Options-v10.pdf)
+
+3  Prices and technology options for the **TSMC University FinFET Program** can be found here:
+
+[University FinFET Program Prices](https://europractice-ic.com/tsmc-university-finfet-program/#PricesTSMCfinfet)
+
+UMC
+
+MPW
+
+MPW
+
+mini@sic
+
+mini@sic
+
+| UMC MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UMC 28N Logic/Mixed-Mode – HPC | 30 |  |  |  | 1 |  | 31 |  |  | 30 |  |  |
+| UMC 40N Logic/Mixed-Mode – LP |  |  |  | 10 |  |  |  | 7 |  | 2 |  | 11 |
+| UMC 65N Logic/Mixed-Mode/RF – LL |  |  |  | 17 |  |  | 17 |  |  | 9 |  |  |
+| UMC L110AE Logic/Mixed-Mode/RF |  | 20 |  |  | 8 |  | 10 |  | 11 |  |  | 4 |
+| UMC L180 Logic GII, Mixed-Mode/RF |  |  |  | 17 |  |  |  |  |  | 9 |  |  |
+
+**Important notes:** Dates are **GDS submission** deadlines. Design registration must be done at least **4 weeks** in advance.
+
+Additional technology options are available:
+
+[UMC Tech Options](https://europractice-ic.com/wp-content/uploads/2021/09/UMC-Tecnology-Options-v4.pdf)
+
+| UMC<br>MPW Pricelist | Standard<br>EUR / block | Discounted<br>EUR / block |
+| --- | --- | --- |
+| UMC L180 Logic GII, Mixed-Mode/RF | 16,750 1 | 15,920 1 |
+| UMC L110AE Logic/Mixed-Mode/RF | 24,300 1 | 23,1001 |
+| UMC L65nm Logic, Mixed-Mode/ RF – LL/SP | 43,750 2 | 41,580 2 |
+| UMC 40N Logic/Mixed-Mode – LP | 70,500 2 | 66,980 2 |
+| UMC 28N Logic/ Mixed-Mode – HPC | On request. Please, contact [epumc@imec.be](mailto:epumc@imec.be) |
+
+**Important notes:**
+
+1 Price = per block of 5mm x 5mm needed to fit the design in.
+
+2 Price = per block of 4mm x 4mm needed to fit the design in.
+
+When four or more independent sub-designs are registered in one MPW submission to optimize the minimum charged area, an additional verification charge of 1,000 EUR will be applied.
+
+| UMC mini@sic | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UMC L180 Mixed-Mode/RF |  |  | 30 |  |  |  |  |  | 21 |  |  |  |
+
+**Important notes:** Dates are **GDS submission** deadlines. Design registration must be done at least **4 weeks** in advance.
+
+Additional technology options are available:
+
+[UMC Tech Options](https://europractice-ic.com/wp-content/uploads/2021/09/UMC-Tecnology-Options-v4.pdf)
+
+| UMC<br>mini@sic Pricelist | Standard<br>EUR / block | Discounted<br>EUR / block |
+| --- | --- | --- |
+| UMC L180 Mixed-Mode/RF – 1P6M – 1.8V/3.3V \* | 4,110 1 | 3,430 1 |
+
+**Important notes:**
+
+1 Price = per block of 1525μm x 1525μm needed to fit the design in. Adding two blocks together to one block is possible.
+
+\\* **UMC 0.18** **μm mini@sic rules**
+
+When the standard block of 5mm x 5mm is divided into 9 regular square sub-blocks, customers participating in the mini@sic program can submit one sub-block or multiple sub-blocks, depending on the size of their design:
+
+- single sub-block: design may not be larger than 1525μm x 1525μm
+- 2 sub-blocks: design may not be larger than 3240μm x 1525μm
+- 3 sub-blocks: design may not be larger than 4960μm x 1525μm
+- 4 sub-blocks: design may not be larger than 3240μm x 3240μm
+- 6 sub-blocks: design may not be larger than 4960μm x 3240μm
+
+Final price = number of sub-blocks needed to fit in the design \* sub-block price.
+
+UMS
+
+MPW
+
+MPW
+
+| UMS | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| UMS GH25\|GaN HEMT |  |  |  |  |  |  |  |  |  |  |  | 11 |
+| UMS GH15\|GaN HEMT |  |  |  | 24 \* |  |  |  |  |  |  | 27 |  |
+| UMS GH10\|GaN HEMT |  |  |  |  |  |  |  |  | 25 |  |  |  |
+| UMS PH10\|GaAs pHEMT | 30 |  |  |  |  |  | 31 |  |  |  |  |  |
+| UMS BES\|GaAs pHEMT |  |  |  |  |  |  |  | 28 |  |  |  |  |
+| UMS ULRC-20\|GaAs |  |  |  |  | 29 |  |  |  |  |  |  |  |
+
+**Important notes:** Dates are **GDS submission** deadlines. Design registration must be done at least **4 weeks** in advance.
+
+**Launching date flexibility is +/- 2 weeks**
+
+(\*) Run with BCB
+
+Please fill in the [Export Control questionnaire](https://europractice-ic.com/wp-content/uploads/2025/01/Export_Control_Fraunhofer_v1.docx) when registering your design and return it to [silicon-asic@iis.fraunhofer.de](mailto:silicon-asic@iis.fraunhofer.de)
+
+UMS may postpone the run depends on the cummalative chip area. At the area less than 10 mm² the run will be started in consultation with UMS. Wafer size: 4″
+
+| UMS<br>Pricelist | Standard<br>EUR / mm2 | Discount<br>EUR / mm2 |
+| --- | --- | --- |
+| UMS GH10\|GaN HEMT 1 | 4,600 | 4,140 |
+| UMS GH15\|GaN HEMT 1 | 3,600 | 3,240 |
+| UMS GH25\|GaN HEMT 1 | 3,400 | 3,060 |
+| UMS PH10\|GaAs pHEMT 2 | 2,300 | 2,070 |
+| UMS BES\|GaAs 3 | 2,000 | 1,800 |
+| UMS ULRC\|GaAs4 | 1,600 | 1,440 |
+
+**Important notes:**
+
+Min fabrication cost equivalent to 4 mm² per customer.
+
+1 Max. possible die area: 16 mm², available final X & Y dimension (mm): 1, 2, 3, 4, after fabrication and dicing.
+
+Max. ratio X x Y dimension: 1:4. The customer Tape In area can be flexible and will be cut off according to the next possible manufactured chip size.
+
+Die size includes 100 µm dicing street without inspection and test.
+
+Delivery quantity: 16 dies in gel pack.
+
+2 Max. possible die area: 16 mm², available final X & Y sizes (mm):  1, 1.4, 2.4, 3.4, 4, after fabrication and dicing.
+
+Max. ratio X x Y dimension: 1:3. The customer Tape In area can be flexible and will be cut off according to the next possible manufactured chip size.
+
+Die size includes. 70 µm dicing street without inspection and test.
+
+Delivery quantity 20 dies in gel pack.
+
+3 Max. possible die area: 16 mm², available final X & Y sizes (mm):  1, 1.4, 2.4, 3.4, 4, after fabrication and dicing.
+
+Max. ratio X x Y dimension: 1:3. The customer Tape In area can be flexible and will be cut off according to the next possible manufactured chip size.
+
+Die size includes. 70 µm dicing street without inspection and test.
+
+Delivery quantity 20 dies in gel pack.
+
+4 Max. possible die area: 16 mm², available final X & Y sizes (mm):  1.4, 2, 2.4, 3.4, 4, after fabrication and dicing.
+
+Max. ratio X x Y dimension: 1:4. The customer Tape In area can be flexible and will be cut off according to the next possible manufactured chip size.
+
+Die size includes. 70 µm dicing street without inspection and test.
+
+Delivery quantity 20 dies in gel pack.
+
+X-FAB
+
+MPW
+
+MPW
+
+mini@sic
+
+mini@sic
+
+[Detailed Submission Schedule](https://europractice-ic.com/wp-content/uploads/2025/12/X-FAB-Europractice-mpw-schedule-2026.pdf)
+
+| X-FAB MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| XT011 0.11µ HV SOI CMOS |  |  | 18 |  |  | 17 |  |  | 2 |  | 25 |  |
+| XR013 0.13µ RF SOI CMOS \* |  |  |  | 21 |  |  |  |  |  |  | 10 |  |
+| XR013 0.13µ XIPD |  |  |  | 21 |  |  |  |  |  |  | 10 |  |
+| XH018 0.18µ HV NVM CMOS E-FLASH | 28 |  |  | 15 |  |  | 8 |  |  | 21 |  |  |
+| XP018 0.18µ NVM CMOS \* |  | 18 |  |  |  | 17 |  |  | 23 |  |  |  |
+| XT018 0.18µ HV SOI CMOS |  |  | 25 |  | 13 |  |  | 12 |  |  | 25 |  |
+| XS018 0.18µ OPTO \* |  |  | 4 |  |  |  | 22 |  |  |  |  |  |
+| XH035 0.35µ HV CMOS |  |  | 17 |  |  |  |  | 18 |  |  | 17 |  |
+| XG035 0.35µ GaN-on-Si |  |  |  | 14 |  |  | 28 |  |  |  |  | 8 |
+| XMB10 MEMS |  |  |  |  |  |  |  |  | 30 |  |  |  |
+
+**Important notes:**
+
+Dates are final **gds deadlines**. For a more detailed schedule please click on the “Detailed Submission Schedule” on top.
+
+\* In case of cancellation, there is a possibility to order these technologies by MLM.
+
+XS018 MPW run covers only a restricted set of modules. Only limited LVT & PPD option will be offered. Please check with Europractice contact prior to tape-in.
+
+If your design uses **X** **‑FAB IP blocks**, you **must** complete the required **IP License Agreement and Purchase Orders.**
+
+Please notify us **at least 6 weeks before the final GDS deadline** to enable coordination with X‑FAB IP contacts.
+
+Please take a look at additional technology options:
+
+[X-FAB Tech Options](https://europractice-ic.com/wp-content/uploads/2021/11/X-FAB-Tech-Options-v11.pdf)
+
+| X-FAB<br>MPW Pricelist | Metal Stack | Standard<br>EUR / mm² | Discounted<br>EUR / mm² |
+| --- | --- | --- | --- |
+| XH018 0.18µ CMOS E-FLASH (MET1-MET2-MET3-METMID-LPMOS) | 4M | 1,126 | 1,080 |
+| XH018 0.18µ CMOS E-FLASH (MET1-MET2-MET3-MET4-METMID-METTHK-LPMOS) | 6M | 1,314 | 1,260 |
+| XT018 0.18µ SOI CMOS(MET1-MET2-MET3-METTHK-LP5MOS) | 4M | 1,287 | 1,241 |
+| XT018 0.18µ SOI CMOS (MET1-MET2-MET3-MET4-METMID-METTHK-LP5MOS) | 6M | 1,503 | 1,449 |
+| XP018 0.18µ NVM CMOS (MET1-MET2-MET3-METMID-LP5MOS) | 4M | 1,126 | 1,080 |
+| XP018 0.18µ NVM CMOS (MET1-MET2-MET3-MET4-METMID-METTHK-LP5MOS) | 6M | 1,314 | 1,260 |
+| XS018 0.18µ OPTO (MET1-MET2-MET3-MET4-METTHIN-MOS3ST) | 4M | 891 | 855 |
+| XS018 0.18µ OPTO (MET1-MET2-MET3-MET4-MET5-METMID-MOS3ST) | 6M | 1,079 | 1,035 |
+| XS018 0.18µ OPTO (MET1-MET2-MET3-METMID-MOS3LPPD) | 4M | 891 | 855 |
+| XS018 0.18µ OPTO (MET1-MET2-MET3-MET4-MET5-METMID-MOS3LPPD) | 6M | 1,079 | 1,035 |
+| XH035 0.35µ HV CMOS (MOS) | 3M | 765 | 733 |
+| XH035 0.35µ HV CMOS (MOS, METAL4) | 4M | 855 | 819 |
+| XH035 0.35µ HV CMOS (MOS, METAL2) | 2M | 675 | 647 |
+| XT011 0.11µ SOI CMOS (MET1-MET2-MET3-MET4-MET5-COPTHK-ALUCAP-MOS5) | 6M | 1,605 | 1,533 |
+| XR013 0.13µ RF SOI CMOS (MET1-MET2-METBQ-METRB-CORE-2V5DT-NOPIMIDE) | 4M | 2,043 | 1,953 |
+| XR013 0.13µ RF SOI CMOS <br>(MET1-MET2-MET3-MET4-METTHK1-METTHK2-METBQ-METRB-2V5DT-PIMIDE-CORE) | 8M | 2,931 | 2,801 |
+| XR013 0.13µ CMOS XIPD (METTHK1-METTHK2-METBQSL-METRB-PIMIDE-XIPD) | 4M | 933 | 893 |
+| XG035 0.35µ GaN |  | 789 | 753 |
+| XMB10 MEMS (CORE) |  | 1253 | 1168 |
+
+**Important notes:**
+
+If your design uses **X** **‑FAB IP blocks**, you **must** complete the required **IP License Agreement and Purchase Orders.**
+
+Please notify us **at least 6 weeks before the final GDS deadline** to enable coordination with X‑FAB IP contacts.
+
+**The price is based on the X-FAB Basic Offering (Main Module + Metal Stacks). Final pricing will vary depending on the actual modules selected for the design.**
+
+_Example:_
+
+**_XH018 6M, with optional modules (MRPOLY, ISOMOS, HVMOS, MIM), cost for 10 sq. mm. will be_**
+
+_Standard pricing: 16900 EUR (13140 EUR for Basic offering + 3760 EUR for the optional modules)._
+
+_Discounted pricing: 16200 EUR_
+
+Price = area (mm _2_) \\* price/mm _2_ with min. fabrication cost equivalent to 10mm _2_.
+
+Area will be rounded upwards to the next mm _2_ (for instance, 12.24mm _2_ will be charged as 13mm _2_).
+
+Backgrinding (necessary for packaging) is not always possible, and an additional cost might apply.
+
+When four or more independent sub-designs are registered in one MPW submission to optimize the minimum charged area, an additional verification charge of 1,000 EUR will be applied.
+
+Delivery of 50 dies is included. Purchasing additional dies is not always possible and an additional cost may apply.
+
+Additional dies can be purchased for 25EUR/die (50 dies maximum).
+
+[Detailed Submission Schedule](https://europractice-ic.com/wp-content/uploads/2025/12/X-FAB-Europractice-mini@sic-schedule-2026.pdf)
+
+| X-FAB mini@sic | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| XH018 0.18µ HV NVM CMOS E-FLASH |  |  |  | 6 |  |  |  |  |  | 12 |  |  |
+| XT018 0.18µ HV SOI CMOS |  |  |  |  | 4 |  |  |  |  |  | 16 |  |
+
+**Important notes:**
+
+Dates are **final gds deadlines**. For a more detailed schedule please click on the “Detailed Submission Schedule” on top.
+
+If your design uses **X** **‑FAB IP blocks**, you **must** complete the required **IP License Agreement and Purchase Orders.**
+
+Please notify us **at least 6 weeks before the final GDS deadline** to enable coordination with X‑FAB IP contacts.
+
+Please take a look at additional technology options:
+
+[X-FAB Tech Options](https://europractice-ic.com/wp-content/uploads/2021/11/X-FAB-Tech-Options-v11.pdf)
+
+| X-FAB<br>mini@sic Pricelist | Standard<br>EUR / block | Discounted<br>EUR / block |
+| --- | --- | --- |
+| XH018 0.18μ HV NVM CMOS E-FLASH (MET3, MET4, METMID, MET-THK) | 5,700 | 5,300 |
+| XT018 0.18μ HV SOI CMOS (MET3, MET4, METMID, METTHK) | 5,800 | 5,400 |
+
+**Important notes:**
+
+If your design uses **X** **‑FAB IP blocks**, you **must** complete the required **IP License Agreement and Purchase Orders.**
+
+Please notify us **at least 6 weeks before the final GDS deadline** to enable coordination with X‑FAB IP contacts.
+
+Price = per block of 1520μm x 1520μm needed to fit the design in. Adding two blocks together to one block is possible.
+
+Backgrinding (necessary for packaging) is not always possible and an additional cost might apply.
+
+Delivery of 50 dies is included. Purchasing additional dies is not always possible and  an additional cost may apply.
+
+AMF
+
+MPW
+
+MPW
+
+| AMF MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Active Si-Photonics process |  |  |  |  | 25 |  |  |  |  |  | 4 |  |
+
+**Important note:** Dates are **GDS submission** deadlines. Design registration has to be done at least **3 weeks** in advance
+
+| AMF<br>MPW Pricelist | Standard<br>EUR / mm² | Discount<br>EUR / project |
+| --- | --- | --- |
+| 22mm² block: design area = 7,4mm x 3mm | 21,000 | 600 |
+| 44mm² block: design area = 14,9mm x 3mm | 41,000 | 1,200 |
+| 44mm² block: design area = 7,4mm x 6,1mm | 41,000 | 1,200 |
+
+CEA-Leti
+
+MPW
+
+MPW
+
+| CEA-Leti LUMIK | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CEA-Leti LUMIK |  |  |  |  |  |  |  |  |  |  | 20 |  |
+
+**Important notes:** Dates are **GDS submission** deadlines.
+
+| CEA-Leti<br>MPW Pricelist | Standard<br>EUR / block | Discount<br>EUR / block |
+| --- | --- | --- |
+| CEA-Leti LUMIK: a block of 4 x 4 mm2 (40 bare dies) | 20 000 | 4 000 |
+
+CORNERSTONE
+
+MPW
+
+MPW
+
+| CORNERSTONE MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| CORNERSTONE Si-Photonics: 220 nm SOI passives |  |  |  |  | 13 |  |  |  |  |  | 11 |  |
+| CORNERSTONE Si-Photonics: 220 nm SOI actives |  |  |  |  |  |  |  |  |  |  |  |  |
+| CORNERSTONE Si-Photonics: 340 nm SOI passives |  |  |  |  | 13 |  |  |  |  |  |  |  |
+| CORNERSTONE SiN-Photonics |  | 11 |  |  |  |  |  | 12 |  |  |  |  |
+| CORNERSTONE Ge-on-Si |  |  |  |  |  |  |  | 12 |  |  |  |  |
+| CORNERSTONE Si-Photonics Visible SiN |  | 11 |  |  |  |  |  | 12 |  |  |  |  |
+
+**Important notes:** Dates are **GDS** submission deadlines. Registration should be done at least **4 weeks** in advance.
+
+| CORNERSTONE MPW Pricelist | Standard EUR | Discounted EUR |
+| --- | --- | --- |
+| SOI Actives Devices (11.47mm x 4.9mm) | 69,478 | 66,607 |
+| SOI Actives Devices (5.5mm x 4.9mm) | 41,745 | 40,020 |
+| SOI Passive Devices with heaters (11.47mm x 4.9mm) | 24,176 | 23,177 |
+| SOI Passive Devices with heaters (5.5mm x 4.9mm) | 17,787 | 17,052 |
+| SOI Passive Devices (11.47mm x 4.9mm) | 15,476 | 14,836 |
+| SOI Passive Devices (5.5mm x 4.9mm) | 10,739 | 10,295 |
+| SiN Passive Devices with heaters (11.47mm x 15.45mm) | 24,176 | 23,177 |
+| SiN Passive Devices (11.47mm x 15.45mm) | 11,459 | 10,985 |
+| Ge-on-Si (15.45mm x 11.47mm) | 18,816 | 18,038 |
+
+**Design Submission Deadline:** Designs must be submitted by this date to receive a Design Rule Check (DRC)
+
+Please be aware that all deadlines end at 1:00 PM (13:00) UK time.
+
+Graphenea
+
+MPW
+
+MPW
+
+[Detailed Submission Schedule](https://europractice-ic.com/wp-content/uploads/2026/06/Graphenea-Europractice-mpw-schedule-2026_v2.pdf)
+
+| Graphenea MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Graphenea Process Flow 1 – General |  | 11 |  |  |  |  |  | 26 |  |  |  |  |
+| Graphenea Process Flow 2 – Biosensing |  |  |  | 15 |  |  |  |  |  | 27 |  |  |
+| Graphenea Process Flow 3 – HKMG |  |  |  |  |  | 25 |  |  |  |  |  | 22 |
+
+| Graphenea <br>MPW Pricelist | Standard<br>EUR | Discounted<br>EUR |
+| --- | --- | --- |
+| Process Flow 1 – General (4cm2) | 1,200 | 1,140 |
+| Process Flow 2 – Biosensing (4cm2) | 1,800 | 1,710 |
+| Process Flow 3 – HKMG (4cm2) | 3,000 | 2,850 |
+| **Extra Options** |
+| Extra die Process Flow 1 – General (per cm2) | 850 | 808 |
+| Extra die Process Flow 2 – Biosensing (per cm2) | 900 | 855 |
+| Extra die Process Flow 3 – HKMG (per cm2) | 1,200 | 1,140 |
+
+**Important notes:**
+
+Minimum fabrication cost equivalent of 4 cm2.
+
+Die sizes can be either 10x10mm2 or 5x5mm2. All the dies must have the same size.
+
+Not limited to a single design/reticle. Each die can have a different design.
+
+imec
+
+MPW
+
+Si-Photonics
+
+GaN-IC
+
+[Si-Photonics Detailed Submission Schedule](https://europractice-ic.com/wp-content/uploads/2026/06/SiPhotonics-Europractice-mpw-schedule-2026_v2.pdf)
+
+[GAN on SOI 650V Detailed Submission Schedule](https://europractice-ic.com/wp-content/uploads/2026/01/GaN-Europractice-mpw-schedule-2026.pdf)
+
+| imec MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| imec Si-Photonics Passives+ |  |  |  |  |  |  |  |  |  |  |  | 11 |
+| imec Si-Photonics iSiPP50G |  |  |  | 17 |  |  |  |  |  |  |  | 11 |
+| imec GaN-IC on SOI 100V |  |  |  |  |  |  |  |  |  |  |  |  |
+| GaN-IC on SOI 650V |  |  |  |  |  |  |  | 26 |  |  |  |  |
+
+**Important notes:** Dates are **final gds deadlines**. For a more detailed schedule please click on the “Detailed Submission Schedule” on top.
+
+| imec MPW Pricelist<br>Si-Photonics Passives+ 1, 2 | Standard<br>EUR | Discounted<br>EUR |
+| --- | --- | --- |
+| Half block – horizontal (5.15mm x 2.5mm) or vertical (2.5mm x 5.15mm) | 6,700 | 6,400 |
+| 1 block (5.15mm x 5.15mm) | 12,800 | 12,100 |
+| 2 blocks – horizontal (10.45mm x 5.15mm) or vertical (5.15mm x 10.45mm) | 22,700 | 21,500 |
+| 4 blocks (10.45mm x 10.45mm) | 44,000 | 42,000 |
+| Larger sizes | Please, contact [epsiphot@imec.be](mailto: epsiphot@imec.be) |
+| **Extra Options** |
+| Extra set of chips (25 samples) | +2,500 | +2,200 |
+| **Si-Photonics iSiPP50G 1, 2** |
+| Quarter block (2.5mm x 2.5mm) | 11,000 | 10,500 |
+| Half block – horizontal (5.15mm x 2.5mm) or vertical (2.5mm x 5.15mm) | 22,000 | 21,000 |
+| 1 block (5.15mm x 5.15mm) | 44,000 | 42,000 |
+| 2 blocks – horizontal (10.45mm x 5.15mm) or vertical (5.15mm x 10.45mm) | 88,000 | 83,500 |
+| 4 blocks (10.45mm x 10.45mm) | 165,000 | 157,000 |
+| Larger sizes | Please, contact [epsiphot@imec.be](mailto: epsiphot@imec.be) |
+| **Extra Options** |
+| Extra set of chips (25 samples) | +2,500 | +2,200 |
+
+**Important notes:**
+
+**When four or more independent sub-designs are registered in one MPW submission to optimize the minimum charged area, an additional verification charge of 1,000 EUR will be applied.**
+
+1 Kindly check the release notes from the handbook for the PDK updates.
+
+2 Delivery of 25 dies is included. Because of typical MPW logistics, we may sometimes deliver more chips than ordered.
+
+| imec MPW Pricelist<br>GaN-IC on SOI 100V and 650V | Standard<br>EUR | Discounted<br>EUR |
+| --- | --- | --- |
+| Half block (2.5mm x 5.18mm) \* | 22,000 | 20,240 |
+| Standard block (5.18mm x 5.18mm) | 44,000 | 40,480 |
+| Double block (10.54mm x 5.18mm) | 88,000 | 80,960 |
+| **Extra Options** |
+| Extra set of chips (40 samples) | +5,000 | +5,000 |
+| Sub-dicing \*\* | +1,000 | +1,000 |
+
+**Important notes:** Regular number of samples is 40 .
+
+Due to the nature of MPW logistics, more chips than ordered may sometimes be shipped.
+
+\\* This option is only available to academic institutions.
+
+\\*\\* Per additional dicing lane, following MPW templates only. Sub-dicing options must be  approved by the technical team. Please contact [ganmpw@imec-int.com](mailto:ganmpw@imec-int.com) in advance to evaluate your request.
+
+Pragmatic
+
+MPW
+
+MPW
+
+[Pragmatic Detailed Submission Schedule](https://europractice-ic.com/wp-content/uploads/2025/12/Pragmatic-Europractice-mpw-schedule-2026-1.pdf)
+
+| Pragmatic MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| FlexIC Gen 3 |  |  | 12 |  |  | 17 |  |  |  | 26 |  |  |
+
+**Important notes:**
+
+Dates are **final gds deadlines**.
+
+For a more detailed schedule please click on the “Detailed Submission Schedule” on top.
+
+Full-wafer runs are possible on demand. Please contact [flexicmpw@imec-int.com](mailto:flexicmpw@imec-int.com).
+
+| Pragmatic<br>MPW Pricelist | Standard<br>EUR / mm2 | Discounted<br>EUR / mm2 |
+| --- | --- | --- |
+| FlexIC Gen 3 1, 2 | 900 | 800 |
+| **Extra Options** |
+| Additional set of 10 dies 3 | 250 | 250 |
+
+**Important notes:**
+
+1 Price = area (mm2) \\* price/mm2. Delivery quantity = 50 dies in gel-box.
+
+2 Minimum die size is 3mm x 3mm. **Larger die sizes and other dimensions are also possible, but please first contact [flexicmpw@imec-int.com](mailto:flexicmpw@imec-int.com) before registration**.
+
+3 For more dies, please first contact [flexicmpw@imec-int.com](mailto:flexicmpw@imec-int.com) before registration.
+
+For the full-wafer run pricelist, please contact [flexicmpw@imec-int.com](mailto:flexicmpw@imec-int.com).
+
+Science
+
+MPW
+
+MPW
+
+[Science Detailed Submission Schedule](https://europractice-ic.com/wp-content/uploads/2025/12/Science-Europractice-mpw-schedule-2026.pdf)
+
+| Science MPW | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Science Poly |  |  |  |  | 27 |  |  |  | 21 |  |  |  |
+| Science SOI |  |  |  |  | 27 |  |  |  | 11 |  |  | 22 |
+| Science Piezo |  |  |  |  |  | 10 |  |  |  | 9 |  |  |
+
+**Important notes:** Dates are **final gds deadlines**. For a more detailed schedule please click on the “Detailed Submission Schedule” on top.
+
+| Science<br>MPW Pricelist | Standard<br>EUR / block | Discounted<br>EUR / block |
+| --- | --- | --- |
+| Science SOI (9 mm x 9 mm), Science Piezo (9 mm x 9 mm) | 13,000 | 10,000 |
+| Science Poly (10mm x 10mm) | 19,500 | 15,000 |
+
+Sintef
+
+MPW
+
+MPW
+
+[Detailed Submission Schedule](https://europractice-ic.com/wp-content/uploads/2025/12/Sintef-Europractice-mpw-schedule-2026.pdf)
+
+| SINTEF PiezoMEMS | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SINTEF PiezoMEMS |  |  |  | 8 |  |  |  |  |  | 7 |  |  |
+
+**Important notes:**
+
+Dates are **final gds deadlines**. For a more detailed schedule please click on the “Detailed Submission Schedule” on top.
+
+| SINTEF<br>MPB Pricelist | Standard<br>EUR | Discounted<br>EUR |
+| --- | --- | --- |
+| 12 wafers | 114,500 | 109,000 |
+| 3 wafers | 52,000 | 50,000 |
+
+**Important notes:**
+
+Additional services, such as dicing, are available on request.
+
+Manage consent
+
+Notifications

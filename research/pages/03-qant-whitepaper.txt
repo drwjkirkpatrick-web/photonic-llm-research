@@ -1,0 +1,318 @@
+https://qant.com/wp-content/uploads/2026/11/20261116_Whitepaper-Computing-Attention-with-Light.pdf
+
+# Computing Attention with Light:
+
+# First LLM Inference with a Photonic
+
+# Accelerator alongside a GPU
+
+---
+
+## 1. Executive Summary
+
+Large language model (LLM) inference is increasingly limited by memory rather than compute: during decoding, every 
+new token has to read a growing key-value (KV) cache. This paper demonstrates how this can be addressed through 
+algorithm-hardware co-design. In selected layers, standard attention is replaced by causal Fourier attention, which mixes 
+tokens through a fixed discrete Fourier transform (DFT) and reduces KV cache. A fixed transform is exactly what light 
+computes natively: Q.ANT’s photonic NPU Gen 2+ performs DFTs of size 16 in a single pass of interfering light, with 
+the transform weights built into the geometry of the optical element. Thus, these weights do not need to be loaded, 
+moved or stored.
+
+At SC26 we show, to our knowledge for the first time, LLM token generation on real hardware with a photonic accelerator working alongside a GPU. A 1B-parameter, 36-layer model runs on an AMD Instinct™ MI210, while the DFTs of the 
+Fourier attention layer run in optics, and about 58,000 optical DFTs are performed per generated token. The demonstration establishes two things: an analog photonic accelerator integrates into a GPU workflow through standard software stacks (ROCm™ and the Q.ANT SDK), and its precision holds for LLM inference at this scale. This configuration 
+is built to prove integration and precision.
+
+## 2. Large Language Models Building on Fourier Transformations to Reduce the Memory Bottleneck
+
+Today’s large language models are based on the transformer architecture which processes sequences of tokens [1, 2]. 
+The transformer model architecture has a number of layers consisting of two main components: an attention block and 
+a feed forward block. Attention enables the model to understand the current context. This is achieved by computing 
+the relevance of tokens relative to each other [1].
+
+Large language model inference has two phases with different computational characteristics. The prefill phase populates the context in parallel, while the decode phase generates new tokens autoregressively, one per step. The KV 
+cache avoids recomputations by storing all keys and values of the previous tokens. The KV cache exists in every 
+attention block and grows with each new token in the context. Since each decode step has to read the entire KV 
+cache and performs only little computation, the decode phase is typically limited by the memory bandwidth [3].
+
+| Category | Length scale (ℓ) |
+| --- | --- |
+| common mode p0 | L |
+| intermediate pk | L/2 |
+| Nyquist freq. pL/2 | L/4 |
+
+**Figure 1:** llustration of the correspondence between Fourier frequencies and length scales. Each Fourier frequency 
+corresponds to a wave that oscillates with a certain period. Here, half a period of each wave defines a length scale l<sub>k</sub>.
+
+---
+
+Replacing standard attention with Fourier attention in parts of the model can address this memory bottleneck. In this 
+approach, an attention layer uses the DFT on the token embedding vectors over a context window. Similar to attention, 
+the DFT mixes the different tokens with each other and provides the model with information from different distances in 
+the context. This information is crucial to understand language as the model has to learn which tokens in the context 
+are relevant to each other. While attention uses pairwise comparisons between all tokens, the DFT leverages a different 
+mechanism: It localizes information that is distributed over different token distances by encoding that information in its 
+frequencies where each frequency is associated to a different length scale. We illustrate this fact in Fig. 1 by relating 
+the DFT frequencies p<sub>0</sub>, p<sub>1</sub>, . . . , p<sub>L−1</sub> for a sequence of length L to waves that oscillate with different periods. One 
+extreme is the common mode p<sub>0</sub> which does not oscillate at all. It is just the average of the input and hence captures 
+information across the largest distance l<sub>0</sub> = L. The other extreme is the Nyquist frequency p<sub>L/2</sub> which oscillates between 
+each token, and comparing two adjacent tokens with each other corresponds to the shortest distance l<sub>L/2</sub> in this case. 
+The other frequencies have periods in between and capture the information on those intermediate scales. While the 
+DFT weights themselves are not trainable parameters as they are fixed from the definition of the DFT, the parameters of 
+the model that are trainable are able to learn useful information from the mixing provided by the DFT [4].
+
+$$
+\mathrm{P}_{0}
+$$
+
+$$
+\mathsf{I}_{0}=\mathsf{L}
+$$
+
+To ensure tokens only attend to past tokens, a causal DFT is used where future tokens are masked. Apart from the larger 
+model size presented here, this is another differentiating factor between the Fourier attention discussed here and the 
+FNet approach introduced in [4]. There, transformer encoders are considered which are not causal and cannot generate new tokens whereas here, we consider transformer decoders. These generate new tokens in a causal way which is 
+enabled by a causally masked DFT.
+
+With the Fourier attention approach presented here, no KV cache is computed, moved, or used in such a Fourier 
+block. Instead, the DFT weights are used for training the model and during inference. The compute performance 
+depends on the DFT computation speed, but the DFT weights are known from its definition and do not have to be 
+computed as is the case for standard attention. Moreover, these weights are encoded in the geometry of the Gen 2+ 
+optical element, see Sec. 3, i.e. they are already where they are needed for computation and do not need to be moved 
+or stored. Fourier attention blocks thus avoid computing and storing key and value matrices during prefill.
+
+The biggest gains of Fourier attention compared to standard attention occur during the decode phase. While a KV 
+cache is not needed, results of past tokens (which do not change) can be stored in a decode cache. As only the current 
+state needs to be tracked, rather than the key and value matrices, the decode cache of a block of full Fourier attention 
+is half as big as the KV cache of a full standard attention block with multi-head attention, where keys and value matrices 
+of all heads in one layer have the size of the model dimension. With grouped-query attention (GQA), where several 
+heads share keys and value matrices, the standard KV cache is reduced. A similar technique as GQA can be used for 
+Fourier attention to increase its cache savings: The model state can be mapped to a lower dimensional space before 
+computing the DFT and the corresponding cache reduction is proportional to the ratio between the model dimension 
+and the dimension of the lower dimensional space.
+
+In addition, the window where the DFT is applied can be reduced, so that not all tokens across the entire past history 
+need to be assessed every time.In many cases, it is enough to have the context of the last few hundred tokens in one 
+layer. Such a sliding window can be applied to Fourier attention just as for standard attention. Distant tokens can still 
+attend to each other implicitly over the course of multiple layers. The overall efficiency but also the overall accuracy 
+depends on how many standard attention blocks are replaced by Fourier attention. Fig. 2 shows the reduction in cache 
+size that Fourier attention enables for a model with 36 layers amounting to around 1B parameters in total. Compared to 
+a sliding window attention layer, Fourier attention reduces the cache by an additional factor of 2 from tracking a single 
+state instead of key and value matrices.
+
+Not only do full attention, standard attention with a sliding window, and Fourier attention have different implications on 
+the KV cache size, but they also impact model accuracy differently. Full attention can retrieve very specific information 
+across the past history of tokens of a large context, like a needle in a haystack. Standard attention with sliding window 
+does not have this specific capability, but still has a higher degree of context-awareness compared to Fourier attention. 
+Fourier attention saves on KV cache, but leads to a reduction in model accuracy.
+
+---
+
+| Number of layers with Fourier attention (of 36) | Fourier attention (KV and decode cache @ 10000 tokens context, GB) | reference: std. attention (KV and decode cache @ 10000 tokens context, GB) |
+| --- | --- | --- |
+| 0 | 1.66 | 1.66 |
+| 3 | 1.52 | 1.66 |
+| 6 | 1.38 | 1.66 |
+| 9 | 1.24 | 1.66 |
+| 12 | 1.10 | 1.66 |
+| 15 | 0.96 | 1.66 |
+| 18 | 0.83 | 1.66 |
+
+**Figure 2:** KV and decode cache for Fourier attention model with sliding window of 128 tokens at a total context of 10000 
+tokens (bfloat16). The x-axis indicates how many of the model layers use a Fourier attention block instead of standard 
+attention. *Red:* Fourier attention decreases the KV cache as the amount of layers with Fourier attention increases. As a 
+first milestone, we currently use one Fourier attention layer but target 18 layers as indicated by vertical dashed lines. 
+*Blue dashed:* KV cache of a model where all 36 layers are full standard attention as comparison. Apart from the attention 
+mechanisms the models are the same.
+
+Earlier experiments with smaller models (Tab. 1) showed that replacing 14 and 16 attention layers of a 16 layer model 
+with Fourier attention with a window of 128 tokens increases perplexity (higher is worse) by 44.5% and 165.0% respectively while saving around a quarter of parameters and reducing the KV cache by approx. 87% − 99%. The cache 
+of each Fourier layer is 2× smaller than for attention, but the majority of the reduction here for the model as a whole 
+originates from the Fourier window. Comparing against control models which do not contain any sequence mixer in 14 
+and 16 layers respectively, Fourier attention decreases perplexity (lower is better) by up to 77.4%. This demonstrates 
+that the sequence mixing provided by the DFT provides useful information to the model. The fact that at 14 Fourier 
+and 2 standard attention layers, the perplexity is only 4.8% better than the control with 2 standard attention layers and 
+14 layers without sequence mixer demonstrates the importance of context-aware sequence mixers for decoder transformers. The balance of attention layers can be carefully selected to tune for the desired performance, memory, and 
+accuracy requirements of the LLM inference [5]. Apart from tuning the number of Fourier layers, accuracy can also be 
+improved by adding trainable, context-aware parameters to the Fourier attention layers. This results in a structure similar 
+to convolution-based token mixers [6–8], and we target these types of extensions around the fixed DFT for at least half 
+of the layers of the model in the future.
+
+| # Fourier attention layers (of 16) | Perplexity difference to control model | Perplexity difference to standard model | Parameter reduction compared to standard | KV cache reduction |
+| --- | --- | --- | --- | --- |
+| 16 | -77.4% | +164.6% | -26.4% | -99.36% |
+| 14 | -4.8% | +44.5% | -23.1% | -86.9% |
+
+**Table 1:** Change in perplexity, model parameters and KV cache @ 10k tokens compared to a control model and a full 
+standard attention model with 16 layers and 254M parameters. The Fourier layers use a window of 128 tokens. The respective control model has no sequence mixer where the Fourier model uses Fourier attention.
+
+---
+
+## 3. NPU Gen 2+: The Fourier Transform as a Native Optical Operation
+
+Q.ANT develops photonic processors, called Native Processing Units (NPUs), which compute with light instead of 
+switching transistors. For compute-intensive workloads based on complex mathematics, photonic processors can enable 
+faster and more energy-efficient computations.
+
+With the NPU Gen 2+, Q.ANT introduces its next processor generation after Gen 2 [9], which is already deployed at 
+the Leibniz Supercomputing Centre (LRZ) and at Forschungszentrum Jülich. It enables the optical computation of discrete Fourier transforms (DFTs) which is ubiquitous in signal processing, scientific computing, and AI [4, 6–8, 10–13]. 
+The transform is performed through the interference of multiple light waves carrying the input signals in a single step.
+The NPU Gen 2+ performs DFTs of size 16 natively in optics: 16 inputs interfere in a diffractive component and the 16 
+outputs are detected.
+
+We depict an illustration in Fig. 3. The interference that produces the DFT is passive. Energy is consumed by the light 
+source and by the conversion of digital data to analog signals and the conversion of the detected analog result back 
+into a digital format. Larger DFTs can be computed by a decomposition into smaller ones with an approach similar to 
+the fast Fourier transform algorithm [10].
+
+The NPU Gen 2+ is a major step forward on Q.ANT’s roadmap to providing increasingly complex mathematical operations natively in optics with the potential for lower energy needs compared to classical compute engines [14, 15]. Algorithmically, these complex operations serve as very expressive computational primitives. This allows models to perform 
+tasks with fewer parameters and hence lower memory capacity and bandwidth requirements. Also, DFT operations can 
+be employed in media processing tasks (e.g. convolutions, spectral analysis), signal processing, various AI architectures such as Fourier Neural Operators, and scientific applications [7, 10–13].
+
+As Gen 2+ offers only computation of DFTs, additional compute accelerators can provide complementary functionality 
+to drive many workloads, for instance to provide matrix multiplications or activation functions. This can be achieved 
+through a mix of Gen 2+ and Gen 2 NPUs [9] in one system, or by adding traditional GPUs alongside Gen 2+ NPUs.
+
+| Category | p0 | p1 | p2 | pL-1 |
+| --- | --- | --- | --- | --- |
+| x0 | 1 | 0 | 0 | 0 |
+| x1 | 0 | 1 | 0 | 0 |
+| x2 | 0 | 0 | 1 | 0 |
+| xL-1 | 0 | 0 | 0 | 1 |
+
+**Figure 3:** Illustration of the optical computation of the DFT. A diffractive optical component computes the DFT of an input 
+sequence x<sub>0</sub>, . . . , x<sub>L−1</sub> of length L in one shot using the interference of light waves which is entirely passive. The weights 
+of the DFT are encoded in the geometry of the component. The resulting frequencies p<sub>0</sub>, . . . , p<sub>L−1</sub> are detected at the 
+outputs.
+
+---
+
+## 4. Hybrid System Setup for Large Language Models
+
+As standard and Fourier attention blocks are mixed in Fourier attention model deployment, compute requirements 
+include matrix operations as well as DFT operations. Accordingly, one or several NPU(s) of Gen 2+ need to be complemented by a compute resource for classical AI operations.
+
+In a demo setup, a hybrid system of an NPU Gen 2+ and an AMD Instinct™ MI210 is used. The MI210 is used to run 
+the bulk of the model based on matrix-heavy operations. The AMD AI software stack ROCm™, which works across 
+Instinct™ generations, is used as the interface to the MI210.
+
+For DFT computations, a Q.ANT NPU Gen 2+ is used. It offers DFTs of size 16 natively in optics. The NPU is used 
+through the open-source Q.ANT SDK [16].
+
+For the demonstration, a model with 36 layers and around 1B parameters was pre-trained from scratch and then finetuned. Various numbers of standard attention blocks have been replaced by Fourier attention blocks in different model 
+configurations. To balance compute and memory, one demonstration has one of the blocks replaced by a Fourier attention block with window size of 128.
+
+This configuration is chosen to validate the precision of the optical DFT within a full LLM: the model runs with negligible loss in accuracy. With a single Fourier attention layer, the KV cache of the entire model is reduced by around 3%, 
+and Fig. 2 shows the larger savings as more layers move to Fourier attention.
+
+Every generated token passes through the optical chip about 58,000 times. This shows that the precision of the Gen 
+2+ DFT operations is sufficient for LLM inference at the 1B parameter scale.
+
+## 5. Conclusion and Outlook
+
+A hybrid system comprising a Q.ANT NPU Gen 2+ and an AMD Instinct™ MI210 was presented. Both accelerators 
+interact to demonstrate LLM inference. The LLM with 1B parameters consists of standard attention blocks as well as a 
+Fourier attention block. The Fourier attention block is an algorithmic enhancement which builds on discrete Fourier 
+transform (DFT) operations. These DFT operations are provided natively in photonics on Q.ANT’s NPU Gen 2+. 
+Fourier attention reduces the KV cache and hence memory bandwidth needs during decode. It serves as a proof point 
+that shows how algorithmic innovation paired with fast complex mathematical operations natively in photonics can 
+improve AI workloads moving forward. To our knowledge, this is the first demonstration of LLM inference in which a 
+photonic DFT accelerator operates alongside a GPU. It illustrates Q.ANT’s path to mathematically rich and complex 
+operations that aim to enable more expressive AI models with reduced energy, memory, and bandwidth needs. 
+The demo case also serves as a validation of how hybrid hardware infrastructure can integrate analog photonic compute accelerators with GPUs to drive workloads such as LLM inference. The demonstrated LLM inference can be further 
+improved, for example, by:
+
+*1. replacement of more standard attention layers with (context-aware) Fourier layers,*
+
+*2. establishing a direct GPU-NPU peer-to-peer connection, and*
+
+*3. supporting larger native DFT sizes.*
+
+Ultimately, this proof-point shows that the full potential of photonic computing lies not only in faster operations, but 
+in an overall system design. We invite researchers and developers to explore these opportunities with us. The Q.ANT 
+Native Computing Toolkit [16] includes a simulated Gen 2+ backend, making it possible to experiment with native DFT 
+operations, such as those behind the Fourier layers in this demonstration.
+
+---
+
+## References:
+
+**[1]** A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez, Ł. Kaiser, and I. Polosukhin. “Attention 
+Is All You Need”. In: Advances in Neural Information Processing Systems. Vol. 30. Curran Associates, Inc., 2017, pp. 
+5998–6008. URL: https://arxiv.org/abs/1706.03762.
+
+**[2]** T. B. Brown, B. Mann, N. Ryder, M. Subiah, J. Kaplan, P. Dhariwal, A. Neelakantan, P. Shyam, G. Sastry, A. Askell, 
+S. Agarwal, A. Herbert-Voss, G. Krueger, T. Henighan, R. Child, A. Ramesh, D. M. Ziegler, J. Wu, C. Winter, C. Hesse, M. Chen, E. Sigler, M. Litwin, S. Gray, B. Chess, J. Clark, C. Berner, S. McCandlish, A. Radford, I. Sutskever, and 
+D. Amodei. “Language Models are Few-Shot Learners”. In: Advances in Neural Information Processing Systems. Vol. 
+33. Curran Associates, Inc., 2020, pp. 1877–1901. URL: https://arxiv.org/abs/2005.14165.
+
+**[3]** W. Kwon, Z. Li, S. Zhuang, Y. Sheng, L. Zheng, C. H. Yu, J. E. Gonzalez, H. Zhang, and I. Stoica. “Efficient Memory Management for Large Language Model Serving with PagedAttention”. In: Proceedings of the 29th Symposium on 
+Operating Systems Principles (SOSP). 2023, pp. 611–626. DOI: 10.1145/3600006.3613165.
+
+**[4]** J. Lee-Thorp, J. Ainslie, I. Eckstein, and S. Ontanon. “FNet: Mixing Tokens with Fourier Transforms”. In: Proceedings 
+of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies (NAACL-HLT). Ed. by M. Carpuat, M.-C. de Marneffe, and I. V. Meza Ruiz. Seattle, United States: 
+Association for Computational Linguistics, July 2022, pp. 4296–4313. DOI: 10.18653/v1/2022.naaclmain. 319. arXiv: 
+2105.03824.
+
+**[5]** Gemma Team. Gemma 3 Technical Report. 2025. arXiv: 2503.19786.
+
+**[6]** D. Y. Fu, E. L. Epstein, E. Nguyen, A. W. Thomas, M. Zhang, T. Dao, A. Rudra, and C. Ré. “Simple Hardware-Efficient Long Convolutions for Sequence Modeling”. In: Proceedings of the 40th International Conference on Machine 
+Learning (ICML). Vol. 202. Proceedings of Machine Learning Research. PMLR, 2023, pp. 10373–10391. arXiv: 
+2302.06646.
+
+**[7]** Y. Rao,W. Zhao, Z. Zhu, J. Lu, and J. Zhou. “Global Filter Networks for Image Classification”. In: Advances in Neural 
+Information Processing Systems (NeurIPS). Vol. 34. 2021, pp. 980–993. arXiv: 2107.00645.
+
+**[8]** M. Poli, S. Massaroli, E. Nguyen, D. Y. Fu, T. Dao, S. Baccus, Y. Bengio, S. Ermon, and C. Ré. “Hyena Hierarchy: 
+Towards Larger Convolutional Language Models”. In: Proceedings of the 40th International Conference on Machine 
+Learning (ICML). Vol. 202. Proceedings of Machine Learning Research. PMLR, 2023, pp. 28043–28078. arXiv: 
+2302.10866.
+
+**[9]** Q.ANT GmbH. Q.ANT Native Processing Unit (NPU) Generation 2. https://qant.com/wpcontent/uploads/2026/06/20260617-Q.ANT-NPU-Generation-2.pdf. June 2026.
+
+**[10]** P. Duhamel and M. Vetterli. “Fast Fourier transforms: A tutorial review and a state of the art”. In: Signal Processing 
+19.4 (Apr. 1990), pp. 259–299. DOI: 10.1016/0165- 1684(90)90158-U.
+
+**[11]** C. Canuto, M. Y. Hussaini, A. Quarteroni, and T. A. Zang. Spectral Methods: Fundamentals in Single Domains. 
+Berlin: Springer, 2006. DOI: 10.1007/978-3-540-30726-6.
+
+**[12]** Z. Li, N. Kovachki, K. Azizzadenesheli, B. Liu, K. Bhattacharya, A. Stuart, and A. Anandkumar. “Fourier Neural 
+Operator for Parametric Partial Differential Equations”. In: International Conference on Learning Representations (ICLR). 
+2021. arXiv: 2010.08895.
+
+**[13]** K. Yi, Q. Zhang, W. Fan, L. Cao, S. Wang, H. He, G. Long, L. Hu, Q. Wen, and H. Xiong. “A Survey on Deep 
+Learning based Time Series Analysis with Frequency Transformation”.
+
+In: Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2 (KDD ’25). Toronto, ON, Canada: Association for Computing Machinery, 2025, pp. 6206–6215. DOI: 10.1145/3711896.3736571. 
+arXiv: 2302.02173.
+
+**[14]** J. W. Goodman. Introduction to Fourier Optics. 4th ed. New York: W. H. Freeman, 2017.
+
+**[15]** M. A. Nahmias, T. Ferreira de Lima, A. N. Tait, H.-T. Peng, B. J. Shastri, and P. R. Prucnal. “Photonic Multiply-Accumulate Operations for Neural Networks”. In: IEEE Journal of Selected Topics in Quantum Electronics 26.1 (2020). 
+Art. no. 7701518, pp. 1–18. DOI: 10.1109/JSTQE. 2019.2941485.
+
+**[16]** Q.ANT GmbH. Q.ANT Native Computing Toolkit. https://github.com/Q-ANT-GmbH/qant_native_computing_
+toolkit. 2026.
+
+---
+
+| X-axis Category | Y-axis Label |
+| --- | --- |
+| Category 1 | Photonic |
+| Category 2 | Electronic |
+| Category 3 | Medical |
+
+Contact
+
+Get the SDK for photonic 
+computing:
+
+1234567890
+
+Q.ANT GmbH
+Handwerkstr. 29
+70565 Stuttgart
+Germany
+
+native-computing@qant.com
++49 711 25245-0
+www.qant.com

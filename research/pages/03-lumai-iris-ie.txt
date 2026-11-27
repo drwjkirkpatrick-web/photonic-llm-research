@@ -1,0 +1,177 @@
+https://interestingengineering.com/innovation/worlds-first-optical-computing-system-ai
+
+[Skip to content](https://interestingengineering.com/innovation/worlds-first-optical-computing-system-ai#main-content)
+
+[FUTURE OF FLIGHT](https://interestingengineering.com/future-of-flight)
+
+![Optical computing system](https://interestingengineering.com/_next/image?url=https%3A%2F%2Fcms.interestingengineering.com%2Fwp-content%2Fuploads%2F2026%2F04%2FOS.jpg&w=3840&q=75)
+
+Artist's representation of an optical computing system. [Lumai](https://lumai.ai/technology)
+
+Oxford-based Lumai has launched the world’s first optical computing system that can run a billion-parameter large language model (LLM) in real time. Dubbed Iris Nova, this server can help companies deliver artificial intelligence (AI) inference services while consuming up to 90 percent less power.
+
+Standard systems use silicon for computation, which, for some time, has been nearing the limits for its efficiency, which has a major impact on its scalability and power consumption. Each new generation of traditional processors now is able to deliver more compute, but only at an exponential increase in energy consumption.
+
+Data centers being built to serve the upcoming AI era are expected to consume more power than ever before. Estimates suggest that global power demand will double by the end of this decade as companies race to meet growing demands for AI inference. But Oxford-based Lumai believes it does not have to be so, thanks to their optical computing system, which is scalable and ready for deployment right away.
+
+## Optical computing system
+
+With diminishing returns on silicon-based computing, Lumai has turned its attention from electrons to photons. The company suggests that this simple shift allows it to deliver an order of magnitude increase in computing performance while delivering significant energy savings.
+
+Lumai’s Iris Nova is a server that uses light to bypass the constraints of two-dimensional silicon chips, achieving massive spatial parallelism. The [server](https://interestingengineering.com/innovation/china-compact-ai-server) deploys a hybrid processor that uses an optical tensor engine for mathematical computation and digital processing for system control.
+
+### More from Innovation
+
+[See All](https://interestingengineering.com/innovation)
+
+[![World’s longest underwater highway tunnel reaches milestone after 4.6 mile dig](https://interestingengineering.com/_next/image?url=https%3A%2F%2Fcms.interestingengineering.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIE-2026-11-27T120840.909.jpg&w=3840&q=75)](https://interestingengineering.com/innovation/worlds-longest-underwater-highway-tunnel-milestone)
+
+[Innovation](https://interestingengineering.com/innovation) [World’s longest underwater highway tunnel reaches milestone after 4.6 mile dig](https://interestingengineering.com/innovation/worlds-longest-underwater-highway-tunnel-milestone)
+
+[![Brain-implanted pigeons offer 62-mile aerial photography with GPS and remote control](https://interestingengineering.com/_next/image?url=https%3A%2F%2Fcms.interestingengineering.com%2Fwp-content%2Fuploads%2F2026%2F11%2FUntitled-Design-35.jpg&w=3840&q=75)](https://interestingengineering.com/innovation/brain-implanted-pigeons-gps-aerial-photography)
+
+[Innovation](https://interestingengineering.com/innovation) [Brain-implanted pigeons offer 62-mile aerial photography with GPS and remote control](https://interestingengineering.com/innovation/brain-implanted-pigeons-gps-aerial-photography)
+
+[![‘Rubik’s Cube’ molecule makes plastic semiconductors 2X more flexible without cracking](https://interestingengineering.com/_next/image?url=https%3A%2F%2Fcms.interestingengineering.com%2Fwp-content%2Fuploads%2F2026%2F11%2FUntitled-Design-36.jpg&w=3840&q=75)](https://interestingengineering.com/innovation/bullvalene-stretchable-conductive-plastic)
+
+[Innovation](https://interestingengineering.com/innovation) [‘Rubik’s Cube’ molecule makes plastic semiconductors 2X more flexible without cracking](https://interestingengineering.com/innovation/bullvalene-stretchable-conductive-plastic)
+
+[![Huawei targets Samsung, SK Hynix with memory design boasting 2X data-pin density](https://interestingengineering.com/_next/image?url=https%3A%2F%2Fcms.interestingengineering.com%2Fwp-content%2Fuploads%2F2026%2F11%2FGettyImages-2293965933.jpg&w=3840&q=75)](https://interestingengineering.com/innovation/huawei-hbm-design-data-pin-density)
+
+[Innovation](https://interestingengineering.com/innovation) [Huawei targets Samsung, SK Hynix with memory design boasting 2X data-pin density](https://interestingengineering.com/innovation/huawei-hbm-design-data-pin-density)
+
+[![100 cycles and barely a drop: Scientists crack voltage decay in high-capacity batteries](https://interestingengineering.com/_next/image?url=https%3A%2F%2Fcms.interestingengineering.com%2Fwp-content%2Fuploads%2F2026%2F11%2FIE-2026-11-26T155501.145.jpg&w=3840&q=75)](https://interestingengineering.com/innovation/scientists-crack-voltage-decay)
+
+[Innovation](https://interestingengineering.com/innovation) [100 cycles and barely a drop: Scientists crack voltage decay in high-capacity batteries](https://interestingengineering.com/innovation/scientists-crack-voltage-decay)
+
+The company, a spin-off from the University of Oxford, has been working on optical computing with a clear mission to meet escalating demand for computing with AI’s surge. By using light in a three-dimensional volume, the system can perform millions of operations simultaneously.
+
+Lumai’s optical processors enable faster inference and higher execution efficiency, delivering significant energy savings. According to the company’s estimates, Lumai servers deliver the same performance as conventional systems while consuming up to 90 percent less power.
+
+## Billion-parameter LLM in real time
+
+To demonstrate its capabilities, Lumai ran inference on Llama 8B and 70B in real time recently using its hybrid digital processor on the Iris Nova server. This also demonstrates that the servers can integrate into [data centers](https://interestingengineering.com/innovation/china-increase-data-center-cooling-efficiency) seamlessly and be adopted into existing workflows.
+
+Lumai has made the Nova server available for evaluation to hyperscalers, neo-clouds, enterprises, and research institutes. However, the company won’t stop here. Its lineup also includes two more servers, Aura and Tetra, which undoubtedly offer more capacity and can deliver AI inference more sustainably than GPU-based systems.
+
+“The demands on existing AI processors necessitate an urgent search for alternative scaling pathways,” said Suraj Bramhavar, Program Director at ARIA, a UK-government-backed agency. “Lumai is leading the charge in demonstrating that optical processors could provide one such pathway, and Advanced Research and Invention Agency (ARIA) is excited to partner with them to explore the shift beyond our traditional digital computing paradigm.”
+
+“As the industry transitions into the inference era, we are simultaneously crossing the threshold into the post-silicon era,” added Xianxin Guo, CEO and Co-Founder of Lumai, in a [press release](https://lumai.ai/resources/lumai-launches-the-worlds-first-optical-computing-system-for-real-time-billion-parameter-llm-inference).
+
+![The Blueprint](https://interestingengineering.com/_next/static/media/the-blueprint.2wns58p297a3y.svg)
+
+Get the latest in engineering, tech, space & science - delivered daily to your inbox.
+
+Sign up for free
+
+By subscribing, you agree to our[Terms of Use](https://interestingengineering.com/tos)and[Policies](https://interestingengineering.com/policies)
+
+You may unsubscribe at any time.
+
+0COMMENT
+
+Subscribe to
+
+![IE](https://interestingengineering.com/img/subscribe/ie-premium-white.svg)
+
+Today!
+
+Access to exclusive content, expert insights and a deeper dive into engineering and tech. No ads, no limits.
+
+[Explore Now!](https://interestingengineering.com/subscribe)
+
+Offer ends December 1
+
+Black Friday Offer
+
+50% off your first year of IE+
+
+$20.99first yearRegular price $41.99
+
+[Get IE+ for $20.99](https://interestingengineering.com/campaign/black-friday-2026)
+
+Renews at $41.99/year after the first year.Cancel anytime.
+
+By [Ameya Paleja](https://interestingengineering.com/author/ameya-paleja)
+
+Ameya is a science writer based in Hyderabad, India. A Molecular Biologist at heart, he traded the micropipette to write about science during the pandemic and does not want to go back. He likes to write about genetics, microbes, technology, and public policy.
+
+TRENDINGLATEST
+
+- [145 humanoid robots process up to 1,200 parcels an hour in postal logistics trial](https://interestingengineering.com/ai-robotics/chinese-humanoid-robots-postal-trial)
+
+- [2China debuts autonomous excavator robot with 540-degree 3D vision, centimeter precision](https://interestingengineering.com/ai-robotics/china-autonomous-excavator-robot-zoomlion)
+
+- [3Brain-implanted pigeons offer 62-mile aerial photography with GPS and remote control](https://interestingengineering.com/innovation/brain-implanted-pigeons-gps-aerial-photography)
+
+- [4CATL unveils 100 kWh swappable battery with 435-mile range, 99-second swap for EVs](https://interestingengineering.com/energy/catl-100kwh-chocolate-battery-435-mile-range)
+
+- [5Volvo trains humanoid robots to handle factory tasks, targets production in 2027](https://interestingengineering.com/ai-robotics/volvo-trains-humanoid-robots-to-handle-factory-tasks-targets-production-in-2027)
+
+ADVERTISEMENT
+
+ADVERTISEMENT
+
+ADVERTISEMENT
+
+Search
+
+[Premium](https://interestingengineering.com/subscription)
+
+![moon](https://interestingengineering.com/img/icons/moon.png)![sun](https://interestingengineering.com/img/icons/sun.png)
+
+### INNOVATION
+
+- [Science](https://interestingengineering.com/science)
+- [Space](https://interestingengineering.com/space)
+- [Health](https://interestingengineering.com/health)
+- [Transportation](https://interestingengineering.com/transportation)
+- [All](https://interestingengineering.com/innovation)
+
+### ENTERTAINMENT
+
+- [Culture](https://interestingengineering.com/culture)
+- [Gaming](https://interestingengineering.com/gaming)
+- [All](https://interestingengineering.com/entertainment)
+
+### GUIDES
+
+- [How to](https://interestingengineering.com/how-to)
+- [Lists](https://interestingengineering.com/lists)
+- [Reviews](https://interestingengineering.com/reviews)
+- [Career](https://interestingengineering.com/career)
+- [All](https://interestingengineering.com/guides)
+
+[MILITARY](https://interestingengineering.com/military)
+
+[ENERGY](https://interestingengineering.com/energy)
+
+[VIDEOS](https://interestingengineering.com/videos)
+
+[NEWSLETTERS](https://interestingengineering.com/newsletters)
+
+[IE ACADEMY](https://interestingengineering.com/ie-academy)
+
+[WEBINARS](https://interestingengineering.com/webinars)
+
+[PHOTO STORY](https://interestingengineering.com/photo-story)
+
+[PODCASTS](https://interestingengineering.com/podcast/lexicon)
+
+[ENGINEERS DIRECTORY](https://interestingengineering.com/engineers-directory)
+
+[About Us](https://interestingengineering.com/about-us)
+
+[Subscription](https://interestingengineering.com/subscribe)
+
+[Contact Us](https://interestingengineering.com/contact-us)
+
+[Advertise](https://interestingengineering.com/advertise)
+
+[Log in](https://interestingengineering.com/sign-in "Login")
+
+[Sign up](https://interestingengineering.com/sign-in "Sign Up")
+
+Follow
+
+[Facebook](https://www.facebook.com/interestingengineering "Facebook")[Instagram](https://www.instagram.com/interestingengineering/ "Instagram")[Youtube](https://www.youtube.com/c/Interestingengineeringofficial "Youtube")[X](https://twitter.com/IntEngineering "X")[LinkedIn](https://www.linkedin.com/company/interestingengineering/ "LinkedIn")

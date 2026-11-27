@@ -1,0 +1,208 @@
+https://www.frenchtechjournal.com/lighton-ipo-tear-down-europe-genai/
+
+[The Mistral Singularity: French Tech Funding Q3 2026 Report: €4.4B Raised, Two-Thirds Of It By One Company](https://www.frenchtechjournal.com/mistral-singularity-french-tech-q3-2026-funding-report/)
+
+ [Skip to content](https://www.frenchtechjournal.com/lighton-ipo-tear-down-europe-genai/#main)
+
+[AI](https://www.frenchtechjournal.com/tag/ai/) — [Deep Dives](https://www.frenchtechjournal.com/tag/deep-dives/)
+
+# 🤖 La Machine Special Edition: LightOn IPO Tear Down 📈
+
+Hyped as Europe's first GenAI public listing, the company is more Seed-stage startup than juggernaut. After starting as a hardware research project, the company pivoted to a SaaS platform. The journey has been financed by public subsidies, tax credits, debt, and equity from Huawei.
+
+,  and [Chris O'Brien](https://www.frenchtechjournal.com/author/chris/)
+
+November 13, 2024
+
+. 8:00 AM
+
+11 min read
+
+- [𝕏](https://twitter.com/share?text=%F0%9F%A4%96%20La%20Machine%20Special%20Edition%3A%20%20LightOn%20IPO%20Tear%20Down%20%F0%9F%93%88&url=https://www.frenchtechjournal.com/lighton-ipo-tear-down-europe-genai/)
+- [Share on Facebook](https://www.facebook.com/sharer/sharer.php?u=https://www.frenchtechjournal.com/lighton-ipo-tear-down-europe-genai/)
+- [Share on Pinterest](https://pinterest.com/pin/create/button/?url=https://www.frenchtechjournal.com/lighton-ipo-tear-down-europe-genai/&media=https://www.frenchtechjournal.com/content/images/2024/11/ACTIFIN-LAKERS-EN-102824_page-0003.jpg&description=%F0%9F%A4%96%20La%20Machine%20Special%20Edition%3A%20%20LightOn%20IPO%20Tear%20Down%20%F0%9F%93%88)
+- [Share on LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https://www.frenchtechjournal.com/lighton-ipo-tear-down-europe-genai/&title=%F0%9F%A4%96%20La%20Machine%20Special%20Edition%3A%20%20LightOn%20IPO%20Tear%20Down%20%F0%9F%93%88)
+- [Share on WhatsApp](whatsapp://send?text=%F0%9F%A4%96%20La%20Machine%20Special%20Edition%3A%20%20LightOn%20IPO%20Tear%20Down%20%F0%9F%93%88%20https://www.frenchtechjournal.com/lighton-ipo-tear-down-europe-genai/)
+- [Share via Email](mailto:?subject=%F0%9F%A4%96%20La%20Machine%20Special%20Edition%3A%20%20LightOn%20IPO%20Tear%20Down%20%F0%9F%93%88&body=https://www.frenchtechjournal.com/lighton-ipo-tear-down-europe-genai/)
+
+![](https://www.frenchtechjournal.com/content/images/size/w1304/format/webp/2024/11/ACTIFIN-LAKERS-EN-102824_page-0003.jpg)
+
+#### Follow Us
+
+|     |     |     |     |     |     |
+| --- | --- | --- | --- | --- | --- |
+| [![Image](https://www.frenchtechjournal.com/content/images/2024/08/Image_003-2.png)](https://www.facebook.com/TheFrenchTechJournal) | [![Image](https://www.frenchtechjournal.com/content/images/2024/08/Image_004.png)](https://www.instagram.com/frenchtechjournal/?ref=frenchtechjournal.com) | [![Image](https://www.frenchtechjournal.com/content/images/2024/08/Image_001.png)](https://www.linkedin.com/company/french-tech-journal?originalSubdomain=fr&ref=frenchtechjournal.com) | [![Image](https://www.frenchtechjournal.com/content/images/2024/08/Image_006.png)](https://whatsapp.com/channel/0029VaKrK2R9cDDXm28Lh00H?ref=frenchtechjournal.com) | [![Image](https://www.frenchtechjournal.com/content/images/2024/08/Image_002.png)](https://www.youtube.com/@TheFrenchTechJournal) | [![Image](https://www.frenchtechjournal.com/content/images/2024/08/Image_005.png)](https://x.com/frtechjournal?lang=en&ref=frenchtechjournal.com) |
+
+The news that French GenAI startup LightOn [filed to go public](https://investir.lighton.ai/wp-content/uploads/2024/10/LIGHTON_PR_URD_registration_I.24-012_22102024-1.pdf?ref=frenchtechjournal.com) caused a sizable buzz. That's not surprising given how rare French tech IPOs are, and the fact that the company operates in the planet's hottest sector.
+
+Last Friday, the company [officially began the process of selling stock](https://www.eqs-news.com/news/fr-regulatory/lighton-announces-the-launch-of-its-ipo-on-the-euronext-growth-market-in-paris/2162861?ref=frenchtechjournal.com), confirming that it's set to debut on the Paris Euronext exchange later this month. It hopes to raise between €10.4 million and €13.5 million. Given the magic combination of "GenAI" and "IPO," it's drawing plenty of attention.
+
+![](https://www.frenchtechjournal.com/content/images/2024/11/lighton-ipon-reuters.png)
+
+All of this hype got me curious, so I dug into the company's 225-page filing to see what it revealed. Certainly, **there is nothing scandalous here.** That's hardly surprising because the prospectus has been reviewed by France's financial regulatory agency and given the okay.
+
+Still, the filing gives us an unusually detailed view into the 10-year odyssey of LightOn as it evolved from an advanced AI research project to a startup hoping to ride the GenAI wave.
+
+**For those who don't want the whole IPO colonoscopy, here's the TL;DR:**
+
+- **LightOn** is the earliest of earliest stage companies despite being founded almost a decade ago. **_Its prospectus reads more like a startup taking its first baby steps at Station F than a juggernaut barrelling toward the public market._**
+- For most of its history, the company was a research project developing an optical processing appliance for supercomputers, a line of hardware business it has now abandoned.
+- The company has received substantial public support from France and the EU in the form of grants, re-payable advances, and tax credits.
+- **_Its other main benefactor is_** **_Huawei, which owns 11.3% of the company._**
+- LightOn began building LLMs to demonstrate the potential of its optical technology. This led to a bespoke business building LLMs for customers. Almost all revenue for that business came from a single customer.
+- LightOn has developed a SaaS subscription platform that it only began to commercialize earlier this year and has been adopted by 4 customers – mostly in a proof-of-concept phase.
+
+## Context
+
+The real unicorns in France's tech scene aren't the startups that reach billion-euro valuations. It's the startups that IPO.
+
+Dealroom lists just a handful over the past few years. The rare bright spot was the €1.9Bn IPO by Believe in 2021, which eventually sputtered and resulted in the company being taken private earlier this year. In general, French tech IPOs tend to be [teensy weensy by the standards of Silicon Valley.](https://sifted.eu/articles/french-tech-nurtures-grander-ipo-ambitions?ref=frenchtechjournal.com)
+
+LightOn falls into this bucket. The company is going public on the [Euronext Growth Paris](https://www.euronext.com/en/raise-capital/how-go-public/choosing-market?ref=frenchtechjournal.com) exchange, a market specifically for small and medium-sized enterprises (SMEs) "at earlier stages of development" to list their shares and raise financing. It is an unregulated market, which means companies listed there don't face the same disclosure obligations.
+
+![](https://www.frenchtechjournal.com/content/images/2024/11/black_no_background.png)
+
+## In The Beginning
+
+The company was [founded in June 2016](https://www.pappers.fr/entreprise/lighton-821100690?ref=frenchtechjournal.com) by AI scientists and entrepreneurs Igor Carron, Laurent Daudet, Sylvain Gigan, and Florent Krzakala.
+
+![](https://www.frenchtechjournal.com/content/images/2024/11/The-founders_-Igor---Laurent.JPG) Igor Carron (left) and Laurent Daudet
+
+The founders began researching and developing an Optical Processing Unit or OPU, designed to process data rapidly in AI applications and with low energy consumption. A [photonic co-processor](https://medium.com/@LightOnIO/lightons-summer-series-2-optical-computing-a-new-hope-859ff43e2318?ref=frenchtechjournal.com) uses light to transmit and process data, instead of electrical current. In theory, OPUs are more efficient than traditional processors because they don't use electricity.
+
+![](https://www.frenchtechjournal.com/content/images/2024/11/image-10.png)
+
+LightOn founders believed this would be a critical advance to accelerate the development of AI, allowing it to be deployed on a widespread scale.
+
+[LightOn 2021 Research Paper\\
+\\
+LightOn Optical Processing Unit: Scaling-up AI and HPC with a Non von Neumann co-processor\\
+\\
+LightOn 2021 Research Paper.pdf\\
+\\
+666 KB\\
+\\
+download-circle](https://www.frenchtechjournal.com/content/files/2024/11/LightOn-2021-Research-Paper.pdf "Download")
+
+From a technical perspective, they were successful enough that the technology was first used in a data center in 2017. Four years later, the [company announced](https://www.lighton.ai/lighton-blogs/lighton-photonic-coprocessor-integrated-into-european-ai-supercomputer?ref=frenchtechjournal.com) that the optical appliance had been installed in one of France's supercomputers as part of a pilot project.
+
+![](https://www.frenchtechjournal.com/content/images/2024/11/image-9.png)
+
+A research milestone for sure, but there wasn't much evidence that the company was making any progress in turning this appliance into a meaningful business.
+
+## Funding: Public + Private
+
+To finance this work, LightOn received support from Bpifrance in the form of two loans:
+
+1. The first was granted in October 2019 for an initial amount of €400,000, repayable over 5 years. As of June 2024, the company still owed €200,000 on the loan.
+2. The second was granted in March 2020, for an initial amount of €60,000 and repayable over 5 years. As of June 2024, the company owed €30,000 on that loan.
+
+### Sign in as a free member to read the rest
+
+## This post is for paying subscribers only
+
+[Subscribe](https://www.frenchtechjournal.com/lighton-ipo-tear-down-europe-genai/#/portal/signup)
+
+Already have an account? [Sign In](https://www.frenchtechjournal.com/lighton-ipo-tear-down-europe-genai/#/portal/signin)
+
+## Related
+
+[![🤖 La Machine #102: Let There Be Quantum Light!](https://www.frenchtechjournal.com/content/images/size/w1304/format/webp/2026/11/QDWZKE25HJG2FGX6WBSKED6ZIQ.jpg)](https://www.frenchtechjournal.com/la-machine-102-let-there-be-quantum-light/)
+
+[La Machine: AI Newsletter](https://www.frenchtechjournal.com/tag/la-machine-ai-newsletter/)
+
+### [🤖 La Machine \#102: Let There Be Quantum Light!](https://www.frenchtechjournal.com/la-machine-102-let-there-be-quantum-light/)
+
+,  and [Chris O'Brien](https://www.frenchtechjournal.com/author/chris/),  and [Helen O'Reilly-Durand](https://www.frenchtechjournal.com/author/helen/)
+
+November 25, 2026
+
+
+
+[![OVHcloud AI Summit stage at the Carrousel du Louvre in Paris. Image courtesy of OVHcloud](https://www.frenchtechjournal.com/content/images/size/w1304/format/webp/2026/11/olalala.jpg)](https://www.frenchtechjournal.com/ovhcloud-olala-sovereign-ai-stack/)
+
+[AI](https://www.frenchtechjournal.com/tag/ai/)
+
+### [Olala! Octave Klaba Wants OVHcloud to Build Every Layer of AI](https://www.frenchtechjournal.com/ovhcloud-olala-sovereign-ai-stack/)
+
+,  and [Chris O'Brien](https://www.frenchtechjournal.com/author/chris/)
+
+November 20, 2026
+
+
+
+[![🤖 La Machine #101: Mapping NVIDIA's French Connections 🇫🇷](https://www.frenchtechjournal.com/content/images/size/w1304/format/webp/2026/11/Macron-Jensen-Mistral-2-1-1.jpg)](https://www.frenchtechjournal.com/la-machine-101-mapping-nvidias-french-connections/)
+
+[La Machine: AI Newsletter](https://www.frenchtechjournal.com/tag/la-machine-ai-newsletter/)
+
+### [🤖 La Machine \#101: Mapping NVIDIA's French Connections 🇫🇷](https://www.frenchtechjournal.com/la-machine-101-mapping-nvidias-french-connections/)
+
+,  and [Chris O'Brien](https://www.frenchtechjournal.com/author/chris/),  and [Helen O'Reilly-Durand](https://www.frenchtechjournal.com/author/helen/)
+
+November 18, 2026
+
+
+
+[![After Jensen Huang: What NVIDIA Has Built in France](https://www.frenchtechjournal.com/content/images/size/w1304/format/webp/2026/11/Macron-Jensen-Mistral-1.jpg)](https://www.frenchtechjournal.com/after-jensen-huang-nvidia-france/)
+
+[AI](https://www.frenchtechjournal.com/tag/ai/)
+
+### [After Jensen Huang: What NVIDIA Has Built in France](https://www.frenchtechjournal.com/after-jensen-huang-nvidia-france/)
+
+,  and [Chris O'Brien](https://www.frenchtechjournal.com/author/chris/)
+
+November 13, 2026
+
+
+
+## Latest
+
+[![🇫🇷 French Tech Wire Nov 27: Slush Gets Its Hands Dirty](https://images.unsplash.com/photo-1700936655767-7049129f1995?crop=entropy&cs=tinysrgb&fit=max&fm=webp&ixid=M3wxMTc3M3wwfDF8c2VhcmNofDR8fHNsdXNofGVufDB8fHx8MTc5NTczNjYzMHww&ixlib=rb-4.1.0&q=80&w=1304)](https://www.frenchtechjournal.com/french-tech-wire-nov-27-slush-gets-its-hands-dirty/)
+
+[Newsletter](https://www.frenchtechjournal.com/tag/newsletter/)
+
+### [🇫🇷 French Tech Wire Nov 27: Slush Gets Its Hands Dirty](https://www.frenchtechjournal.com/french-tech-wire-nov-27-slush-gets-its-hands-dirty/)
+
+,  and [Chris O'Brien](https://www.frenchtechjournal.com/author/chris/),  and [Helen O'Reilly-Durand](https://www.frenchtechjournal.com/author/helen/)
+
+November 27, 2026
+
+
+
+[![Slush 2026: Turning startup innovation into real-world solutions](https://www.frenchtechjournal.com/content/images/size/w1304/format/webp/2026/11/slush.jpeg)](https://www.frenchtechjournal.com/slush-2026-turning-startup-innovation-into-real-world-solutions/)
+
+[Deep Dives](https://www.frenchtechjournal.com/tag/deep-dives/)
+
+### [Slush 2026: Turning startup innovation into real-world solutions](https://www.frenchtechjournal.com/slush-2026-turning-startup-innovation-into-real-world-solutions/)
+
+,  and [Helen O'Reilly-Durand](https://www.frenchtechjournal.com/author/helen/)
+
+November 27, 2026
+
+
+
+[![🤖 La Machine #102: Let There Be Quantum Light!](https://www.frenchtechjournal.com/content/images/size/w1304/format/webp/2026/11/QDWZKE25HJG2FGX6WBSKED6ZIQ.jpg)](https://www.frenchtechjournal.com/la-machine-102-let-there-be-quantum-light/)
+
+[La Machine: AI Newsletter](https://www.frenchtechjournal.com/tag/la-machine-ai-newsletter/)
+
+### [🤖 La Machine \#102: Let There Be Quantum Light!](https://www.frenchtechjournal.com/la-machine-102-let-there-be-quantum-light/)
+
+,  and [Chris O'Brien](https://www.frenchtechjournal.com/author/chris/),  and [Helen O'Reilly-Durand](https://www.frenchtechjournal.com/author/helen/)
+
+November 25, 2026
+
+
+
+[![Qluster Raises €4.7m to Rethink Quantum Computing with Light](https://www.frenchtechjournal.com/content/images/size/w1304/format/webp/2026/11/Screenshot-2026-11-18-at-17.27.17.png)](https://www.frenchtechjournal.com/qluster-raises-eur4-7m-to-rethink-quantum-computing-with-light/)
+
+[Deep Dives](https://www.frenchtechjournal.com/tag/deep-dives/)
+
+### [Qluster Raises €4.7m to Rethink Quantum Computing with Light](https://www.frenchtechjournal.com/qluster-raises-eur4-7m-to-rethink-quantum-computing-with-light/)
+
+,  and [Helen O'Reilly-Durand](https://www.frenchtechjournal.com/author/helen/)
+
+November 25, 2026
+
+
+
+Subscribe

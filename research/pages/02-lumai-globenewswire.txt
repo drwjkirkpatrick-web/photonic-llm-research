@@ -1,0 +1,173 @@
+https://www.globenewswire.com/news-release/2026/04/28/3282858/0/en/lumai-launches-the-world-s-first-optical-computing-system-for-real-time-billion-parameter-llm-inference.html
+
+[Accessibility: Skip TopNav](https://www.globenewswire.com/news-release/2026/04/28/3282858/0/en/lumai-launches-the-world-s-first-optical-computing-system-for-real-time-billion-parameter-llm-inference.html#maincontainer)
+
+[![GlobeNewswire](https://www.globenewswire.com/Home/assests/images/eq-notified-dark.svg)](https://www.globenewswire.com/)
+
+- [Newsroom](https://www.globenewswire.com/newsroom)
+- [Services](https://www.globenewswire.com/services)
+- [Contact Us](https://www.globenewswire.com/contact?nf_medium=cu&nf_campaign=gnw)
+- [About Us](https://www.globenewswire.com/about)
+- [FAQ](https://www.globenewswire.com/pr-distribution-platform-faq)
+- English
+
+
+[Sign In](https://www.globenewswire.com/home/signin) [Register](https://www.globenewswire.com/register)
+
+# ![Lumai_Master_Logo_Black_RGB.png](https://ml.globenewswire.com/Resource/Download/27079cc6-2ec1-45f5-82ce-f2b32b7d1e43?size=3)
+
+# Lumai Launches the World’s First Optical Computing System for Real-Time, Billion-Parameter LLM Inference
+
+## New Lumai Iris Nova Server Delivers Scalable, Energy-Efficient AI Beyond the Limits of Silicon
+
+April 28, 2026 10:00 ET\| Source:
+[Lumai](https://www.globenewswire.com/en/search/organization/Lumai)FollowLumai
+
+* * *
+
+Share
+
+- * * *
+
+
+OXFORD, United Kingdom, April 28, 2026 (GLOBE NEWSWIRE) -- [Lumai](https://www.globenewswire.com/Tracker?data=lJi6_PoiLN_QZLjIR0xnk48lau4trYWFP9A84iVllsfj6PBzfgnC5aI17HA0wKpyjmmzelXPHWeAiCT0r0hb7w== ""), the optical compute company addressing scalable AI, today announced its [Lumai Iris](https://www.globenewswire.com/Tracker?data=lJi6_PoiLN_QZLjIR0xnk4g3Q2ZTi-ru6YUt-7C1NeTRdmiPjfrjrHy-UQeGwUyiluVtl299RUWKa7Zd4jVseA== "Lumai Iris") inference server – the world’s first optical computing system to successfully run billion-parameter large language models (LLMs) in real time. This marks a milestone in AI infrastructure, demonstrating for the first time the commercial viability of optical compute for large-scale AI inference workloads.
+
+“Lumai is leading the charge in demonstrating that optical processors could provide one such pathway, and ARIA is excited to partner with them to explore the…”
+
+“As the industry transitions into the inference era, we are simultaneously crossing the threshold into the post-silicon era,”
+
+“By shifting the computation paradigm from electrons to photons, Lumai can deliver an order-of-magnitude increase in performance with significant energy savings.”
+
+“The demands on existing AI processors necessitate an urgent search for alternative scaling pathways,”
+
+“Lumai is leading the charge in demonstrating that optical processors could provide one such pathway, and ARIA is excited to partner with them to explore the…”
+
+“As the industry transitions into the inference era, we are simultaneously crossing the threshold into the post-silicon era,”
+
+“By shifting the computation paradigm from electrons to photons, Lumai can deliver an order-of-magnitude increase in performance with significant energy savings.”
+
+“The demands on existing AI processors necessitate an urgent search for alternative scaling pathways,”
+
+“Lumai is leading the charge in demonstrating that optical processors could provide one such pathway, and ARIA is excited to partner with them to explore the…”
+
+Lumai Iris servers accelerate inference workloads using light instead of silicon-based processing. Lumai’s optical compute system enables faster inference, higher execution efficiency, and up to 90% lower energy consumption than conventional architectures, while operating far more sustainably than traditional GPU-based systems.
+
+Lumai Iris consists of a family of servers: Nova, Aura, and Tetra. Lumai Iris Nova, the first server in the family, is available today for evaluation by hyperscalers, neo-clouds, enterprises, and research institutions.
+
+**Powering the Inference Era**
+
+AI has entered a new phase where deployment, not training, is defining real-world impact. However, as inference workloads surge, data centers are running up against hard power and scalability limits, and traditional silicon-based architectures are struggling to keep pace.
+
+**The Energy Wall**
+
+According to the International Energy Agency, global data center power demand will double by 2030. The finite power available to data centers is forcing the industry to seek more efficient approaches to compute. The Lumai Iris family of inference servers addresses this challenge with a new computing paradigm, delivering dramatically more performance per kilowatt to enable AI scaling without the prohibitive energy and cost burdens of existing systems.
+
+**The Silicon Ceiling**
+
+Traditional silicon architectures are hitting fundamental physical limits in scaling, power and thermal efficiency. Each new generation of silicon offers small scaling improvements while requiring significantly more power and cost to scale.
+
+“As the industry transitions into the inference era, we are simultaneously crossing the threshold into the post-silicon era,” said Dr. Xianxin Guo, CEO and Co-Founder of Lumai. “By shifting the computation paradigm from electrons to photons, Lumai can deliver an order-of-magnitude increase in performance with significant energy savings.”
+
+**A New Architecture for AI Compute**
+
+Optical computing enables radically more efficient execution of core AI operations. Lumai’s optical computing technology, born from years of research at the University of Oxford, uses light in three-dimensional volume to overcome the two-dimensional constraints of conventional chips. By utilizing massive spatial parallelism, millions of operations are executed simultaneously, resulting in low-cost, high token throughput for compute-bound workloads.
+
+Lumai’s technology also excels in the prefill stage of disaggregated inference architectures, processing tokens at maximum scale and efficiency.
+
+Iris Nova runs real-time inference on Llama 8B and 70B using a hybrid processor. Its sophisticated hybrid architecture combines digital processing for system control and software with an optical tensor engine that performs core mathematical operations. This approach ensures seamless integration into data centers.
+
+The Advanced Research and Invention Agency (ARIA), a UK government-backed funder of advanced AI and other transformative innovation, commented, “The demands on existing AI processors necessitate an urgent search for alternative scaling pathways,” said Suraj Bramhavar, Program Director at ARIA. “Lumai is leading the charge in demonstrating that optical processors could provide one such pathway, and ARIA is excited to partner with them to explore the shift beyond our traditional digital computing paradigm.”
+
+**Availability**
+
+The Lumai Iris Nova inference server is available now for evaluation. Future systems in the Iris family will extend performance and efficiency further, supporting broader deployment across hyperscale and enterprise environments.
+
+To learn more about Lumai’s groundbreaking optical AI technology, visit [lumai.ai](https://www.globenewswire.com/Tracker?data=HZJWRIBmiXaDL4aUGQrPcCFlCe4kmfAn3n2IsFKyz1OH2e5CW1idlmQladsSHiPWXd-CckRdNj9SEBWsDIBvmQ== ""). To request an evaluation of the Lumai Iris Nova Inference Server, visit [lumai.ai/eval](https://www.globenewswire.com/Tracker?data=bthgtUO47jJn3YxHwFVhD7Oy798GXTEw2YDhExlHGeUGUlmmJdwRkplaHIbVaLrjJSCsAt-RMNxUOexDKRUKb-qxhOjcVDoe1c4K-uh4IK0= "").
+
+**About Lumai**
+
+Lumai, the optical compute company, is building the next-generation AI infrastructure for the Inference Era. Spun out of world-leading optics research at the University of Oxford in 2021, Lumai’s mission is to unlock sustainable intelligence at global scale – delivering materially faster inference, significantly higher execution efficiency, and up to 90% lower energy consumption than conventional GPU architecture.
+
+Lumai is the recipient of the Falling Walls Award for [Science Breakthrough of the Year 2025](https://www.globenewswire.com/Tracker?data=GBsMGAPqWYF5O8csXG8XNfpAav_yLFnitnIfNzGqLKTR__ShgEAwdUWRfQjDqohRkeK6GTitLBl814QMKaJCScOhVgJgGp8u7hbcmtY378c2onpNqRsZnakA7XoH7Le7B7rAb3lOyssj1eEeP5uM2Q2ni0sLf61iFpe3ec_1wPg= ""). The company was part of [Intel Ignite](https://www.globenewswire.com/Tracker?data=VTAoQm2dQt_7eME2ebS03TQW8Iz3i2trKOFJjVkAWCF02j2fShJzP8-6H6l-XRVRyygSuY_EkXvtlqZjTBYAyI8Np8tm9lNjDw0gu-3kphU= "")’s first London cohort and won ‘ [Best Overall Technology](https://www.globenewswire.com/Tracker?data=gGqKVaqy5CH03ouPTPJ8ASDvvVPRselLT8prjkld6tVaM8-oExjLvoVTMbGxPkM5uFNyNkCSPE95zQ4H4womFbu5AdtY7WkBMnRIDIWSTcyy4_MFLr_W-91uxSAHz3XnV-x2NFWVYxZKr4Y7Ng3py7pG2rANZBGQz1zFyI9tZ2s= "")’ at the OCP Future Technologies Symposium. Lumai’s CEO, Dr. Xianxin Guo, is an alumni of the [Royal Academy of Engineering](https://www.globenewswire.com/Tracker?data=PQIb76rht4eP6pGTNNRoDKv7telnCicf0l4oomy-SN99-y-CwFhVj_OTA5XZINeWE-MVqKi-NwxNtfcd62Z0O0oQDKXk7WqfklackvEpYu8= "")’s prestigious [Shott Accelerator program](https://www.globenewswire.com/Tracker?data=hOguLnf7poqCr1B-8vmFaVyzLeWS17s4WbwkjboqkxIytmAOoRbg9L-9sKK2diw8eueuznWomIn4f3Wfy3se8j1crQyXzQdLTqF3m34AbX6FCkzX58WHIbE0MRBeS-JaknY_T7lTRpU8FQkh_6QZCQ== "") – and CTO Dr. James Spall was recognized in the [2025 Photonics 100](https://www.globenewswire.com/Tracker?data=8Xsbd18QoktaRduaS26NJkJjczT-63d8ZfqSlyy3lw0dScCKB-g80iRwbiykZ9mnjkjLwndTx6rZ8PuZHeQ5Zt8tpHqULSAvJSUC5KEgCatyiwWZ_VaD4ZBS86rF8mGU "").
+
+For more information, visit [lumai.ai](https://www.globenewswire.com/Tracker?data=HZJWRIBmiXaDL4aUGQrPcAiOOjFGx3It5E79o5RSVOnzAgHeEXaJpdMgBEP_vtqzoxiat9VnlggqTdbOtaHCxw== "") or follow the company on [LinkedIn](https://www.globenewswire.com/Tracker?data=u_otFicBtlRWGwlyJjFe0THRzG1JHeWvl0T4VW72MbfTuglhIR2OkLMEvrgwNNeuReSIEn5dF1PseoXZkkicjm0NTrrBAlQK9jJiVYzNpanqGDNL7HocQJRi2PfnrGI_qBa8T1UJNoSqO0QU7oc8dA== "").
+
+**Media Contact:**
+
+Stephanie Olsen
+
+Lages & Associates
+
+(949) 453-8080
+
+[stephanie@lages.com](https://www.globenewswire.com/Tracker?data=PKU4Wr52Rx4FE3_-OcpXbQcX3poA-fwcH52sIr4F1dKygK2qOPFnbwMLVrjMbdCbAIt6FIPQzOIoyd1Q-plI4QFDOvUnBHT4j93PnZomMpE= "stephanie@lages.com")
+
+Photos accompanying this announcement are available at
+
+[https://www.globenewswire.com/NewsRoom/AttachmentNg/4788362d-8e94-4bec-ab3b-99fe10f50d59](https://www.globenewswire.com/Tracker?data=XyMw70MyIJCxAXgRqT14ATAoRYtin2TtatT-BhzzOW6GZSdxDs_bG-6psIzFEdS5nDe9lgH6gQNPcTSMI5vGgY2nMBeOe2fvyNTBKDPPHmhJMS-CKmWtoArG82gv8ApzZ41uzJ1VchajqzL98UAy1-FyUE0pj6FLz9JCiCWmL93r7VXf5kDIAi0vSItZW6OPxyZHTUCe672w9foDtVMSiPma3ue6p7LDyeBClytBD1udd5kQMAg9MfDeQdCYWvPrt_BGmGiHw4LhY-BkiR8baQ== "")
+
+[https://www.globenewswire.com/NewsRoom/AttachmentNg/d56e5bb2-5601-43bb-9c71-2aa56fdc6981](https://www.globenewswire.com/Tracker?data=XyMw70MyIJCxAXgRqT14ATAoRYtin2TtatT-BhzzOW6GZSdxDs_bG-6psIzFEdS5stn_BgvL045yc8zi5-5P8jkm2VfPjTHPedJJMJ1N78gUbY30e7RDHAWwa7JfY0alrI_wH0d600Dyr0aI0w10DA25xf-OSNF7VqanEXJPeQ0Fs6gMecE0LB0M6iXsdjT8fddH0C2t-zUcdYbi1hubq4sal5CQGjVo6tblVi4XkmET7JuLqWCfkMXsOdc7-5K3VgrC4tMbgIywQTz-wUxVEA== "")
+
+A video accompanying this announcement is available at
+
+
+[... middle omitted — see footer ...]
+
+
+[![Federal and Provincial governments announce $250 million to build new Port of Sault Ste. Marie](https://ml.globenewswire.com/Resource/Download/3c4746e7-ad96-4d96-9c6d-5ea70bfb6834?size=3)](https://www.globenewswire.com/news-release/2026/11/20/3407726/0/en/federal-and-provincial-governments-announce-250-million-to-build-new-port-of-sault-ste-marie.html "Federal and Provincial governments announce $250 million to build new Port of Sault Ste. Marie")
+
+November 20, 2026 12:11 ET
+
+[Federal and Provincial governments announce $250 million to build new Port of Sault Ste. Marie](https://www.globenewswire.com/news-release/2026/11/20/3407726/0/en/federal-and-provincial-governments-announce-250-million-to-build-new-port-of-sault-ste-marie.html "Federal and Provincial governments announce $250 million to build new Port of Sault Ste. Marie")
+
+[![Ergodyne Fixes Common Hauling and Storage Complaints With Uncommonly Simple Solutions](https://ml.globenewswire.com/Resource/Download/6637384d-c493-4866-88d2-f0b8ff2fe06f?size=3)](https://www.globenewswire.com/news-release/2026/11/20/3407719/0/en/ergodyne-fixes-common-hauling-and-storage-complaints-with-uncommonly-simple-solutions.html "Ergodyne Fixes Common Hauling and Storage Complaints With Uncommonly Simple Solutions")
+
+November 20, 2026 12:00 ET
+
+[Ergodyne Fixes Common Hauling and Storage Complaints With Uncommonly Simple Solutions](https://www.globenewswire.com/news-release/2026/11/20/3407719/0/en/ergodyne-fixes-common-hauling-and-storage-complaints-with-uncommonly-simple-solutions.html "Ergodyne Fixes Common Hauling and Storage Complaints With Uncommonly Simple Solutions")
+
+[![ABEM Celebrates First Year of Certifying Exam](https://ml.globenewswire.com/Resource/Download/20c5c6a0-25b4-48a9-9c0a-e458f03c8000?size=3)](https://www.globenewswire.com/news-release/2026/11/20/3407718/0/en/abem-celebrates-first-year-of-certifying-exam.html "ABEM Celebrates First Year of Certifying Exam")
+
+November 20, 2026 12:00 ET
+
+[ABEM Celebrates First Year of Certifying Exam](https://www.globenewswire.com/news-release/2026/11/20/3407718/0/en/abem-celebrates-first-year-of-certifying-exam.html "ABEM Celebrates First Year of Certifying Exam")
+
+❮
+
+❯
+
+About Us
+
+GlobeNewswire is one of the world's largest newswire distribution networks, specializing in the delivery of corporate press releases, financial disclosures and multimedia content to media, investors, and consumers worldwide.
+
+Global News
+
+- [English](https://www.globenewswire.com/newsroom)
+- [Français](https://www.globenewswire.com/fr/newsroom)
+- [Deutsch](https://www.globenewswire.com/de/newsroom)
+
+Newswire Distribution Network & Management
+
+- [Home](https://www.globenewswire.com/)
+- [Newsroom](https://www.globenewswire.com/newsroom)
+- [RSS Feeds](https://www.globenewswire.com/rss/list)
+- [FAQ](https://www.globenewswire.com/pr-distribution-platform-faq)
+- [Notified](https://www.notified.com/)
+- [Legal](https://www.notified.com/privacy)
+- [About Us](https://www.globenewswire.com/about)
+- [Contact Us](https://www.globenewswire.com/contact?nf_medium=cu&nf_campaign=gnw)
+- [Resources](https://www.notified.com/resources)
+
+© 2026 Digital Media Innovations, LLC. All rights reserved.
+
+[GlobeNewswire Linkedin](https://www.linkedin.com/company/1006947 "GlobeNewswire Linkedin") [Notified Twitter](https://twitter.com/Notified "Notified Twitter")
+
+;
+
+[Français](https://www.globenewswire.com/fr/news-release/2026/04/28/3282858/0/en/lumai-launches-the-world-s-first-optical-computing-system-for-real-time-billion-parameter-llm-inference.html) [Deutsch](https://www.globenewswire.com/de/news-release/2026/04/28/3282858/0/en/lumai-launches-the-world-s-first-optical-computing-system-for-real-time-billion-parameter-llm-inference.html)
+
+──────── [TRUNCATED] ────────
+Showing 11,009 chars (head) + 3,748 chars (tail) of 21,048 total clean characters.
+Full text saved to: /home/walker/.hermes/cache/web/www.globenewswire.com-6dd348404f.md
+To read the omitted middle: read_file path="/home/walker/.hermes/cache/web/www.globenewswire.com-6dd348404f.md" offset=111 limit=200  (the file is the complete page; raise/lower offset to page through it).
+─────────────────────────────

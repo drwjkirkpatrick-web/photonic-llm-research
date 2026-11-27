@@ -1,0 +1,37 @@
+https://qant.com/whitepaper/
+
+[Skip to content](https://qant.com/whitepaper/#main)
+
+[Technology](https://qant.com/#problem) [Applications](https://qant.com/#use-cases) [Insights](https://qant.com/#latest) [Career](https://qant.com/#careers) [Contact](https://qant.com/#contact)
+
+# Whitepapers.
+
+What photonic computing does today, measured on real hardware. Choose the whitepapers you want, and we will send them to you.
+
+1 · Choose your whitepapers
+
+![Cover of the whitepaper “Exploring Early AI Applications on Q.ANT’s photonic Native Processing Servers”](https://qant.com/assets/img/whitepaper-anwendungen-1000.webp)06 / 2026 · Whitepaper · ApplicationsExploring Early AI Applications on Q.ANT’s Photonic NPSIn this whitepaper, we explore early AI applications running on Q.ANT’s photonic Native Processing Servers — from neural network-based classification and segmentation tasks using pre-trained weights, to image learning with advanced, non-standard neural network architectures. These experiments demonstrate the real-world capabilities of photonic computing today.Request this whitepaper![Cover of the whitepaper “Computing Attention with Light: First LLM Inference with a Photonic Accelerator alongside a GPU”](https://qant.com/assets/img/whitepaper-attention-1000.webp)11 / 2026 · Whitepaper · With AMDComputing Attention with Light: First LLM Inference with a Photonic Accelerator alongside a GPUIn this whitepaper, AMD and Q.ANT demonstrate a hybrid system in which an AMD Instinct™ MI210 GPU and a Q.ANT photonic Native Processing Unit (NPU Gen 2+) jointly run inference of a large language model (LLM) with around 1B parameters. The NPU computes discrete Fourier transforms (DFTs) natively in optics.Request this whitepaper
+
+Please choose at least one whitepaper.
+
+2 · Your details
+
+First name (required)
+
+Last name (required)
+
+Work email (required)
+
+Enter a work email like name@company.com.
+
+Company
+
+IndustryPlease selectAcademia & ResearchAerospaceAutomotiveChemicals & ExtractionCommercial Data CenterConsultingDefenceEnergy & utilitiesFinance & InsuranceGeneral Mfg.GovernmentHigh-TechInvestmentIndustryIT-HardwareMarketing, Media & EventsMobility, transportation & logisticsPharma & HealthcarePhotonic ComputingPrivateQuantum ComputingResearch Data CenterSoftwareTelco
+
+I would like to receive marketing communications from Q.ANT. (required)I have read and agree to the [privacy statement](https://qant.com/privacy-policy/). (required)
+
+Website
+
+Please enter your name and tick both boxes to request the whitepapers.
+
+Request whitepaper

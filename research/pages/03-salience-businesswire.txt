@@ -1,0 +1,195 @@
+https://www.businesswire.com/news/home/20261014617850/en/Salience-Labs-Secures-$125-Million-in-Series-B-Funding-to-Scale-Photonic-Networking-Chips-for-AI-Datacenter-Infrastructure
+
+Oct 14, 2026 9:00 AM Eastern Daylight Time
+
+# **Salience Labs Secures $125 Million in Series B Funding to Scale Photonic Networking Chips for AI Datacenter Infrastructure**
+
+Share
+
+* * *
+
+_Funding led by Bullhound Capital with investments from Intel Capital and AMD Ventures will expand the development of Salience Labs’ circuit switch technology to solve network latency and performance bottlenecks in AI datacenters_
+
+[![original Johannes Feldmann, CTO and co-founder of Salience Labs](https://mms.businesswire.com/media/20261014617850/en/2933205/4/Johannes_Feldmann%2C_CTO_and_co-founder_of_Salience_Labs.jpg?download=1)](https://mms.businesswire.com/media/20261014617850/en/2933205/5/Johannes_Feldmann%2C_CTO_and_co-founder_of_Salience_Labs.jpg?download=1)
+
+Johannes Feldmann, CTO and co-founder of Salience Labs
+
+[Download media](https://mms.businesswire.com/media/20261014617850/en/2933205/5/Johannes_Feldmann%2C_CTO_and_co-founder_of_Salience_Labs.jpg?download=1)
+
+![thumbnail Johannes Feldmann, CTO and co-founder of Salience Labs](https://mms.businesswire.com/media/20261014617850/en/2933205/4/Johannes_Feldmann%2C_CTO_and_co-founder_of_Salience_Labs.jpg)![thumbnail Vaysh Kewada, CEO and co-founder of Salience Labs](https://mms.businesswire.com/media/20261014617850/en/2933208/4/Vaysh_Kewada%2C_CEO_and_co-founder_of_Salience_Labs.jpg)![thumbnail ](https://mms.businesswire.com/media/20261014617850/en/2933204/4/Salience_Labs_Logo2.jpg)
+
+OXFORD, England--( [BUSINESS WIRE](https://www.businesswire.com/))-- [Salience Labs](https://cts.businesswire.com/ct/CT?id=smartlink&url=http%3A%2F%2Fwww.saliencelabs.ai&esheet=54621526&newsitemid=20261014617850&lan=en-US&anchor=Salience+Labs&index=1&md5=66e98715d7f6d2f2953681859db7d4a4), a leader in photonic chips targeting connectivity for AI datacenter infrastructure, today announced the successful completion of an oversubscribed $125 million Series B funding round. The round is led by [Bullhound Capital](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fbullhoundcapital.com%2F&esheet=54621526&newsitemid=20261014617850&lan=en-US&anchor=Bullhound+Capital&index=2&md5=5b3e103b3bb93f4857f0778333c1bc75), with Principal Callum Stewart joining the Salience Labs Board of Directors. Additional investor participation came from AMD Ventures, Intel Capital, SBI Group, Hudson River Trading and British Business Bank, as well as continued support from existing shareholders including Applied Ventures LLC, Oxford Science Enterprises, Cambridge Innovation Capital and Silicon Catalyst Ventures.
+
+> Salience Labs’ all-optical, fully integrated switch architecture is purpose-built to be deployed at scale to connect thousands of GPUs across multiple racks for optimal scale-up network performance in AI datacenters.
+>
+> Share
+
+With this new funding, Salience Labs will accelerate the deployment of its [optical circuit switching (OCS)](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fwww.saliencelabs.ai%2Ftechnology%2F&esheet=54621526&newsitemid=20261014617850&lan=en-US&anchor=optical+circuit+switching+%28OCS%29&index=3&md5=010bf3309e69e8717680ea4876d60f42) technology, scale its volume manufacturing operations and expand its U.S. presence in Silicon Valley as the company continues to transform the networking layer of datacenter infrastructure.
+
+“OCS will play a critical role in AI datacenter networking,” said [Vaysh Kewada](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fvaysh%2F&esheet=54621526&newsitemid=20261014617850&lan=en-US&anchor=Vaysh+Kewada&index=4&md5=8da73773550ce2bfe8806d053dff9f31), CEO and co-founder of Salience Labs. “As customers roll out optical links in their datacenters, high-performance optical switches are needed to deliver the token economics that workloads demand. Salience Labs has demonstrated a market-leading technology: a fully integrated on-chip solution that scales well to high-volume manufacturing. This funding, alongside the support of our investors AMD Ventures and Intel Capital, will accelerate our growth into high-volume production to enable world-leading performance in AI data centers.”
+
+Salience Labs’ all-optical, fully integrated switch architecture is purpose-built to be deployed at scale to connect thousands of GPUs across multiple racks for optimal scale-up network performance in AI datacenters.
+
+"The investor base and customer relationships Salience Labs has developed really speak to the capability of the leadership: Vaysh has assembled a strong team fully focused on designing a switch architecture that both aligns with customers' near-term roadmaps but also scales with them far into the future. Bullhound Capital is proud to back this transformational company that is bringing to reality the next generation of high-performance data centers,” said Bullhound Capital Principal Callum Stewart.
+
+The financing comes on the heels of Salience Labs’ live demo of its 64-port all-optical photonic switch at ECOC 2026, an industry first for silicon photonics OCS. The funding will enable future solutions including 128- and 256- port OCS, unlocking new use cases across data-intensive and performance-critical environments. Salience Labs is well positioned to expand and further develop its circuit switch technology, enabling the extension of scale-up and scale-out networks across the datacenter and realizing the true potential of AI.
+
+“AI infrastructure is increasingly being designed at rack scale, where networking has a direct impact on system performance, efficiency and economics. Salience Labs is developing a differentiated, integrated optical switching architecture aimed at addressing these challenges, and AMD Ventures is pleased to support the team as it scales its technology and manufacturing capabilities,” said Patrick Rundell, Director, AMD Ventures.
+
+[Dell’Oro Group](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fwww.delloro.com%2Fnews%2Fai-back-end-switch-sales-to-approach-1-trillion-over-the-next-five-years%2F&esheet=54621526&newsitemid=20261014617850&lan=en-US&anchor=Dell%26%238217%3BOro+Group&index=5&md5=5e4afa2a453a4c9462c169cfc9dbcbf5) forecasts that cumulative spending on datacenter switches deployed in AI back-end networks to support next-generation AI infrastructure will approach $1 trillion over the next five years (2026-2030). Scale-up is projected to account for more than half of the market by 2030. All-optical connectivity is a frontrunner to address the network and compute bottlenecks caused by the growing demand for datacenter capacity that negatively impacts performance, efficiency, power consumption and cost.
+
+“Photonics is quickly becoming essential to scaling AI infrastructure, and optical circuit switching can unlock significant gains in performance and efficiency,” said Srini Ananth, Managing Director at Intel Capital. “Salience Labs stands out through its integrated silicon photonics architecture and proprietary optical amplification, addressing key challenges to deploying optical switching at scale.”
+
+Salience Labs’ growth strategy also targets global expansion into new geographic markets, expanding its global footprint and engaging with customers and partners. Salience Labs will continue to engage with organizations including [Keysight Technologies and Tower Semiconductor](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fwww.saliencelabs.ai%2Fnews-resources%2F&esheet=54621526&newsitemid=20261014617850&lan=en-US&anchor=Keysight+Technologies+and+Tower+Semiconductor&index=6&md5=24a91d4f54ec242b937a48e4b0522d7e) to scale its manufacturing operations for high volume. Additionally, the company will also build out its Silicon Valley offices, where it will open a second West Coast location. This broader market presence will position the company to capitalize on growing demand for high-performance connectivity solutions in AI datacenters.
+
+Engineering the future of optical infrastructure, [Salience Labs' technology](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fwww.saliencelabs.ai%2Ftechnology%2F&esheet=54621526&newsitemid=20261014617850&lan=en-US&anchor=Salience+Labs%27+technology&index=7&md5=4632e97cbe7a7702404e7fc1b719cad4) is the result of over 10 years of research in silicon photonics. This team of pioneers and engineers is pushing the boundaries of optical networking and actively seeking new members with the office expansions. For more information, visit [https://careers.saliencelabs.ai/](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fcareers.saliencelabs.ai%2F&esheet=54621526&newsitemid=20261014617850&lan=en-US&anchor=https%3A%2F%2Fcareers.saliencelabs.ai%2F&index=8&md5=8ea3390905fb397a26a8df752da6b7e3).
+
+**Upcoming Showcase**
+
+Salience Labs will be showcasing its OCS technology at PECC Summit taking place in Sunnyvale, CA, October 20-21.
+
+**About Salience Labs**
+
+Salience Labs is a leader in photonic solutions targeting connectivity for AI datacenter infrastructure. Founded in 2021 and backed by over a decade of research from the University of Oxford in the UK and the University of Münster in Germany, Salience’s innovative developments in photonic switching technology enable high-speed, ultra-low latency networking fabrics that remove infrastructure bottlenecks for AI workloads. Learn more at [www.saliencelabs.ai](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fwww.saliencelabs.ai%2F&esheet=54621526&newsitemid=20261014617850&lan=en-US&anchor=www.saliencelabs.ai&index=9&md5=9834722736beb8ae86fbdf1c013ceeae)
+
+## Contacts
+
+**Salience Labs Media Contact:** Kathryn Ghita
+
+Wireside Communications for Salience Labs
+
+774-226-0364
+
+[saliencelabs@wireside.com](mailto:saliencelabs@wireside.com)
+
+Industry:
+
+- [Data Management](https://www.businesswire.com/newsroom?industry=1000056)
+- [Semiconductor](https://www.businesswire.com/newsroom?industry=1050095)
+- [Technology](https://www.businesswire.com/newsroom?industry=1000178)
+- [Software](https://www.businesswire.com/newsroom?industry=1000169)
+- [Artificial Intelligence](https://www.businesswire.com/newsroom?industry=1778623)
+- [Internet](https://www.businesswire.com/newsroom?industry=1000098)
+- [Hardware](https://www.businesswire.com/newsroom?industry=1000087)
+
+[![Salience Labs Logo](https://mms.businesswire.com/media/20261014617850/en/2933204/4/Salience_Labs_Logo2.jpg)](https://www.saliencelabs.ai/)
+
+### Salience Labs
+
+* * *
+
+Release Summary
+
+Salience Labs announced the successful completion of an oversubscribed $125 million Series B funding round.
+
+Release Versions
+
+[English](https://www.businesswire.com/news/home/20261014617850/en/Salience-Labs-Secures-%24125-Million-in-Series-B-Funding-to-Scale-Photonic-Networking-Chips-for-AI-Datacenter-Infrastructure)
+
+Hashtags
+
+[#AI](https://x.com/hashtag/AI?src=hash)
+
+[#AIInfrastructure](https://x.com/hashtag/AIInfrastructure?src=hash)
+
+[#Datacenter](https://x.com/hashtag/Datacenter?src=hash)
+
+[#Funding](https://x.com/hashtag/Funding?src=hash)
+
+[#OCS](https://x.com/hashtag/OCS?src=hash)
+
+[#OpticalSwitch](https://x.com/hashtag/OpticalSwitch?src=hash)
+
+[#SalienceLabs](https://x.com/hashtag/SalienceLabs?src=hash)
+
+[#SiliconPhotonics](https://x.com/hashtag/SiliconPhotonics?src=hash)
+
+[#photonics](https://x.com/hashtag/photonics?src=hash)
+
+* * *
+
+### Contacts
+
+**Salience Labs Media Contact:** Kathryn Ghita
+
+Wireside Communications for Salience Labs
+
+774-226-0364
+
+[saliencelabs@wireside.com](mailto:saliencelabs@wireside.com)
+
+Social Media Profiles
+
+[Salience Labs LinkedIn](https://www.linkedin.com/company/salience-labs/)
+
+More News From Salience Labs
+
+Get RSS Feed
+
+[**Salience Labs and Keysight Collaborate to Develop First Optical Circuit Switch Testing Environment**](https://www.businesswire.com/news/home/20260312312210/en/Salience-Labs-and-Keysight-Collaborate-to-Develop-First-Optical-Circuit-Switch-Testing-Environment)
+
+OXFORD, England--( [BUSINESS WIRE](https://www.businesswire.com/))--Salience Labs Limited, a leader in photonic solutions targeting connectivity for AI datacenter infrastructure, and Keysight Technologies, Inc. (NYSE: KEYS), today announced a strategic collaboration to develop the first optical circuit switch (OCS) testing environment. This collaboration positions Keysight as the leader in OCS testing and measurement, establishing it as the expert in how silicon photonics is advancing the performance and reliability of AI workl...
+
+![SL_logo.jpg](https://mms.businesswire.com/media/20260312312210/en/2745096/21/SL_logo.jpg)
+
+[**Salience Labs Launches Industry’s Highest Performing 32-Port All-Optical Silicon Photonic Switch to Transform the Networking Layer of AI Datacenter Infrastructure**](https://www.businesswire.com/news/home/20260310560559/en/Salience-Labs-Launches-Industrys-Highest-Performing-32-Port-All-Optical-Silicon-Photonic-Switch-to-Transform-the-Networking-Layer-of-AI-Datacenter-Infrastructure)
+
+OXFORD, England--( [BUSINESS WIRE](https://www.businesswire.com/))--Salience Labs Limited, a leader in photonic solutions targeting connectivity for AI datacenter infrastructure, today announced the availability of the industry’s highest performing all-optical 32-port switch. Designed to unlock peak performance in AI datacenters, Salience Labs’ all-optical switch technology improves network latency, throughput and reliability metrics while lowering power consumption. The 32-port product is the first product in Salience Labs’ su...
+
+![SL_logo.jpg](https://mms.businesswire.com/media/20260310560559/en/2742490/21/SL_logo.jpg)
+
+[Back to Newsroom](https://www.businesswire.com/newsroom)
+
+[![Salience Labs Logo](https://mms.businesswire.com/media/20261014617850/en/2933204/4/Salience_Labs_Logo2.jpg)](https://www.saliencelabs.ai/)
+
+### Salience Labs
+
+* * *
+
+Release Summary
+
+Salience Labs announced the successful completion of an oversubscribed $125 million Series B funding round.
+
+Release Versions
+
+[English](https://www.businesswire.com/news/home/20261014617850/en/Salience-Labs-Secures-%24125-Million-in-Series-B-Funding-to-Scale-Photonic-Networking-Chips-for-AI-Datacenter-Infrastructure)
+
+Hashtags
+
+[#AI](https://x.com/hashtag/AI?src=hash)
+
+[#AIInfrastructure](https://x.com/hashtag/AIInfrastructure?src=hash)
+
+[#Datacenter](https://x.com/hashtag/Datacenter?src=hash)
+
+[#Funding](https://x.com/hashtag/Funding?src=hash)
+
+[#OCS](https://x.com/hashtag/OCS?src=hash)
+
+[#OpticalSwitch](https://x.com/hashtag/OpticalSwitch?src=hash)
+
+[#SalienceLabs](https://x.com/hashtag/SalienceLabs?src=hash)
+
+[#SiliconPhotonics](https://x.com/hashtag/SiliconPhotonics?src=hash)
+
+[#photonics](https://x.com/hashtag/photonics?src=hash)
+
+* * *
+
+### Contacts
+
+**Salience Labs Media Contact:** Kathryn Ghita
+
+Wireside Communications for Salience Labs
+
+774-226-0364
+
+[saliencelabs@wireside.com](mailto:saliencelabs@wireside.com)
+
+Social Media Profiles
+
+[Salience Labs LinkedIn](https://www.linkedin.com/company/salience-labs/)
+
+## Wish your news had this kind of reach?
+
+[Sign Up](https://www.businesswire.com/sign-up/account) [Learn About Business Wire](https://www.businesswire.com/why-business-wire)

@@ -1,0 +1,157 @@
+https://www.businesswire.com/news/home/20250310333743/en/Celestial-AI-Secures-$250-Million-Funding-to-Revolutionize-AI-Infrastructure-with-Its-Photonic-Fabric
+
+Mar 11, 2025 8:00 AM Eastern Daylight Time
+
+# **Celestial AI Secures $250 Million Funding to Revolutionize AI Infrastructure with Its Photonic Fabric™**
+
+Share
+
+* * *
+
+Funding Accelerates the Commercialization of Photonic Fabric, Unlocking Unprecedented AI Performance and Scalability
+
+SANTA CLARA, Calif.--( [BUSINESS WIRE](https://www.businesswire.com/))-- [Celestial AI™](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fwww.celestial.ai%2F&esheet=54222269&newsitemid=20250310333743&lan=en-US&anchor=Celestial+AI%26%238482%3B&index=1&md5=ceb2cafe61e5f3eb644f6043abdabfdc), creator of the Photonic Fabric™ optical interconnect technology platform, today announced that it has raised $250 million in its Series C1 funding round led by Fidelity Management & Research Company, bringing the total capital raised to date to more than $515 million. In addition to Fidelity Management & Research Company, new investors include funds and accounts managed by BlackRock, Maverick Silicon, Tiger Global Management and Lip-Bu Tan, as well as participation from existing investors including AMD Ventures, Koch Disruptive Technologies (KDT), Temasek, Temasek’s wholly-owned subsidiary Xora Innovation, Porsche Automobil Holding SE and The Engine Ventures **_._**
+
+“With the emergence of complex reasoning models and agentic AI, the requirements on AI infrastructure are compounding,” said David Lazovsky, CEO of Celestial AI. “Cluster sizes must scale from a few AI processors in a server to tens of processors in a single rack and thousands of processors across multiple racks, all while relying on high-bandwidth, low-latency network connectivity to handle massive data transfers between processors. Celestial AI’s Photonic Fabric is the only technology platform capable of meeting these critical demands while setting new standards for bandwidth, latency, energy efficiency and total cost of ownership. We are excited to work with top global investors who bring the capital and commitment to support our long-term mission of revolutionizing AI infrastructure with our Photonic Fabric."
+
+To address the rapidly changing AI landscape, Celestial AI’s Photonic Fabric technology platform allows AI compute to be networked seamlessly, from within processor packages to servers across multiple racks. Celestial AI offers a full suite of products, that include connectivity, switching and packaging solutions which serve as the foundation for optical scale-up networks for accelerated computing.
+
+"Amid the explosive growth of Artificial Intelligence, Celestial AI is uniquely positioned to meet the soaring demands of data center infrastructure with its disruptive Photonic Fabric technology," said Tony Kim, Head of Fundamental Equities Technology Group at BlackRock.
+
+“By providing terabytes of low latency bandwidth and in-network computing, as well as in-network high-speed, high-capacity memory, Photonic Fabric enables the next generation of AI infrastructure, drawing upon the company’s rich IP in optical interconnect within chip, within package and between package-to-package,” said Andrew Homan, Managing Partner at Maverick Silicon.
+
+Celestial AI’s Photonic Fabric technology is fully compatible with industry standard manufacturing and 2.5D packaging processes. With deep engagements with multiple hyperscalers, AI processor, custom silicon and packaging partners, this funding will enable the company to expand and qualify its volume manufacturing supply-chain to serve customer demand.
+
+"Celestial AI’s Photonic Fabric is fundamentally transforming AI computing, networking and memory solutions by addressing critical infrastructure challenges with unmatched performance and energy efficiency," said Diane Bryant, Independent Director at Celestial AI and Broadcom Inc. "I have witnessed the innovative potential of their technology to unlock new capabilities and as a member of the Board of Directors, am proud to be on the Celestial AI team as they commercialize their ground-breaking Photonic Fabric platform.”
+
+For more information about Celestial AI, visit [www.celestial.ai](https://cts.businesswire.com/ct/CT?id=smartlink&url=http%3A%2F%2Fwww.celestial.ai&esheet=54222269&newsitemid=20250310333743&lan=en-US&anchor=www.celestial.ai&index=2&md5=2637b3900f075b0d3d657fa31118b6bd).
+
+**About Celestial AI**
+
+Celestial AI is the creator of the Photonic Fabric, an optical interconnect technology platform for AI computing systems. The Photonic Fabric provides the foundational technology for data center computing, networking and memory systems to enable advancements in AI with sustainable and profitable business models. Celestial AI’s Photonic Fabric delivers a transformative leap in AI system performance and energy efficiency. [https://www.celestial.ai](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fwww.celestial.ai%2F&esheet=54222269&newsitemid=20250310333743&lan=en-US&anchor=https%3A%2F%2Fwww.celestial.ai&index=3&md5=b4fb796d8d9161d2b52dccdfb7d0f1ee).
+
+Celestial AI and Photonic Fabric are trademarks of Celestial AI, Inc., registered in the U.S. and other countries or regions.
+
+## Contacts
+
+**Media Contact**
+
+Tyler Weiland
+
+Shelton Group Public Relations
+
++1-972-571-7834
+
+[tweiland@sheltongroup.com](mailto:tweiland@sheltongroup.com)
+
+**Company Contact**
+
+Preet Virk
+
+COO
+
+[pv@celestial.ai](mailto:pv@celestial.ai)
+
+Industry:
+
+- [Technology](https://www.businesswire.com/newsroom?industry=1000178)
+- [Semiconductor](https://www.businesswire.com/newsroom?industry=1050095)
+- [Other Technology](https://www.businesswire.com/newsroom?industry=1000139)
+- [Software](https://www.businesswire.com/newsroom?industry=1000169)
+- [Networks](https://www.businesswire.com/newsroom?industry=1000120)
+- [Hardware](https://www.businesswire.com/newsroom?industry=1000087)
+- [Electronic Design Automation](https://www.businesswire.com/newsroom?industry=1000063)
+- [Data Management](https://www.businesswire.com/newsroom?industry=1000056)
+- [Artificial Intelligence](https://www.businesswire.com/newsroom?industry=1778623)
+
+[![Celestial AI Logo](https://mms.businesswire.com/media/20250310333743/en/2405990/4/2021_Celestial_logo-black.jpg)](https://www.celestial.ai/)
+
+### Celestial AI
+
+* * *
+
+Release Versions
+
+[English](https://www.businesswire.com/news/home/20250310333743/en/Celestial-AI-Secures-%24250-Million-Funding-to-Revolutionize-AI-Infrastructure-with-Its-Photonic-Fabric)
+
+* * *
+
+### Contacts
+
+**Media Contact**
+
+Tyler Weiland
+
+Shelton Group Public Relations
+
++1-972-571-7834
+
+[tweiland@sheltongroup.com](mailto:tweiland@sheltongroup.com)
+
+**Company Contact**
+
+Preet Virk
+
+COO
+
+[pv@celestial.ai](mailto:pv@celestial.ai)
+
+More News From Celestial AI
+
+Get RSS Feed
+
+[**Celestial AI Closes Final Series C1 Round to Accelerate Next-Generation AI Computing**](https://www.businesswire.com/news/home/20250812918226/en/Celestial-AI-Closes-Final-Series-C1-Round-to-Accelerate-Next-Generation-AI-Computing)
+
+SANTA CLARA, Calif.--( [BUSINESS WIRE](https://www.businesswire.com/))--Celestial AI™, a leader in optical interconnect technology addressing the scalability demands of modern AI infrastructure, today announced the final close of its $255 million Series C1 funding, adding strategic investors VentureTech Alliance and Samsung Catalyst Fund in the round, with deep semiconductor and foundry partnerships. This latest investment brings the company’s total funding to $520 million. The funding will accelerate commercial deployment of C...
+
+![2021_Celestial_logo-black.jpg](https://mms.businesswire.com/media/20250812918226/en/2551395/21/2021_Celestial_logo-black.jpg)
+
+[**Celestial AI Announces Appointment of Semiconductor Industry Icon Lip-Bu Tan to Board of Directors**](https://www.businesswire.com/news/home/20250127511567/en/Celestial-AI-Announces-Appointment-of-Semiconductor-Industry-Icon-Lip-Bu-Tan-to-Board-of-Directors)
+
+SANTA CLARA, Calif.--( [BUSINESS WIRE](https://www.businesswire.com/))--Celestial AI™, creator of the Photonic Fabric™ optical interconnect technology platform, today announced the appointment of Lip-Bu Tan to the Board of Directors. Tan is one of the most respected and influential leaders in the semiconductor industry, bringing decades of unparalleled experience. With more than 40 years of deep-tech expertise as well as extensive board experience, Lip-Bu Tan is a visionary entrepreneur and seasoned venture capitalist with an e...
+
+![2021_Celestial_logo-black.jpg](https://mms.businesswire.com/media/20250127511567/en/2364509/21/2021_Celestial_logo-black.jpg)
+
+[**Celestial AI Wins 2024 Global Semiconductor Alliance Start-Up to Watch Award**](https://www.businesswire.com/news/home/20241209320113/en/Celestial-AI-Wins-2024-Global-Semiconductor-Alliance-Start-Up-to-Watch-Award)
+
+SANTA CLARA, Calif.--( [BUSINESS WIRE](https://www.businesswire.com/))--Celestial AI™, the Photonic Fabric™ company, today announced that it was the recipient of the 2024 “Start-Up to Watch” award presented by the Global Semiconductor Alliance (GSA). The annual award is presented to companies who demonstrate the potential to positively change the semiconductor industry, through the innovative use of semiconductor technology or a new application for semiconductor technology. “It is an incredible honor to be selected as this year...
+
+![2021_Celestial_logo-black.jpg](https://mms.businesswire.com/media/20241209320113/en/2326434/21/2021_Celestial_logo-black.jpg)
+
+[Back to Newsroom](https://www.businesswire.com/newsroom)
+
+[![Celestial AI Logo](https://mms.businesswire.com/media/20250310333743/en/2405990/4/2021_Celestial_logo-black.jpg)](https://www.celestial.ai/)
+
+### Celestial AI
+
+* * *
+
+Release Versions
+
+[English](https://www.businesswire.com/news/home/20250310333743/en/Celestial-AI-Secures-%24250-Million-Funding-to-Revolutionize-AI-Infrastructure-with-Its-Photonic-Fabric)
+
+* * *
+
+### Contacts
+
+**Media Contact**
+
+Tyler Weiland
+
+Shelton Group Public Relations
+
++1-972-571-7834
+
+[tweiland@sheltongroup.com](mailto:tweiland@sheltongroup.com)
+
+**Company Contact**
+
+Preet Virk
+
+COO
+
+[pv@celestial.ai](mailto:pv@celestial.ai)
+
+## Wish your news had this kind of reach?
+
+[Sign Up](https://www.businesswire.com/sign-up/account) [Learn About Business Wire](https://www.businesswire.com/why-business-wire)

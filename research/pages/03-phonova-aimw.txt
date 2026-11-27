@@ -1,0 +1,241 @@
+https://www.ai-market-watch.com/company/phonova
+
+[Skip to main content](https://www.ai-market-watch.com/company/phonova#main-content)
+
+Founded2026
+
+HeadquartersShanghai, China
+
+## Value proposition
+
+Develop optical processors for server and edge AI workloads, aiming to reduce energy use and improve computational efficiency.
+
+## Products and solutions
+
+Zhulong OPU-08: planned PCIe server inference accelerator with a claimed 256 × 256 core and 150 TOPS, Xuanjian TOCU-07: planned edge chip with a claimed 128 × 128 core and 100 TOPS. A general-purpose photonic GPGPU for training and inference is a longer-term goal. Initial chips have been sent for fabrication, stated performance awaits testing.
+
+## Unique value
+
+A proposed reconfigurable all-optical architecture combines interference and diffraction computing with chiplet integration for server and edge applications.
+
+## Target customer
+
+AI infrastructure and server providers, accelerator board makers, and developers of low-power edge devices.
+
+## Industries served
+
+AI computing infrastructure, cloud and data centers, edge AI devices
+
+## Technology advantage
+
+The company describes spatial and temporal reconfiguration, optical-domain nonlinear operations, and hardware-software calibration. Its claimed performance and manufacturing consistency remain to be verified after fabrication.
+
+## How they differentiate
+
+PHONOVA is pursuing both server and edge optical processors using a proposed interference-diffraction architecture. Its products remain at an early fabrication and validation stage.
+
+## Main competitors
+
+光本位科技, Lightelligence
+
+## Key partnerships
+
+The company reports working with unnamed domestic foundry and packaging and testing partners, their identities were not disclosed.
+
+## Major milestones
+
+Founded in May 2026. By November 2026, the company reported five seed-stage financings and a latest seed round of several hundred million yuan, exact amounts and individual round details were not disclosed. Both initial product chips had been sent for fabrication. Sources: https://www.phonovatech.com/news/yingkeshoufa/, https://www.rfidworld.com.cn/news/2611\_D8F878E80F4D4C39.html
+
+## Growth metrics
+
+The company reported an R&D team of nearly 50 people in November 2026; this is not a verified total headcount.
+
+## Market positioning
+
+Early-stage Chinese photonic AI chip developer targeting server acceleration and low-power edge inference.
+
+## Geographic focus
+
+China; broader photonic computing market
+
+## Latest news about PHONOVA
+
+- [Phonova sends server and edge optical computing chips for fabrication](https://www.ai-market-watch.com/news/phonova-sends-server-and-edge-optical-computing-chips-for-fabrication-3dwvjz)
+
+## More AI Chips / Semiconductors companies
+
+- [Ambarella, Inc.](https://www.ai-market-watch.com/company/ambarella-inc)
+- [Astrus](https://www.ai-market-watch.com/company/astrus)
+- [MatX](https://www.ai-market-watch.com/company/matx)
+- [Tensordyne](https://www.ai-market-watch.com/company/tensordyne)
+- [NVIDIA Corporation](https://www.ai-market-watch.com/company/nvidia-corporation)
+- [Turiyam](https://www.ai-market-watch.com/company/turiyam)
+
+Official website: [https://www.phonovatech.com/](https://www.phonovatech.com/)
+
+![PHONOVA logo](https://www.ai-market-watch.com/_next/image/?url=https%3A%2F%2Fsgogyjibcpuwvlxvxzow.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fcompany-logos%2Fphonova-phonovatech-com.png&w=3840&q=75)
+
+## PHONOVA
+
+AI Chips / Semiconductors
+
+Competitor Analysis
+
+Share
+
+I know this company
+
+Back
+
+AI Analysis Pending
+
+OverviewTalentFundingVC AnalysisWebsite
+
+Team Size
+
+N/A
+
+Stage
+
+Seed
+
+Location
+
+Shanghai, China
+
+Founded
+
+2026
+
+### Company Overview
+
+Shanghai startup developing reconfigurable photonic computing chips for AI inference.
+
+Value Proposition
+
+Develop optical processors for server and edge AI workloads, aiming to reduce energy use and improve computational efficiency.
+
+#### Key Products
+
+Zhulong OPU-08: planned PCIe server inference accelerator with a claimed 256 × 256 core and 150 TOPS, Xuanjian TOCU-07: planned edge chip with a claimed 128 × 128 core and 100 TOPS. A general-purpose photonic GPGPU for training and inference is a longer-term goal. Initial chips have been sent for fabrication, stated performance awaits testing.
+
+#### Tech Advantage
+
+The company describes spatial and temporal reconfiguration, optical-domain nonlinear operations, and hardware-software calibration. Its claimed performance and manufacturing consistency remain to be verified after fabrication.
+
+#### Growth Metrics
+
+The company reported an R&D team of nearly 50 people in November 2026; this is not a verified total headcount.
+
+#### Major Milestones
+
+Founded in May 2026. By November 2026, the company reported five seed-stage financings and a latest seed round of several hundred million yuan, exact amounts and individual round details were not disclosed. Both initial product chips had been sent for fabrication. Sources: https://www.phonovatech.com/news/yingkeshoufa/, https://www.rfidworld.com.cn/news/2611\_D8F878E80F4D4C39.html
+
+#### Industry Verticals
+
+AI computing infrastructure, cloud and data centers, edge AI devices
+
+#### Target Market
+
+AI infrastructure and server providers, accelerator board makers, and developers of low-power edge devices.
+
+#### Main Competitors
+
+光本位科技, Lightelligence
+
+#### Differentiation
+
+PHONOVA is pursuing both server and edge optical processors using a proposed interference-diffraction architecture. Its products remain at an early fabrication and validation stage.
+
+#### Market Positioning
+
+Early-stage Chinese photonic AI chip developer targeting server acceleration and low-power edge inference.
+
+#### Key Partnerships
+
+The company reports working with unnamed domestic foundry and packaging and testing partners, their identities were not disclosed.
+
+#### Geographic Focus
+
+China; broader photonic computing market
+
+### Leadership Team
+
+Key Members:
+
+程远 (Founder; associate professor, Shanghai Jiao Tong University; former co-founder and CTO, Xinmir Technology)
+
+### Company Website
+
+[Visit Website](https://www.phonovatech.com/)
+
+## Latest News
+
+[![Phonova sends server and edge optical computing chips for fabrication](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSPJC4N2-9iIjD726MX9yu6CZU9VFHRenZxyaWVmdeGTJYLfbrjUO8cCDzHI6PXALR-shM2LNCPrwIUAPVIzMe4TBlFL75zZs9Yr9iEDhbb4zV&s)\\
+\\
+Technology·1d ago\\
+**Phonova sends server and edge optical computing chips for fabrication**](https://www.ai-market-watch.com/news/phonova-sends-server-and-edge-optical-computing-chips-for-fabrication-3dwvjz)
+
+[See all PHONOVA news →](https://www.ai-market-watch.com/news/company/phonova)
+
+## Related AI Chips / Semiconductors Companies
+
+[![DensityAI logo](https://www.ai-market-watch.com/_next/image/?url=https%3A%2F%2Fsgogyjibcpuwvlxvxzow.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fcompany-logos%2Fdensityai-densityai-com.png&w=96&q=75)\\
+\\
+DensityAI\\
+\\
+Raising hundreds of millions (in talks with manufacturers)](https://www.ai-market-watch.com/company/densityai "DensityAI - AI Chips / Semiconductors Startup") [![ONiO logo](https://www.ai-market-watch.com/_next/image/?url=https%3A%2F%2Fsgogyjibcpuwvlxvxzow.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fcompany-logos%2Fonio-f56d14a3.png&w=96&q=75)\\
+\\
+ONiO\\
+\\
+Over €7.5 million ($8 million)](https://www.ai-market-watch.com/company/onio "ONiO - AI Chips / Semiconductors Startup") [![Acrab logo](https://www.ai-market-watch.com/_next/image/?url=https%3A%2F%2Fsgogyjibcpuwvlxvxzow.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fcompany-logos%2Facrab-acrab-ai.png&w=96&q=75)\\
+\\
+Acrab\\
+\\
+Over $480M](https://www.ai-market-watch.com/company/acrab "Acrab - AI Chips / Semiconductors Startup") [![Rivos logo](https://www.ai-market-watch.com/_next/image/?url=https%3A%2F%2Fsgogyjibcpuwvlxvxzow.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fcompany-logos%2Frivos-c27931dd.png&w=96&q=75)\\
+\\
+Rivos\\
+\\
+Over $370 million](https://www.ai-market-watch.com/company/rivos "Rivos - AI Chips / Semiconductors Startup") [![Cambricon Technologies logo](https://www.ai-market-watch.com/_next/image/?url=https%3A%2F%2Fsgogyjibcpuwvlxvxzow.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fcompany-logos%2Fcambricon-technologies-b7c4b2c9.png&w=96&q=75)\\
+\\
+Cambricon Technologies\\
+\\
+over $1B](https://www.ai-market-watch.com/company/cambricon-technologies "Cambricon Technologies - AI Chips / Semiconductors Startup") [![EnCharge AI logo](https://www.ai-market-watch.com/_next/image/?url=https%3A%2F%2Fsgogyjibcpuwvlxvxzow.supabase.co%2Fstorage%2Fv1%2Fobject%2Fpublic%2Fcompany-logos%2Fencharge-ai-737f5851.png&w=96&q=75)\\
+\\
+EnCharge AI\\
+\\
+Over $144 million](https://www.ai-market-watch.com/company/encharge-ai "EnCharge AI - AI Chips / Semiconductors Startup")
+
+[View all AI Chips / Semiconductors companies →](https://www.ai-market-watch.com/data-table?category=AI%20Chips%20%2F%20Semiconductors)
+
+Share your experience with this company
+
+Be the first reviewer and contribute to our community
+
+Be First
+
+Found incorrect info? Help us improve
+
+![AI Market Watch](https://www.ai-market-watch.com/_next/image/?url=%2Flogo%2Ficon-144-v2.png&w=48&q=75)AI Market Watch
+
+Updated Nov 25, 2026
+
+Powered by [WeeklyVentures](https://weeklyventures.xyz/)
+
+Report InaccuracyReview PHONOVA
+
+Is this your company? Get your "Featured on AI Market Watch" badge
+
+![PHONOVA — Featured on AI Market Watch](https://www.ai-market-watch.com/api/badge/phonova)
+
+Paste this snippet on your website to show your profile — the badge links back here.
+
+```
+<a href="https://www.ai-market-watch.com/company/phonova?utm_source=badge" target="_blank" rel="noopener"><img src="https://www.ai-market-watch.com/api/badge/phonova" alt="PHONOVA — Featured on AI Market Watch" width="220" height="56" loading="lazy"/></a>
+```
+
+Copy snippet
+
+Tracking PHONOVA?Get alerts when they raise funding or make news.
+
+Track for free✕

@@ -1,0 +1,198 @@
+https://www.fiber-resources.com/FiberArray/457.html
+
+# Fiber Array
+
+[Home](https://www.fiber-resources.com/) > [Products](https://www.fiber-resources.com/products/) > [Fiber Array](https://www.fiber-resources.com/FiberArray/) >Detachable Collimator Array
+
+![Detachable Collimator Array](https://www.fiber-resources.com/uploads/upload/20260625/97.jpg)
+
+# Detachable Collimator Array
+
+The Edge-Coupling Fiber Array Unit is designed for High-Precision optical coupling between fiber arrays and photonic integrated circuits, including silicon photonics, thin-film lithium niobate, InP, glass waveguides, and other Edge-Coupled optical chips.
+With tightly controlled fiber core positioning, customized End-Face geometry, and flexible mechanical design, the FAU enables stable, Low-Loss, and scalable optical interconnection for High-Speed optical transceivers, coherent modules, CPO/OIO architectures, optical sensing, and advanced photonic packaging.
+
+[Inquiry now](https://www.fiber-resources.com/FiberArray/457.html#message "Inquiry now") [Download](https://www.fiber-resources.com/uploads/upload/20260626/Detachable%20Collimator%20Array.pdf "Download")
+
+Product Detail
+
+|     |     |
+| --- | --- |
+| Key Features | Applications |
+| High-precision fiber core alignment for edge-coupled photonic chips | Silicon photonics edge coupling |
+| Customizable fiber pitch: 127 μm/250 μm/Customer-Specific (1D or 2D) | Thin-Film lithium niobate modulator coupling |
+| Supports SMF, PM fiber, polarization-maintaining fiber arrays, and specialty fibers | Coherent optical modules |
+| Optional angled polish for back-reflection reduction | 800G/1.6T optical transceivers |
+| Compatible with SiPh, TFLN, InP, PLC, glass, and other photonic platforms | CPO/optical I/O packaging |
+| Custom mechanical outline for active/passive alignment and automated assembly | Optical engine assembly |
+| Available with lid glass, V-groove substrate, spacer, stopper, and customized bonding area | LiDAR optical modules |
+| Suitable for High-Density optical I/O and advanced photonic packaging | Fiber sensing and test systemsMedical and scientific photonic systems |
+
+Specifications
+
+|     |     |     |
+| --- | --- | --- |
+| Parameter | Unit | Value |
+| Wavelength | nm | 1310 |
+| Fiber Count | — | 8 ch, 16 ch, 32 ch, 40 ch, 80 ch + (Customizable) |
+| Max. Connector Insertion Loss | dB | 0.5 |
+| Max. Coupling Insertion Loss | dB | 1 |
+| Min. Return Loss | dB | 30 |
+| Min. PER | dB | 20 |
+| Fiber Pitch Spacing | μm | 84 μm, 127 μm, 250 μm (Customizable) |
+| Max. Core Pitch Error | μm | ± 1.0 |
+| Fiber Type | — | SM (G.657.A1/A2), PM Fiber, RCBI (Reduced-Clad) |
+| Termination Connector Type | — | LC, FC, MPO, MMC, ELSFP Connector (Customizable) |
+| Operating Temperature | °C | \- 40 °C to + 85 °C |
+
+### LEAVE A MESSAGE
+
+- Submit
+
+RELATED PRODUCTS
+
+- [![FAU Grating Coupling](https://www.fiber-resources.com/uploads/upload/20260625/107.jpg)\\
+\\
+FAU Grating Coupling](https://www.fiber-resources.com/FiberArray/469.html "FAU Grating Coupling")
+
+- [![High-Precision FAU for CPO & Silicon Photonics Interconnects](https://www.fiber-resources.com/uploads/upload/20260625/93.jpg)\\
+\\
+High-Precision FAU for CPO & Silicon Photonics Interconnects](https://www.fiber-resources.com/FiberArray/435.html "High-Precision FAU for CPO & Silicon Photonics Interconnects")
+
+- [![OCS/WSS MxN FAU](https://www.fiber-resources.com/uploads/upload/20260625/94.jpg)\\
+\\
+OCS/WSS MxN FAU](https://www.fiber-resources.com/FiberArray/459.html "OCS/WSS MxN FAU")
+
+- [![High Density PM Fiber Jumper for High-Speed Coherent Optics and AI Clusters](https://www.fiber-resources.com/uploads/upload/20260625/96.jpg)\\
+\\
+High Density PM Fiber Jumper for High-Speed Coherent Optics and AI Clusters](https://www.fiber-resources.com/FiberArray/465.html "High Density PM Fiber Jumper for High-Speed Coherent Optics and AI Clusters")
+
+- [![400G/800G/1.6T DR](https://www.fiber-resources.com/uploads/upload/20260625/84.jpg)\\
+\\
+400G/800G/1.6T DR](https://www.fiber-resources.com/FiberArray/454.html "400G/800G/1.6T DR")
+
+- [![FAU Grating Coupling](https://www.fiber-resources.com/uploads/upload/20260625/107.jpg)\\
+\\
+FAU Grating Coupling](https://www.fiber-resources.com/FiberArray/469.html "FAU Grating Coupling")
+
+- [![High-Precision FAU for CPO & Silicon Photonics Interconnects](https://www.fiber-resources.com/uploads/upload/20260625/93.jpg)\\
+\\
+High-Precision FAU for CPO & Silicon Photonics Interconnects](https://www.fiber-resources.com/FiberArray/435.html "High-Precision FAU for CPO & Silicon Photonics Interconnects")
+
+- [![OCS/WSS MxN FAU](https://www.fiber-resources.com/uploads/upload/20260625/94.jpg)\\
+\\
+OCS/WSS MxN FAU](https://www.fiber-resources.com/FiberArray/459.html "OCS/WSS MxN FAU")
+
+- [![High Density PM Fiber Jumper for High-Speed Coherent Optics and AI Clusters](https://www.fiber-resources.com/uploads/upload/20260625/96.jpg)\\
+\\
+High Density PM Fiber Jumper for High-Speed Coherent Optics and AI Clusters](https://www.fiber-resources.com/FiberArray/465.html "High Density PM Fiber Jumper for High-Speed Coherent Optics and AI Clusters")
+
+- [![400G/800G/1.6T DR](https://www.fiber-resources.com/uploads/upload/20260625/84.jpg)\\
+\\
+400G/800G/1.6T DR](https://www.fiber-resources.com/FiberArray/454.html "400G/800G/1.6T DR")
+
+- [![FAU Grating Coupling](https://www.fiber-resources.com/uploads/upload/20260625/107.jpg)\\
+\\
+FAU Grating Coupling](https://www.fiber-resources.com/FiberArray/469.html "FAU Grating Coupling")
+
+- [![High-Precision FAU for CPO & Silicon Photonics Interconnects](https://www.fiber-resources.com/uploads/upload/20260625/93.jpg)\\
+\\
+High-Precision FAU for CPO & Silicon Photonics Interconnects](https://www.fiber-resources.com/FiberArray/435.html "High-Precision FAU for CPO & Silicon Photonics Interconnects")
+
+- [![OCS/WSS MxN FAU](https://www.fiber-resources.com/uploads/upload/20260625/94.jpg)\\
+\\
+OCS/WSS MxN FAU](https://www.fiber-resources.com/FiberArray/459.html "OCS/WSS MxN FAU")
+
+- [![High Density PM Fiber Jumper for High-Speed Coherent Optics and AI Clusters](https://www.fiber-resources.com/uploads/upload/20260625/96.jpg)\\
+\\
+High Density PM Fiber Jumper for High-Speed Coherent Optics and AI Clusters](https://www.fiber-resources.com/FiberArray/465.html "High Density PM Fiber Jumper for High-Speed Coherent Optics and AI Clusters")
+
+- [![400G/800G/1.6T DR](https://www.fiber-resources.com/uploads/upload/20260625/84.jpg)\\
+\\
+400G/800G/1.6T DR](https://www.fiber-resources.com/FiberArray/454.html "400G/800G/1.6T DR")
+
+
+- [Home](https://www.fiber-resources.com/ "Home")
+
+- [Technologies](https://www.fiber-resources.com/Micro-OpticsFabrication.html "Technologies")
+
+
+
+
+
+
+
+  - [Micro-Optics Fabrication](https://www.fiber-resources.com/Micro-OpticsFabrication.html "Micro-Optics Fabrication")
+
+  - [Photonic Integrated Circuit](https://www.fiber-resources.com/technology.html "Photonic Integrated Circuit")
+
+  - [Automation](https://www.fiber-resources.com/Automation.html "Automation")
+
+
+- [Solutions](https://www.fiber-resources.com/AI-DataCenters/ "Solutions")
+
+
+
+
+
+
+
+  - [AI Datacenters](https://www.fiber-resources.com/AI-DataCenters/ "AI Datacenters")
+
+  - [Telecom](https://www.fiber-resources.com/Telecom/ "Telecom")
+
+  - [Laser Applications](https://www.fiber-resources.com/Laser-Applications/ "Laser Applications")
+
+  - [Automotive Optoelectronics](https://www.fiber-resources.com/Automotive-Optoelectronics/ "Automotive Optoelectronics")
+
+
+- [Products](https://www.fiber-resources.com/products/ "Products")
+
+
+
+
+
+
+
+  - [Fiber Array](https://www.fiber-resources.com/FiberArray/ "Fiber Array")
+
+  - [Optical Isolator](https://www.fiber-resources.com/OpticalIsolator/ "Optical Isolator")
+
+  - [Circulator](https://www.fiber-resources.com/Circulator/ "Circulator")
+
+  - [Electro Optic Modulator](https://www.fiber-resources.com/ElectroOpticModulator/ "Electro Optic Modulator")
+
+  - [LiDAR Module](https://www.fiber-resources.com/LiDAR-Module-Component/ "LiDAR Module")
+
+  - [Catalog](https://www.fiber-resources.com/catalog/ "Catalog")
+
+
+- [Company](https://www.fiber-resources.com/about.html "Company")
+
+
+
+
+
+
+
+  - [About AFR](https://www.fiber-resources.com/about.html "About AFR")
+
+  - [Subsidiaries](https://www.fiber-resources.com/about.html#content-1 "Subsidiaries")
+
+  - [Careers](https://www.fiber-resources.com/careers/ "Careers")
+
+  - [Contacts](https://www.fiber-resources.com/contact.html "Contacts")
+
+
+- [Media](https://www.fiber-resources.com/medias/ "Media")
+
+
+
+
+
+
+
+  - [News Release](https://www.fiber-resources.com/medias/ "News Release")
+
+  - [Events](https://www.fiber-resources.com/events/ "Events")
+
+  - [Videos](https://www.fiber-resources.com/videos/ "Videos")

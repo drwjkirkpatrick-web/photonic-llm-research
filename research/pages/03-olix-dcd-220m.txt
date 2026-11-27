@@ -1,0 +1,138 @@
+https://www.datacenterdynamics.com/en/news/uk-chip-startup-olix-raises-220m-for-development-of-photonic-ai-chips-that-forgo-the-need-for-hbm-report/
+
+[Read today: The DCD Cooling Special](https://www.datacenterdynamics.com/en/magazines/the-cooling-supplement-2026-4/)
+
+# UK chip startup Olix raises $220m for development of photonic AI chips that forgo the need for HBM – report
+
+Latest funding round saw company valued at $1bn
+
+February 11, 2026By[Charlotte Trueman](https://www.datacenterdynamics.com/en/profile/Charlotte-Trueman/)[Have your say](https://www.datacenterdynamics.com/en/news/uk-chip-startup-olix-raises-220m-for-development-of-photonic-ai-chips-that-forgo-the-need-for-hbm-report/#comments)
+
+[Facebook](https://www.datacenterdynamics.com/#facebook) [Twitter](https://www.datacenterdynamics.com/#twitter) [LinkedIn](https://www.datacenterdynamics.com/#linkedin) [Reddit](https://www.datacenterdynamics.com/#reddit) [Email](https://www.datacenterdynamics.com/#email) [Share](https://www.addtoany.com/share#url=https%3A%2F%2Fwww.datacenterdynamics.com%2Fen%2Fnews%2Fuk-chip-startup-olix-raises-220m-for-development-of-photonic-ai-chips-that-forgo-the-need-for-hbm-report%2F&title=UK%20chip%20startup%20Olix%20raises%20%24220m%20for%20development%20of%20photonic%20AI%20chips%20that%20forgo%20the%20need%20for%20HBM%20%E2%80%93%20report%20-%20DCD) [![Preferred source](https://www.datacenterdynamics.com/static/img/google_preferred_source.172e670ec003.png)](https://google.com/preferences/source?q=datacenterdynamics.com)
+
+UK-based chip startup Olix has raised $220 million for the development of AI chips that the company claims will be faster and cheaper than Nvidia’s.
+
+According to a report from the [FT](https://www.ft.com/content/cba54e86-2b2a-422c-861b-dc9280d6aa65?accessToken=zwAGSopz4VdQkdPLpU6GKypCLNOGG9ySgNaqZQ.MEUCIQDMOvhO5p7Ps6F5iWTq3E9iTmqjOX0FwaGMjiKqvMKkPQIgTwP_MLsUv1UHB2oACsSQfjayGU-2rtIm3HJ07jLksL0&sharetype=gift&token=4aab8ff8-2f27-4e4e-9f5e-714d29783dc1), the startup, which was founded in 2024 by James Dacombe, has been valued at $1 billion following a funding round led by Hummingbird Ventures. The company has previously attracted investment from Plural, Vertex Ventures, LocalGlobe, and Entrepreneurs First.
+
+![UK chips](https://media.datacenterdynamics.com/media/images/GettyImages-1491586589.width-358.jpg)
+
+– Getty Images
+
+Instead of challenging Nvidia’s current iteration of hardware, Olix is developing an optical digital processor with a “novel memory and interconnect architecture” that is compatible with existing AI models and can support inferencing workloads.
+
+On its website, the company claims that existing semiconductors are unable to serve current user demands and, consequently, Olix is “building a new class of accelerator designed to achieve high throughput and high interactivity on the most demanding inference workloads, free from the architectural and supply chain constraints of the current regime.”
+
+Olix’s chips integrate SRAM-architecture with photonics, an approach which it says enables them to surpass HBM-based architectures in terms of throughput/MW and total cost of ownership. Additionally, by forgoing HBM in its hardware, Olix said its chips will be better insulated from supply chain constraints that are currently facing the industry and anticipated to run into 2027.
+
+“From a supply chain and fabrication perspective, a new architecture must forego HBM, advanced packaging, or any other technology that is supply chain-constrained by current incumbents. When even the biggest hyperscalers are struggling to secure capacity, a startup simply cannot compete,” Olix wrote in its ‘ [Compute Manifesto](https://olix.com/blog/compute-manifesto).’
+
+Per the FT report, the company, which until recently was named Flux Computing, has declined to comment on its latest funding round, but acknowledged the article on its [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7427269679251132416/) page, where it said it was hiring in London and Bristol in the UK, and Austin, San Francisco, and Toronto in North America. Sources cited by the FT said Olix is hoping to deliver its first products to customers as soon as 2027.
+
+Dacombe, Olix’s 25-year old founder, is also CEO of CoMind, a brain monitoring startup he founded as a teenager, which has raised $100m in funding to date.
+
+Stay ahead of the latest investment & markets channel trends. Subscribe to DCD.
+
+[Create an Account to Subscribe Now](https://www.datacenterdynamics.com/en/create-account/)
+
+## More in IT Hardware & Semiconductors
+
+- ![Screenshot 2026-05-05 161936](https://media.datacenterdynamics.com/media/images/Screenshot_2026-05-05_161936.height-150.png)
+
+
+
+
+
+# [Cadence chiplets solutions: Helping you realize your chiplet ambitions](https://www.datacenterdynamics.com/en/whitepapers/cadence-chiplets-solutions-helping-you-realize-your-chiplet-ambitions/)
+
+- ![Nvidia's Vera CPU](https://media.datacenterdynamics.com/media/images/nvidia-vera-cpu-og.2e16d0ba.fill-280x185.jpg)
+
+12 Oct 2026
+
+
+
+
+
+
+
+# [Nvidia gears up to smash CPU hegemony as Vera starts shipping](https://www.datacenterdynamics.com/en/news/nvidia-gears-up-to-smash-cpu-hegemony-as-vera-starts-shipping/)
+
+- ![Paul Speciale, Scality](https://media.datacenterdynamics.com/media/images/paul_speciale.83f96644.fill-280x185.jpg)
+
+
+
+
+
+# [When AI hoards flash: the storage playbook that protects budget and performance in turbulent times](https://www.datacenterdynamics.com/en/opinions/when-ai-hoards-flash-the-storage-playbook-that-protects-budget-and-performance-in-turbulent-times/)
+
+
+## More in UK & Ireland
+
+- ![Apatura](https://media.datacenterdynamics.com/media/images/Apatura.4aee0aa3.fill-280x185.jpg)
+
+24 Jun 2026
+
+
+
+
+
+
+
+# [Residents rally against "monster" 300MW AI data center planned in Scotland](https://www.datacenterdynamics.com/en/news/residents-rally-against-monster-300mw-ai-data-center-planned-in-scotland/)
+
+- ![NPL teddington](https://media.datacenterdynamics.com/media/images/NPL_tedington.2e16d0ba.fill-280x185.jpg)
+
+05 Jun 2026
+
+
+
+
+
+
+
+# [UK's National Physical Laboratory seeks bids for new data center](https://www.datacenterdynamics.com/en/news/uks-national-physical-laboratory-seeks-bids-for-new-data-center/)
+
+- ![ILI Group cato fife](https://media.datacenterdynamics.com/media/images/ILI_Group_cato_fife.2e16d0ba.fill-280x185.png)
+
+03 Jun 2026
+
+
+
+
+
+
+
+# [ILI files to develop 600MW Stoic data center in Fife, Scotland](https://www.datacenterdynamics.com/en/news/ili-files-to-develop-600mw-stoic-data-center-in-fife-scotland/)
+
+
+[Facebook](https://www.datacenterdynamics.com/#facebook) [Twitter](https://www.datacenterdynamics.com/#twitter) [LinkedIn](https://www.datacenterdynamics.com/#linkedin) [Reddit](https://www.datacenterdynamics.com/#reddit) [Email](https://www.datacenterdynamics.com/#email) [Share](https://www.addtoany.com/share#url=https%3A%2F%2Fwww.datacenterdynamics.com%2Fen%2Fnews%2Fuk-chip-startup-olix-raises-220m-for-development-of-photonic-ai-chips-that-forgo-the-need-for-hbm-report%2F&title=UK%20chip%20startup%20Olix%20raises%20%24220m%20for%20development%20of%20photonic%20AI%20chips%20that%20forgo%20the%20need%20for%20HBM%20%E2%80%93%20report%20-%20DCD) [![Preferred source](https://www.datacenterdynamics.com/static/img/google_preferred_source.172e670ec003.png)](https://google.com/preferences/source?q=datacenterdynamics.com)
+
+### Tags
+
+- [AI Chips](https://www.datacenterdynamics.com/en/tags/ai-chips_1/)
+- [Entrepreneurs First](https://www.datacenterdynamics.com/en/tags/entrepreneurs-first/)
+- [Hummingbird Ventures](https://www.datacenterdynamics.com/en/tags/hummingbird-ventures/)
+- [Inference AI](https://www.datacenterdynamics.com/en/tags/inference-ai/)
+- [James Dacombe](https://www.datacenterdynamics.com/en/tags/james-dacombe/)
+- [LocalGlobe](https://www.datacenterdynamics.com/en/tags/localglobe/)
+- [Olix](https://www.datacenterdynamics.com/en/tags/olix/)
+- [Plural](https://www.datacenterdynamics.com/en/tags/plural/)
+- [SRAM](https://www.datacenterdynamics.com/en/tags/sram/)
+- [UK](https://www.datacenterdynamics.com/en/tags/uk/)
+- [Vertex Ventures](https://www.datacenterdynamics.com/en/tags/vertex-ventures/)
+- [photonics](https://www.datacenterdynamics.com/en/tags/photonics/)
+
+## Comments
+
+Copy link
+
+✓
+
+Thanks for sharing!
+
+Find any service
+
+[AddToAny](https://www.addtoany.com/ "Share Buttons")
+
+[More…](https://www.datacenterdynamics.com/en/news/uk-chip-startup-olix-raises-220m-for-development-of-photonic-ai-chips-that-forgo-the-need-for-hbm-report/#addtoany "Show all")
+
+A2A

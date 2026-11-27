@@ -1,0 +1,1009 @@
+https://optlasers.com/tec-controllers/
+
+1. [Shop](https://optlasers.com/ "Home Page")
+2. [Categories](https://optlasers.com/categories/)
+3. [Temperature Controllers](https://optlasers.com/temperature-control/)
+4. [TEC Controllers for Laser Diodes](https://optlasers.com/tec-controllers/# "TEC Controllers for Laser Diodes")
+
+# TEC Controllers for Laser Diodes
+
+## Temperature Controllers
+
+Opt Lasers offers a comprehensive range of TEC controllers (temperature control devices). Selecting the appropriate cooling solution is crucial for various reasons, with heat dissipation being a significant factor. When the system consistently operates at higher temperatures than anticipated, a cooling-only TEC controller suffices, eliminating the need for heating functionality. However, certain systems necessitate both cooling and heating capabilities to maintain optimal operating temperatures.
+
+In scenarios where environmental temperatures fluctuate rapidly or fall below desired levels, a temperature controller equipped with a full bridge that allows both cooling and heating becomes indispensable. It is important to note that there is no universally "best" temperature controller, as their effectiveness depends on specific system requirements and prevailing environmental conditions.
+
+In addition to system requirements and environmental considerations, it is vital to consider supplementary features such as UART communication, controller size, PID algorithm, and maximum current, especially when the system is expected to be upgraded in the near future. By utilizing a suitable TEC controller, the laser diode operates with enhanced efficiency, leading to an extended operational lifespan.
+
+Display product list as:
+
+[Grid](https://optlasers.com/tec-controllers/# "Grid") [List](https://optlasers.com/tec-controllers/# "List")
+
+Sort by--Price: Lowest firstPrice: Highest firstProduct Name: A to ZProduct Name: Z to AIn stockReference: Lowest firstReference: Highest first
+
+- [Black November-10 %\\
+\\
+Our choice\\
+\\
+![TEC-12A-24V-ADV Temperature TEC Controller](<Base64-Image-Removed>)](https://optlasers.com/tec-controllers/12a-24v-adv-temperature-tec-controller "TEC-12A-24V-ADV RS232 USB Programmable Temperature TEC Controller")
+
+
+
+### [TEC-12A-24V-ADV RS232 USB Programmable Temperature TEC Controller](https://optlasers.com/tec-controllers/12a-24v-adv-temperature-tec-controller "Show product")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(6)
+
+
+
+
+
+
+
+The TEC-12A-24V-ADV is an advanced PID temperature controller for TEC modules. It has a current source output, making it efficient and compatible with various TEC types. It supports bipolar and unipolar modes and can be controlled remotely via a serial connection. With versatile inputs and outputs, it offers precise temperature control.
+
+
+
+
+
+
+
+
+
+
+
+
+$242.10
+
+$269.00
+
+
+
+Lowest price within 30 days:
+$269.00
+
+
+
+
+
+[Add to cart](https://optlasers.com/cart?add=1&id_product=735&token=0fa0b489a7dccb003560d1662a796877 "Add to cart")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In Stock
+
+- [Black November-10 %\\
+\\
+Our choice\\
+\\
+![TEC-12A-24V-ADV Temperature TEC Controller](<Base64-Image-Removed>)](https://optlasers.com/tec-controllers/tec-5a-24v-adv-rs232-usb-programmable-temperature-tec-controller "TEC-5A-24V-ADV RS232 USB Programmable Temperature TEC Controller")
+
+
+
+### [TEC-5A-24V-ADV RS232 USB Programmable Temperature TEC Controller](https://optlasers.com/tec-controllers/tec-5a-24v-adv-rs232-usb-programmable-temperature-tec-controller "Show product")
+
+
+
+
+
+The TEC-5A-24V-ADV is an advanced PID temperature controller for TEC modules. It has a current source output, making it efficient and compatible with various TEC types. It supports bipolar and unipolar modes and can be controlled remotely via a serial connection. With versatile inputs and outputs, it offers precise temperature control.
+
+
+
+
+
+
+
+
+
+
+
+
+$242.10
+
+$269.00
+
+
+
+Lowest price within 30 days:
+$269.00
+
+
+
+
+
+[Add to cart](https://optlasers.com/cart?add=1&id_product=1225&token=0fa0b489a7dccb003560d1662a796877 "Add to cart")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In Stock
+
+- [Black November-10 %\\
+\\
+![TEC-8A-15V-PID-HC-RS232 With DC-DC Converter](<Base64-Image-Removed>)](https://optlasers.com/tec-controllers/uart-programmable-dc-dc-tec-7-32v-0-8a "TEC-8A-15V-PID-HC-RS232 With DC-DC Converter")
+
+
+
+### [TEC-8A-15V-PID-HC-RS232 With DC-DC Converter](https://optlasers.com/tec-controllers/uart-programmable-dc-dc-tec-7-32v-0-8a "Show product")
+
+
+
+
+
+TEC-8A-15V-PID-HC-RS232 With DC-DC Converter is an improved digital temperature controller with the possibility to change parameters and read them using UART port. The device is equipped with the DC-DC converter which allows adjusting the TEC voltage in the 3 - 32 V range.
+
+
+
+This version can COOL only.
+
+
+
+
+
+
+
+
+
+
+
+
+$134.10
+
+$149.00
+
+
+
+Lowest price within 30 days:
+$149.00
+
+
+
+
+
+[Add to cart](https://optlasers.com/cart?add=1&id_product=212&token=0fa0b489a7dccb003560d1662a796877 "Add to cart")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In stock
+
+- [Black November-10 %\\
+\\
+![TEC-8A-24V-PID-HC-RS232 Programmable Temperature Controller -100 +100*C](<Base64-Image-Removed>)](https://optlasers.com/tec-controllers/tec-8a-24v-pid-hc-rs232-programmable-temperature-controller-100-100c "TEC-8A-24V-PID-HC-RS232 Programmable Temperature Controller -100°C to +100°C")
+
+
+
+### [TEC-8A-24V-PID-HC-RS232 Programmable Temperature Controller -100°C to +100°C](https://optlasers.com/tec-controllers/tec-8a-24v-pid-hc-rs232-programmable-temperature-controller-100-100c "Show product")
+
+
+
+
+
+The TEC-8A-24V-PID-HC-RS232 Programmable Temperature Controller is designed to seamlessly integrate with an RTD temperature sensor, enabling precise temperature control within the extensive range of -100 to 100 degrees Celsius. With stabilization accuracy of +/-1 degrees Celsius, it ensures temperature stability and reliability.
+
+
+
+
+
+
+
+
+
+
+
+
+$111.60
+
+$124.00
+
+
+
+Lowest price within 30 days:
+$124.00
+
+
+
+
+
+[Add to cart](https://optlasers.com/cart?add=1&id_product=181&token=0fa0b489a7dccb003560d1662a796877 "Add to cart")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In stock
+
+- [Black November-10 %\\
+\\
+Our choice\\
+\\
+![TEC-8A-24V-PID-HC-RS232 Programmable Temperature Controller](<Base64-Image-Removed>)](https://optlasers.com/tec-controllers/tec-8a-24v-pid-hc-rs232-programmable-temperature-controller "TEC-8A-24V-PID-HC-RS232 Programmable Temperature Controller")
+
+
+
+### [TEC-8A-24V-PID-HC-RS232 Programmable Temperature Controller](https://optlasers.com/tec-controllers/tec-8a-24v-pid-hc-rs232-programmable-temperature-controller "Show product")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(11)
+
+
+
+
+
+
+
+The TEC-8A-24V-PID-HC-RS232 Programmable Temperature Controller is designed for precise temperature control within the -70 to 70 degrees Celsius range. With stabilization accuracy of up to +/-0.05 degrees Celsius, it ensures exceptional temperature stability and reliability
+
+
+
+
+
+
+
+
+
+
+
+
+$84.60
+
+$94.00
+
+
+
+Lowest price within 30 days:
+$94.00
+
+
+
+
+
+[Add to cart](https://optlasers.com/cart?add=1&id_product=77&token=0fa0b489a7dccb003560d1662a796877 "Add to cart")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In Stock
+
+- [Black November-10 %\\
+\\
+Our choice\\
+\\
+![TEC-8A-24V-PID-HC Temperature Controller](<Base64-Image-Removed>)](https://optlasers.com/tec-controllers/tec-8a-24v-pid-hc-temperature-controller "TEC-8A-24V-PID-HC Temperature Controller")
+
+
+
+### [TEC-8A-24V-PID-HC Temperature Controller](https://optlasers.com/tec-controllers/tec-8a-24v-pid-hc-temperature-controller "Show product")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(1)
+
+
+
+
+
+
+
+The TEC-8A-24V-PID-HC Temperature Controller is designed for precise temperature control within the -70 to 70 degrees Celsius range. With stabilization accuracy of up to +/-0.05 degrees Celsius, it ensures exceptional temperature stability and reliability.
+
+
+
+
+
+
+
+
+
+
+
+
+$70.20
+
+$78.00
+
+
+
+Lowest price within 30 days:
+$78.00
+
+
+
+
+
+[Add to cart](https://optlasers.com/cart?add=1&id_product=84&token=0fa0b489a7dccb003560d1662a796877 "Add to cart")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In stock
+
+- [Black November-10 %\\
+\\
+![TEC-20A-25V-PID-H Temperature Controller](<Base64-Image-Removed>)](https://optlasers.com/tec-controllers/tec-pid-7-25v-max-20a-h "TEC-20A-25V-PID-H Temperature Controller")
+
+
+
+### [TEC-20A-25V-PID-H Temperature Controller](https://optlasers.com/tec-controllers/tec-pid-7-25v-max-20a-h "Show product")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(3)
+
+
+
+
+
+
+
+TEC-20A-25V-PID-H is an advanced TEC controller with a microprocessor unit, mounted on a compact heat sink. It operates in cooling mode, improving efficiency and reducing board size. It supports Peltier modules with currents up to 20 A.
+
+
+
+
+
+
+
+
+
+
+
+
+$47.70
+
+$53.00
+
+
+
+Lowest price within 30 days:
+$53.00
+
+
+
+
+
+[Add to cart](https://optlasers.com/cart?add=1&id_product=286&token=0fa0b489a7dccb003560d1662a796877 "Add to cart")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In stock
+
+- [![TEC-20A-25V-PID Temperature Controller](<Base64-Image-Removed>)](https://optlasers.com/tec-controllers/tec-pid-7-25v-max-20a "TEC-20A-25V-PID Temperature Controller")
+
+
+
+### [TEC-20A-25V-PID Temperature Controller](https://optlasers.com/tec-controllers/tec-pid-7-25v-max-20a "Show product")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(2)
+
+
+
+
+
+
+
+TEC-20A-25V-PID is an advanced TEC controller with a microprocessor unit. It operates in cooling mode, improving efficiency and reducing board size. It supports Peltier modules with currents up to 20 A.
+
+
+
+
+
+
+
+
+
+
+
+View more
+
+- [Black November-10 %\\
+\\
+![TEC-20A-30V Temperature Controller](<Base64-Image-Removed>)](https://optlasers.com/temperature-control/tec-20a-30v-temperature-controll "TEC-20A-30V Temperature Controller")
+
+
+
+### [TEC-20A-30V Temperature Controller](https://optlasers.com/temperature-control/tec-20a-30v-temperature-controll "Show product")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(1)
+
+
+
+
+
+
+
+The TEC-20A-30V is a compact TEC controller with analog elements and a small PCB board, offering high operating currents for versatile applications. With temperature stabilization accuracy of ±0.4 degrees Celsius, it combines high current capabilities, a broad voltage range, and precise performance within its compact dimensions.
+
+
+
+
+
+
+
+
+
+
+
+
+$29.70
+
+$33.00
+
+
+
+Lowest price within 30 days:
+$33.00
+
+
+
+
+
+[Add to cart](https://optlasers.com/cart?add=1&id_product=102&token=0fa0b489a7dccb003560d1662a796877 "Add to cart")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In stock
+
+- [Black November-10 %\\
+\\
+![TEC-10A-24V Temperature Controller](<Base64-Image-Removed>)](https://optlasers.com/temperature-control/tec-10a-24v-temperature-controller "TEC-10A-24V Temperature Controller")
+
+
+
+### [TEC-10A-24V Temperature Controller](https://optlasers.com/temperature-control/tec-10a-24v-temperature-controller "Show product")
+
+
+
+
+
+TEC-10A-24V Temperature Controller is a simple TEC controller consisting of analog elements and a very small PCB board.
+
+
+
+
+
+
+
+
+
+
+
+
+$29.70
+
+$33.00
+
+
+
+Lowest price within 30 days:
+$33.00
+
+
+
+
+
+[Add to cart](https://optlasers.com/cart?add=1&id_product=248&token=0fa0b489a7dccb003560d1662a796877 "Add to cart")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In stock
+
+- [Black November-10 %\\
+\\
+![TEC-10A-24V Temperature Controller](<Base64-Image-Removed>)](https://optlasers.com/tec-controllers/10a-24v-temperature-tec-controller "TEC-10A-24V Temperature TEC Controller")
+
+
+
+### [TEC-10A-24V Temperature TEC Controller](https://optlasers.com/tec-controllers/10a-24v-temperature-tec-controller "Show product")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(2)
+
+
+
+
+
+
+
+TEC-10A-24V Temperature Controller is the simple TEC controller consisting of analog elements and the very small PCB board.
+
+
+
+
+
+
+
+
+
+
+
+
+$29.70
+
+$33.00
+
+
+
+Lowest price within 30 days:
+$33.00
+
+
+
+
+
+[Add to cart](https://optlasers.com/cart?add=1&id_product=734&token=0fa0b489a7dccb003560d1662a796877 "Add to cart")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In Stock
+
+- [Black November-10 %\\
+\\
+![TEC-20A-24V Temperature Controller](<Base64-Image-Removed>)](https://optlasers.com/tec-controllers/20a-24v-temperature-tec-controller "TEC-20A-24V Temperature TEC Controller")
+
+
+
+### [TEC-20A-24V Temperature TEC Controller](https://optlasers.com/tec-controllers/20a-24v-temperature-tec-controller "Show product")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(2)
+
+
+
+
+
+
+
+TEC-20A-24V Temperature Controller is the simple TEC controller consisting of analog elements and the very small PCB board.
+
+
+
+
+
+
+
+
+
+
+
+
+$29.70
+
+$33.00
+
+
+
+Lowest price within 30 days:
+$33.00
+
+
+
+
+
+[Add to cart](https://optlasers.com/cart?add=1&id_product=754&token=0fa0b489a7dccb003560d1662a796877 "Add to cart")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In Stock
+
+- [Black November-10 %\\
+\\
+![USB - RS232 TTL Converter](<Base64-Image-Removed>)](https://optlasers.com/tec-controllers/usb-rs232-ttl-converter- "USB - RS232 TTL Converter")
+
+
+
+### [USB - RS232 TTL Converter](https://optlasers.com/tec-controllers/usb-rs232-ttl-converter- "Show product")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+(2)
+
+
+
+
+
+
+
+The USB - RS232 TTL converter is designed for PC communication with 7-15 V, 0-8 A TEC controllers.
+
+
+
+
+
+
+
+
+
+
+
+
+$13.50
+
+$15.00
+
+
+
+Lowest price within 30 days:
+$15.00
+
+
+
+
+
+[Add to cart](https://optlasers.com/cart?add=1&id_product=126&token=0fa0b489a7dccb003560d1662a796877 "Add to cart")
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+In stock
+
+
+Showing 1 - 13 of 13 items

@@ -1,0 +1,103 @@
+https://ihp-open-ip.readthedocs.io/en/latest/
+
+- [Home](https://ihp-open-ip.readthedocs.io/en/latest/#)
+- Welcome to IHP-Open-DesignLib documentation!
+- [View page source](https://ihp-open-ip.readthedocs.io/en/latest/_sources/index.rst.txt)
+
+* * *
+
+# Welcome to IHP-Open-DesignLib documentation! [](https://ihp-open-ip.readthedocs.io/en/latest/\#welcome-to-ihp-open-designlib-documentation "Permalink to this heading")
+
+**IHP-Open-DesignLib** is repository, which contains open source IC designs using IHP SG13G2 BiCMOS processs.
+It is also a central point for design fabrication under the concept of IHP Free MPW runs funded by a public German
+project [FMD-QNC (16ME083)](https://www.elektronikforschung.de/projekte/fmd-qnc).
+Project funds can be used exclusively to produce chip designs for non-commercial activities, such as university education, research projects, and others.
+In the project, a continuation for the provision of free area for the open source community is to be worked out.
+
+| Tape In date | 10 May 2024 | 11 Nov 2024 | 22 Nov 2024 | 07 Apr 2025 | 09 May 2025 | 18 Jul 2025 | 14 Sep 2025\* |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| > Technology<br>Area available \[mm2\] | SG13G2<br>10 | SG13CMOS<br>220 | SG13G2<br>20 | SG13G2<br>140 | SG13G2<br>30 | SG13G2<br>30 | SG13CMOS<br>220 |
+
+Caution
+
+- In the case of September 2025 shuttle, the initial pull request must be executed before 1-st of Sep and should contain at least design information in `metadata.json` provided in
+[TO\_Sep2025](https://github.com/IHP-GmbH/TO_Sep2025) respositiry. The final GDS and design files have to be submitted by 14th of September 2025.
+
+
+The SG13G2 refers to the full access to the devices available in the IHP-Open-PDK.
+The SG13CMOS is an limited version of the SG13G2, which does not provide access to the HBT devices (High Performance Heterojunction Bipolar Transistors)
+
+The overview of the submission process is shown on the following figure.
+
+![_images/submission_process_open_source.png](https://ihp-open-ip.readthedocs.io/en/latest/_images/submission_process_open_source.png)
+
+The submission process contains a few steps, where some of them are mandatory and crucial:
+
+1. Project development phase. At the beginning specifications an criteria will be defined by PDK status, later specifications from sponsors might be possible
+
+2. The community can provide designs intended for prototyping submitting a design via a pull request on an [IHP-Open-DesignLib](https://github.com/IHP-GmbH/IHP-Open-DesignLib) GitHub repository
+
+3. Once submitted a series of rejection test will be triggered checking for the completeness and correctness of the design. Usually this process takes a few hours. If the tests report errors the
+user will get notification in order to fix and resubmit the design.
+
+4. All designs, which have passed tests will be submitted for a selection process according to criteria presented below.
+
+5. The time window for evaluation & selection will be around 10 days (it may differ between different shuttles).
+
+6. Selected designs will be processed at IHP pilot line facility (clean room). This process takes around 4 to 6 months depending on the technology.
+
+7. IHP, as the owner of the samples, will store it in IHP Open Chip Depot. In order to promote sustainability and transparency of the results the designer or literally anyone can rent the sample for joint evaluation for a limited amount of time. The terms and conditions of this procedure are described in this [`document`](https://ihp-open-ip.readthedocs.io/en/latest/_downloads/c82c58426246cc84f3bbce282975b255/samples.rtf)
+
+8. The period of joint evaluation by one person/group is limited to 2 years. The results obtained during this period should be uploaded to the respective repository under [IHP-Open-DesignLib](https://github.com/IHP-GmbH/IHP-Open-DesignLib) GitHub repository.
+
+9. Depending on the requirements, characterization can be done in scientific collaborations by the open community which may wish to use the designs for development and research projects.
+
+
+## Criteria for selection of designs submitted by open source community: [](https://ihp-open-ip.readthedocs.io/en/latest/\#criteria-for-selection-of-designs-submitted-by-open-source-community "Permalink to this heading")
+
+### Mandatory criteria for IP selection [](https://ihp-open-ip.readthedocs.io/en/latest/\#mandatory-criteria-for-ip-selection "Permalink to this heading")
+
+1. Completeness of IP data. The mandatory criteria is to provide design data together with open source license.
+
+2. The submitted design should fulfill the DRC (Design Rule Check) criteria.
+
+3. The maximum area below 2 mm2 preferred (larger designs only if area is available)
+
+4. Potential export restrictions
+
+
+### Additional criteria for IP selection [](https://ihp-open-ip.readthedocs.io/en/latest/\#additional-criteria-for-ip-selection "Permalink to this heading")
+
+1. First time submission (preferred)
+
+2. Design should use tools supported by IHP open PDK
+
+3. For SG13G2 Runs designs using SiGe (preferred)
+
+4. Documentation quality
+
+5. Uniqueness, not yet seen designs (i.e. if there were no ADCs before, an ADC design would get a higher point)
+
+6. Area Utilization (designs that make more use of the padframe are preferred)
+
+
+Check out the [Submission process using github pull requests](https://ihp-open-ip.readthedocs.io/en/latest/submission.html) section for the information on how to submit a new design to the repsitory.
+
+Note
+
+This project is under active development.
+
+> DesignLib documentation
+>
+> - [Submission process using github pull requests](https://ihp-open-ip.readthedocs.io/en/latest/submission.html)
+> - [Files and directories](https://ihp-open-ip.readthedocs.io/en/latest/files.html)
+> - [OpenROAD-flow-scripts flow tutorial](https://ihp-open-ip.readthedocs.io/en/latest/orfs.html)
+
+#### Contents [](https://ihp-open-ip.readthedocs.io/en/latest/\#contents "Permalink to this heading")
+
+Versions**[latest](https://ihp-open-ip.readthedocs.io/en/latest/)**On Read the Docs[Project Home](https://app.readthedocs.org/projects/ihp-open-ip/?utm_source=ihp-open-ip&utm_content=flyout)[Builds](https://app.readthedocs.org/projects/ihp-open-ip/builds/?utm_source=ihp-open-ip&utm_content=flyout)Search
+
+* * *
+
+[Addons documentation](https://docs.readthedocs.io/page/addons.html?utm_source=ihp-open-ip&utm_content=flyout) ― Hosted by
+[Read the Docs](https://about.readthedocs.com/?utm_source=ihp-open-ip&utm_content=flyout)

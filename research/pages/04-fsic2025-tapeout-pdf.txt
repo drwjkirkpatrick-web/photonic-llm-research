@@ -1,0 +1,404 @@
+https://wiki.f-si.org/images/5/50/FSiC2025_TapeOut.pdf
+
+## One year of experience with IHP OpenMPW shuttles: a review
+
+Krzysztof Herman
+
+Free Silicon Conference 2025
+
+Projects: BMFTR -> FMD-QNC (16ME0831)
+
+---
+
+## Table of contents
+
+Submission’s review
+
+Future activities
+
+---
+
+## Motivations
+
+### [Image: Image24] Validation of the PDK and design flows
+
+### [Image: Image24] Fostering a high quality education in the field of microelectronics
+
+### [Image: Image24] Involving external people to build an ecosystem around IHP-Open-PDK initiative
+
+your/IHP-Open_ DesignLib Submission IHP-GmbH/IHP- Open_DesignLib Evaluation & Selection Final design locked Processing at IHP pilot line IHP Open Chip Depot Sample Sharing Beginning of the development Submission date Automatic tests Tape Out Date Production ends Joint evaluation ends
+
+| Tape In date Technology | 10-May-24 SG13G2 | 11-Nov-24 SG13CMOS | 22-Nov-24 SG13G2 | 7-Apr-25 SG13G2 | 9-May-25 SG13G2 | 18-Jul-25 SG13G2 | 15-Sep-25 SG13CMOS |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Area available [sq mm] | 10 | 220 | 20 | 140 | 30 | 30 | 220 |
+
+Open PDKs
+
+OPEN SOURCE
+EDA DEVELOPMENT
+CYCLE
+
+Open Tools
+
+Open Designs
+
+---
+
+## Submission’s snapshot
+
+|  | Analog | Digital | RF | Mixed | Test structures | Total |
+| --- | --- | --- | --- | --- | --- | --- |
+| May-24 | 1 | 2 |  | 1 | 1 | 5 |
+| Nov-24 | 3 | 5 |  | 1 | 2 | 11 |
+| Dec-24 | 5 |  |  |  | 4 | 9 |
+| Apr-25 | 1 | 7 | 12 |  | 2 | 22 |
+| May-25 |  | 1 | 13 |  |  | 14 |
+
+[Image: Image24] Many contributions were submitted as a first tape out experience
+
+[Image: Image24] All RF designs were the first trailas using open-source approach
+
+[Image: Image24] We had contributions from the following countries: Germany, Swiss, Austria, France, 
+Chile, Brasil, USA, Lithuania, Bangladesh, India, Pakistan, Japan, UK
+[Image: Image16]
+
+[Image: Image24] 60+ designs submitted up to the moment
+
+---
+
+## May-2024
+
+[Image: Image24] First submissions using github platform
+
+[Image: Image24] First iterations and attempts to complete full flow
+
+SAR ADCs
+
+Elem-RV
+
+Basilisk
+
+LDO + Pass gates
+
+TELENET
+
+Basilisk
+Made 100% with
+Yoyas & Oenroad
+Philippe Sauter
+Thomas Benz
+Paul Scheffler
+Beat Muneim
+Zerun Jiang
+Frank K. Gurkaynak
+Luca Benni
+202405
+ETH zürich
+DZ
+Universität Zürich
+Deutsche Akademie für Musik
+
+Multi finger LV MOS
+
+100 µm
+
+---
+
+## Novemer-2024
+
+AES masker/unmasked
+
+Buck converter
+
+diff_amplifier
+
+## Canelos Workshop
+
+mmW_detector
+
+MartIn
+
+Arlet 6502
+
+I2c-gpio-expander
+
+CryoChip
+
+SRAM test cells
+
+7/2/2025
+www.ihp-microelectronics.com | © IHP all rights reserved FSiC-2025
+6
+
+---
+
+## December-2024
+
+[Image: Image24] Dominated by one person Oliver M. a.k.a **olisnr**
+
+[Image: Image24] single ended lowpower amplifier
+
+[Image: Image24] dual input differential low power amplifier
+
+[Image: Image24] differential lowpower amplifier
+
+-0 shunt-regulator 3.3V
+
+[Image: Image24] test-structure for RPPD matching
+
+[Image: Image24] a sg13g2 transistor (if nothing else is working, we get at least a transistor :))
+
+[Image: Image24] open, short & load (pad calibration)
+
+100 μm
+
+---
+
+## April-2025 – RF begins
+
+97 GHz TIA
+
+NSL
+
+160 GHz LNA
+
+DC to 130 GHz TIA 4-way 180 GHz PA
+
+Active L VCO
+
+NGL
+
+5GHz Mixer
+
+GPS LNA
+
+BG - Vref
+
+7/3/2025
+
+C1
+
+40 GHz LN TIA
+
+A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+
+6502 cpu
+
+NCL
+
+100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+
+ElemRV-N
+
+ABCSC
+
+I2c-gpio-expander
+
+Greyhound
+
+[1087/1146/1092/1094/1096] [1087/1146/1092/1094/1096] [1087/1146/1092/1094/1096] [1087/1146/1092/1094/1096]
+
+Greyhound
+
+www.ihp-microelectronics.com | © IHP all rights reserved FSiC-2025
+
+...
+
+---
+
+## April-2025
+
+## - RF begins
+
+| Frequency in Hz | S11 (S Parameter in dB) | S21 (S Parameter in dB) | S22 (S Parameter in dB) |
+| --- | --- | --- | --- |
+| 0 | -5.2 | 11.0 | 0 |
+| 20G | -5.8 | 11.0 | -19.8 |
+| 40G | -7.0 | 11.2 | -16.8 |
+| 60G | -9.2 | 11.2 | -14.2 |
+| 80G | -11.8 | 10.9 | -12.6 |
+| 100G | -12.6 | 10.4 | -12.0 |
+| 120G | -11.0 | 9.2 | -11.0 |
+| 140G | -9.6 | 7.0 | -8.6 |
+| 160G | -8.6 | 4.6 | -7.8 |
+| 180G | -7.8 | 2.8 | -7.6 |
+| 200G | -7.2 | 1.2 | -7.3 |
+
+---
+
+## May-2025 RF continues
+
+207 GHz LNA
+
+NEL
+
+Cascode LNA 107 GHz
+
+Broadband amp
+
+D band power detector
+
+HBT VCO + RO
+
+HBT LP amp
+
+padfill
+
+VCC 2.5 V
+VCC 2.5 V
+VCC 2.6 V
+RF IN
+NX=9
+NX=9
+NX=9
+RF OUT
+VBB .96V
+VBB .96V
+NX=10
+NX=10
+VBB .95V
+
+180 GHz PA 8 way
+
+```plm
+
+LNA 2.45 GHz
+
+MEMS Sensor
+MEMS Sensor
+MEMS Sensor
+
+---
+
+## The future – Joint Evaluation
+
+[Image: Image24] Receiving your own silicon is just one milestone—it doesn’t mean the development cycle is complete.
+
+[Image: Image24] The samples/wafers from free OpenMPW will be stored at IHP
+
+[Image: Image24] Anybody can rent chips for mesurments
+
+[Image: Image24] Silicon cross validation as research good practices
+
+[Image: Image24] Verified IP can become part of an open-source design library
+
+[Image: Image24] **How to organize the measurement to balance the load of the measurements lab ?**
+
+[Image: Image24] **How to organize the data processing ?**
+
+Open PDKs
+OPEN SOURCE
+EDA DEVELOPMENT
+CYCLE
+Open Tools
+Open Designs
+
+→
+→
+→
+
+| Current noise spectral density $I_n(f)$ [A²/Hz] |
+| --- |
+| Bias current $l_P$ steps |
+| measured $l_P = 50u$ |
+| measured $l_P = 100u$ |
+| measured $l_P = 200u$ |
+| measured $l_P = 500u$ |
+| ngspice $l_P = 50u$ |
+| ngspice $l_P = 100u$ |
+| ngspice $l_P = 200u$ |
+| ngspice $l_P = 500u$ |
+| Xyce $l_P = 50u$ |
+| Xyce $l_P = 100u$ |
+| Xyce $l_P = 200u$ |
+| Xyce $l_P = 500u$ |
+
+---
+
+## The future – European Chip Design Platform with open-source
+
+-0 Chips JU initiative
+
+[Image: Image24] Cloud based design environment with EDA tools, flows and IP’s
+
+[Image: Image24] Open source is part of the platform: Analog, RF, AMS, Digital and Photonics 
+related tools, flows
+
+[Image: Image24] Open-source design library: open source IP’s
+
+DCT
+
+DET
+
+DET
+
+DET
+
+EuroCDP
+
+DET call is open right now – ChipFlow will apply so contact Rob Taylor for more details
+
+```qrcode
+
+---
+
+**The future - Low cost MPW**
+
+### In order to maintain open source MPW IHP plans to have two OpenMPW runs per year
+
+2
+[Image: Image24] SG13CMOS – CMOS only run with AL BEOL where price „P” in EUR is calculated based on total area (mm ) „A” booked
+
+$$
+{}_{n}\bar{\mathsf{P}}^{\prime\prime}
+$$
+
+$$
+,,A^{\prime\prime}
+$$
+
+$$
+P=\begin{cases}\quad-&if\quad A<100\\150000/A&if\quad100\leq A\leq150\\\quad1000&if\quad A>150\end{cases}
+$$
+
+[Image: Image24] SG13G2 – fully featured G2 with AL BEOL at approx. 2800 EUR/mm<sup>2</sup>
+
+**The above mentioned prices refer to the open-source designs, where all the views are compatible with the open source** 
+**EDA tools.**
+
+**For customers who do not wish to disclose their IP, we offer participation in the OpenMPW program at a 20% discount off 
+the regular price, as the wafers can be shared with other customers.**
+
+### The turn around processing time is approx. 6 months for CMOS - 8 months for BiCMOS
+
+**The typical offer includes 20 bare die samples. Packaging will be offered on request (additional fee can be applied)**
+**The first run can take place 24-th Nov 2025 (CMOS)**
+[Image: Image16]
+
+---
+
+## Acknowledgements
+
+To BMFTR -> FMD-QNC (16ME0831) https://www.elektronikforschung.de/projekte/fmd-qnc
+
+To our team at IHP
+
+Wladek Christian Wladek Dietmar Rene Vinayak Bhakti Frank Christian Bhakti Simone Bhakti Tony Heike Inesa Heike Inesa Farabi Farabi Melik Sergei Prabhat Sergei Former Melik Farabi Philipp Alexey Philipp Anton Phillip Anna Nicol Simone Tony Wladek Dietmar Dietmar Prabhat Janette Dietmar Alexey Frank Anton Phillip Anna Nicol Simone Tony Wladek Dietmar Dietmar Prabhat Janette Dietmar Alexey Frank Anton Phillip Anna Nicol Simone Tony Wladek Dietmar
+
+Join our team:
+
+-open positions
+
+-student’s internship
+
+To all members of the open-source community who have supported and contributed our initiatives
+
+---
+
+Thank you for your attention!
+
+IHP GmbH – Innovations for High Performance Microelectronics
+Im Technologiepark 25
+15236 Frankfurt (Oder)
+Tel.: +49 (0) 335 5625 380
+E-Mail: herman@ihp-microelectronics.com

@@ -1,0 +1,63 @@
+https://www.ai-market-watch.com/news/phonova-sends-server-and-edge-optical-computing-chips-for-fabrication-3dwvjz
+
+[Skip to main content](https://www.ai-market-watch.com/news/phonova-sends-server-and-edge-optical-computing-chips-for-fabrication-3dwvjz#main-content)
+
+[Back to News](https://www.ai-market-watch.com/news)
+
+![Phonova sends server and edge optical computing chips for fabrication](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSPJC4N2-9iIjD726MX9yu6CZU9VFHRenZxyaWVmdeGTJYLfbrjUO8cCDzHI6PXALR-shM2LNCPrwIUAPVIzMe4TBlFL75zZs9Yr9iEDhbb4zV&s)
+
+[Technology](https://www.ai-market-watch.com/news/category/technology)
+
+November 26, 2026
+
+2 min read
+
+# Phonova sends server and edge optical computing chips for fabrication
+
+> The fabrication submissions add a new optical accelerator contender, but its performance and commercial impact remain unverified.
+
+Novelty●●●Significance●●●
+
+AI Infra · Player MapSilicon Substrate
+
+![PHONOVA](https://sgogyjibcpuwvlxvxzow.supabase.co/storage/v1/object/public/company-logos/phonova-phonovatech-com.png)
+
+[PHONOVA](https://www.ai-market-watch.com/company/phonova)
+
+AI Chips / Semiconductors
+
+[View Company Profile](https://www.ai-market-watch.com/company/phonova)
+
+Phonova sends server and edge optical computing chips for fabrication
+
+Phonova has sent the first versions of chips for its Zhulong OPU-08 server accelerator and Xuanjian TOCU-07 edge device for fabrication, RFID World reports. The company describes the OPU-08 as a PCIe accelerator card for large-scale AI inference matrix operations, with a 256-by-256 computing core and a claimed 150 TOPS. The TOCU-07 targets low-power devices and has a 128-by-128 core and a claimed 100 TOPS. The report says Phonova plans to introduce deployable products within six months.
+
+The designs place Phonova among companies exploring optical computing as an alternative way to handle AI inference workloads. Its proposed architecture combines interference and diffraction modules and aims to reduce optical-to-electrical conversion during computation. The PCIe card format could let customers evaluate the server accelerator within existing systems. However, the reported specifications are design claims; the article says performance still needs testing after the fabricated chips return.
+
+For builders and investors, the next evidence is whether returned chips can deliver useful accuracy and efficiency under real workloads. Phonova says its calibration module can reduce matrix-computation error to 10^-6, but the report does not provide independent test results. It also says the company completed five seed financing rounds within six months, including a recent round of several hundred million yuan, to support chip development, fabrication, hiring, and partnerships. Phonova targets a general-purpose photonic processor prototype for training and inference by late 2027 or early 2028.
+
+## \#AIInfrastructure \#OpticalComputing \#AIChips \#Inference \#Photonics
+
+#Phonova#optical computing#AI inference#photonic chips
+
+Like [Explore PHONOVA](https://www.ai-market-watch.com/company/phonova) [Read Original](https://www.rfidworld.com.cn/news/2611_D8F878E80F4D4C39.html) Share
+
+Based on AI Infra · Player Map
+
+2. 1d agoPhonova sends server and edge optical computing chips for fabrication · THIS ARTICLE
+
+3. [1mo agoNVIDIA opens Vera Rubin rack designs for denser AI data centersNVIDIA](https://www.ai-market-watch.com/news/nvidia-unveils-vera-rubin-rack-design-with-800v-power-and-optical-interconnects--xl9jb7)
+4. [1mo agoMicrosoft plans multigigawatt Maia deployment from 2027 with inference-focused Maia 300Microsoft](https://www.ai-market-watch.com/news/microsoft-plans-to-scale-maia-ai-chip-deployment-from-2027-5btp96)
+5. [1mo agoMicrosoft announces Maia 300, targeting primary inference role in 2027Microsoft](https://www.ai-market-watch.com/news/microsoft-rolls-out-maia-300-ai-chip-to-reduce-reliance-on-nvidia-gpus-r1do68)
+
+### More news from PHONOVA
+
+Stay updated with the latest news and announcements from PHONOVA.
+
+[View all PHONOVA news](https://www.ai-market-watch.com/news/company/phonova)
+
+### Discover AI Startups
+
+Explore 5,000+ AI companies with VC-grade analysis, funding data, and investment insights.
+
+[Explore Dashboard](https://www.ai-market-watch.com/dashboard)

@@ -1,0 +1,60 @@
+{
+ "date": "2026-11-27",
+ "sweep": "Parent feasibility scan (Hermes main session), pre-dossier",
+ "target": "Spark-X2.5/2.6 series (SparkLLM / XHToken) - 1.7B and 4B open-weight models, Apache 2.0",
+ "given_user_measured": {
+  "spark_x25_4b_jetson": "Q4_K_M, 14.4 tok/s, 12/12 tests, BFCL 90.4%",
+  "jetson_net_power": "11.30 W (solar test rig)"
+ },
+ "headline_findings": [
+  {
+   "fact": "Q.ANT NPU Gen 2+ unveiled at SC26 (Nov 17, 2026); whitepaper with AMD: ~1B-param LLM inference on Instinct MI210 + Q.ANT photonic accelerator; commercial systems H2 2027",
+   "url": "https://qant.com/"
+  },
+  {
+   "fact": "Lumai Iris (Apr 2026): claimed first optical system for real-time billion-param LLM inference (Llama 3.1 8B/70B), up to 90% lower energy; early card spec ~8,000 INT8 TOPS, ~500 W, PCIe",
+   "url": "https://aiwiki.ai/wiki/lumai"
+  },
+  {
+   "fact": "OLIX (formerly Flux Computing, London): $220M Feb 2026 at $1B; $312M Series B Aug 2026 at $3.3B; DX-1 targets decode stage of 100B+ models; SRAM + photonics instead of HBM",
+   "url": "https://www.readsignal.io/article/olix-photonic-otpu-hbm-inference-economics-2026"
+  },
+  {
+   "fact": "Neurophos: $110M Series A Jan 2026 (Gates Frontier, M12); metasurface modulator OPU; Tulkas T100 claimed 470 PFLOPS FP4; production mid-2028; prefill focus",
+   "url": "https://techcrunch.com/2026/01/22/from-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing/"
+  },
+  {
+   "fact": "PHONOVA (Shanghai, founded 2026): Zhulong OPU-08 planned PCIe (256x256, 150 TOPS); Xuanjian TOCU-07 planned edge (128x128, 100 TOPS)",
+   "url": "https://www.ai-market-watch.com/company/phonova"
+  },
+  {
+   "fact": "MZI mesh survey (in LightCode paper): median integrated MZI mesh 0.3-3 pJ/MAC, ~6-bit effective precision across >20 tapeouts; broadcast-and-weight microring array 7.3 TOPS/mm2, 0.2 pJ/MAC at 25 Gb/s",
+   "url": "https://arxiv.org/abs/2509.16443"
+  },
+  {
+   "fact": "IHP OpenMPW: FREE shuttles for open-source (Apache 2.0, published on IHP GitHub); SG13G2 130nm SiGe BiCMOS + SG13CMOS; ~2 runs/yr; turnaround 6-8 months; samples stored at IHP, rent/buy; non-free ~2800 EUR/mm2",
+   "url": "https://wiki.f-si.org/images/5/50/FSiC2025_TapeOut.pdf"
+  },
+  {
+   "fact": "IHP photonics: SG25H7_EPIC monolithic photonic BiCMOS (0.25um CMOS + HBT ft/fmax >350/>500 GHz + full C/O-band photonic set + Ge photodiodes f3dB >110 GHz) at 9000 EUR/mm2 non-commercial (2026 price list)",
+   "url": "https://www.ihp-microelectronics.com/services/research-and-prototyping-service/mpw-prototyping-service/schedule-price-list"
+  },
+  {
+   "fact": "CORNERSTONE 220nm SOI MPW: smallest block 5.5 x 4.9 mm passive 8,875 GBP; with heaters 14,700 GBP; active 34,500 GBP; 50% off UK universities/SMEs; up to 6 calls/yr; MPW#51 launches March 2027",
+   "url": "https://cornerstone.sotonfab.co.uk/mpw/mpw-schedule-costs/"
+  },
+  {
+   "fact": "Tiny Tapeout / ChipFoundry shuttles (SKY26d/e, GF26c, IHP templates, ChipIgnite CI2612 tapeout Dec 7 2026) - no integrated photonics available",
+   "url": "https://chipfoundry.io/"
+  },
+  {
+   "fact": "Individual solo tapeout of optical analog front end (TIA + MZM driver) on IHP SG13G2 OpenMPW shuttle targeting Oct 2026",
+   "url": "https://github.com/v-er/800G-EPCD"
+  },
+  {
+   "fact": "Spark-X2.6-4B released ~1 month before scan (q4_k_m 3.5GB, 1M context on Ollama); Spark-X2.6-1.7B also out",
+   "url": "https://ollama.com/SparkLLM/Spark-X2.6-4B"
+  }
+ ],
+ "feasibility_verdict": "Standalone photonic chip running 4B Spark end-to-end: not hobby-feasible ($100M+ startup territory, first silicon 2027-2028). Hybrid photonic tile + digital host: credible target; Q.ANT demonstrated the pattern at ~1B params. Free path: IHP OpenMPW electronic companion die (drivers/TIAs/heater DACs/ADC) + simulation; actual photonics fab is the cost cliff (>= 8,875 GBP / 9,000 EUR per mm2)."
+}

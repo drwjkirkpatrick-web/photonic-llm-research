@@ -1,0 +1,154 @@
+https://tinytapeout.com/
+
+[navigation](https://tinytapeout.com/#)
+
+# From idea to chip design in minutes!
+
+Tiny Tapeout makes it more accessible than ever to get your designs manufactured on a real chip!
+Read how it works [here](https://www.techrxiv.org/users/799365/articles/1165896-tiny-tapeout-a-shared-silicon-tapeout-platform-accessible-to-everyone).
+
+# Our open shuttles
+
+SKY26d
+
+Closes in
+
+SKY26d Closes in
+
+3
+
+DAYS
+
+02
+
+HOURS
+
+26
+
+MINS
+
+07
+
+SECS
+
+[Tiles\\
+0% left\\
+\\
+Subsidized PCBs\\
+0% left](https://app.tinytapeout.com/shuttles/ttsky26d)
+
+SKY26e
+
+Closes in
+
+SKY26e Closes in
+
+3
+
+DAYS
+
+02
+
+HOURS
+
+26
+
+MINS
+
+07
+
+SECS
+
+[Tiles\\
+14% left\\
+\\
+Subsidized PCBs\\
+0% left](https://app.tinytapeout.com/shuttles/ttsky26e)
+
+GF26c
+
+Closes in
+
+GF26c Closes in
+
+10
+
+DAYS
+
+02
+
+HOURS
+
+26
+
+MINS
+
+07
+
+SECS
+
+[Tiles\\
+0% left\\
+\\
+Subsidized PCBs\\
+81% left](https://app.tinytapeout.com/shuttles/ttgf26c)
+
+# Get started
+
+- If you’re new to digital design - start by taking some of our [lessons here](https://tinytapeout.com/digital_design/).
+- Then create your own design with the [basic Wokwi template](https://wokwi.com/projects/354858054593504257), [advanced Wokwi template](https://wokwi.com/projects/419323243133324289) or for advanced users, [an HDL](https://tinytapeout.com/hdl/).
+- See what other people are making by [taking a look at what was submitted on our previous shuttles](https://tinytapeout.com/chips/).
+- For help and support, check the [FAQ](https://tinytapeout.com/faq/) and [join the fast & friendly conversations on Discord](https://discord.gg/qZHPrPsmt6).
+
+# Get your submission ready
+
+# Submission templates
+
+- [IHP Wokwi submission template](https://github.com/TinyTapeout/ttihp-wokwi-template)
+- [IHP Verilog submission template](https://github.com/TinyTapeout/ttihp-verilog-template)
+- [SKY Wokwi submission template](https://github.com/TinyTapeout/ttsky-wokwi-template)
+- [SKY Verilog submission template](https://github.com/TinyTapeout/ttsky-verilog-template)
+- [SKY Analog submission template](https://github.com/TinyTapeout/ttsky-analog-template)
+- [GF Wokwi submission template](https://github.com/TinyTapeout/ttgf-wokwi-template)
+- [GF Verilog submission template](https://github.com/TinyTapeout/ttgf-verilog-template)
+
+# Submit your design
+
+- Pricing depends on the size of your design, the shuttle you use and whether its analog or digital.
+- Use the [calculator to check current prices](https://app.tinytapeout.com/calculator?tiles=1&pcbs=1).
+- Early bird prices offer an opportunity for you to tapeout at a lower cost. Early bird prices are limited per shuttle, and are only available to individuals.
+- By making an order, you agree to our [terms of service](https://tinytapeout.com/terms/).
+
+[Submit your design](https://app.tinytapeout.com/projects/create)
+
+# Proud winners of…
+
+“Tiny Tapeout is [widely considered indispensable for modern IC design education](https://awards.europeanopensource.academy/awardees-2026/Matthew%20Venn)”.
+
+# Sign up
+
+Sign up to the mailing list for the latest news, and to make sure you don’t miss your chance to submit a design on the next Tiny Tapeout shuttle.
+
+Email Address \*
+
+# Our customers
+
+[University of California, Santa Cruz](https://www.linkedin.com/feed/update/urn:li:activity:7127152173037080576/) [San Jose State University](https://www.linkedin.com/feed/update/urn:li:activity:7126369564975607808/) [Johannes Kepler University Linz](https://www.jku.at/en) [Oklahoma State](https://go.okstate.edu/) [Latin Practice](https://web.archive.org/web/20250114171125/https://latinpractice.com/) [NYU](https://www.nyu.edu/) [Digital University Kerala](https://duk.ac.in/) [New York Institute of technology](https://www.nyit.edu/) [Hochschule Rheinmain](https://www.hs-rm.de/de/) [Carnegie Mellon University](https://www.cmu.edu/) [University of Würzburg](https://www.informatik.uni-wuerzburg.de/ce/hall-of-chips/) [Danmarks Tekniske Universitet](https://www.dtu.dk/) [Wright State University](https://www.wright.edu/) [UC San Diego](https://ucsd.edu/) [Graz University of Technology](https://www.tugraz.at/) [University of Salerno, Fisciano](https://www.linkedin.com/feed/update/urn:li:activity:7302956712246808577/) [Linköping University](https://liu.se/en)
+
+# Testimonials
+
+> Just made a 4-bit barrel shifter by using this [http://tinytapeout.com](https://tinytapeout.com/) toolkit. It’s quick and fun to use. The GDS even generated within minutes. Everyone should try this.
+
+> Thank you for doing it - I always wanted to join these OpenMPW shuttles, but never felt ready for it. Tiny Tapeout provided a way for me to get in, while only spending 2 evening of effort on my end. That’s amazing!
+
+> Just yesterday, I was dreaming of a tapeout cooperative, and it turns out to exist. Thanks to you all!! Looking forward to TT05!
+
+See what [people are saying about Tiny Tapeout](https://twitter.com/search?q=tinytapeout)!
+
+* * *
+
+Built at 2026-11-27T11:42:34Z,
+commit sha
+[20ddadd8](https://github.com/TinyTapeout/tinytapeout_www/tree/20ddadd83080ca804fe4b5e396e94ef4e86d1d4f).
+
+[News](https://tinytapeout.com/news/ "News")

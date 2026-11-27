@@ -1,0 +1,809 @@
+https://techcrunch.com/2026/01/22/from-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing/
+
+[Skip to content](https://techcrunch.com/2026/01/22/from-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing/#wp--skip-link--target)
+
+![A picture of a rack of Neurophos' optical processing units meant for AI inferencing tasks.](https://techcrunch.com/wp-content/uploads/2026/01/Neurophos-OPU-Server.avif?w=1024)**Image Credits:** Neurophos
+
+[Fundraising](https://techcrunch.com/category/fundraising/)
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F&text=From+invisibility+cloaks+to+AI+chips%3A+Neurophos+raises+%24110M+to+build+tiny+optical+processors+for+inferencing&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F&title=From+invisibility+cloaks+to+AI+chips%3A+Neurophos+raises+%24110M+to+build+tiny+optical+processors+for+inferencing&summary=Neurophos+is+taking+a+crack+at+solving+the+AI+industry%27s+power+efficiency+problem+with+an+optical+chip+that+uses+a+composite+material+to+do+the+math+required+in+AI+inferencing+tasks.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F&title=From+invisibility+cloaks+to+AI+chips%3A+Neurophos+raises+%24110M+to+build+tiny+optical+processors+for+inferencing)[Share over Email](mailto:?subject=From+invisibility+cloaks+to+AI+chips%3A+Neurophos+raises+%24110M+to+build+tiny+optical+processors+for+inferencing&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F)[Copy Share Link](https://techcrunch.com/2026/01/22/from-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing/)
+
+# From invisibility cloaks to AI chips: Neurophos raises $110M to build tiny optical processors for inferencing
+
+[Ram Iyer](https://techcrunch.com/author/ram-iyer/)
+
+7:00 AM PST · January 22, 2026
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F&text=From+invisibility+cloaks+to+AI+chips%3A+Neurophos+raises+%24110M+to+build+tiny+optical+processors+for+inferencing&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F&title=From+invisibility+cloaks+to+AI+chips%3A+Neurophos+raises+%24110M+to+build+tiny+optical+processors+for+inferencing&summary=Neurophos+is+taking+a+crack+at+solving+the+AI+industry%27s+power+efficiency+problem+with+an+optical+chip+that+uses+a+composite+material+to+do+the+math+required+in+AI+inferencing+tasks.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F&title=From+invisibility+cloaks+to+AI+chips%3A+Neurophos+raises+%24110M+to+build+tiny+optical+processors+for+inferencing)[Share over Email](mailto:?subject=From+invisibility+cloaks+to+AI+chips%3A+Neurophos+raises+%24110M+to+build+tiny+optical+processors+for+inferencing&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F)[Copy Share Link](https://techcrunch.com/2026/01/22/from-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing/)
+
+Twenty years ago, a Duke University professor, [David R. Smith](https://en.wikipedia.org/wiki/David_R._Smith_(physicist)), used artificial composite materials called “ [metamaterials](https://en.wikipedia.org/wiki/Metamaterial)” to make a [real-life invisibility cloak](https://phys.org/news/2005-12-david-smith-descartes-award-material.html). While this cloak didn’t really work like Harry Potter’s, exhibiting limited ability to conceal objects from the light of a single microwave length, those advances in material science did eventually trickle down to electromagnetism research.
+
+Today, Austin-based [Neurophos](https://www.neurophos.com/), a photonics startup spun out of Duke University and [Metacept](https://metaceptsystem.com/) (an incubator run by Smith), is taking that research further to solve what may be the biggest problem facing AI labs and hyperscalers: how to scale computing power while keeping power consumption in check.
+
+The startup has come up with a “metasurface modulator” with optical properties that enable it to serve as a [tensor core processor](https://modal.com/gpu-glossary/device-hardware/tensor-core) for doing matrix vector multiplication — math that is at the heart of a lot of AI work (particularly inferencing), currently performed by specialized GPUs and TPUs that use traditional silicon gates and transistors. By fitting thousands of these modulators on a chip, Neurophos claims, its “optical processing unit” is significantly faster than the silicon GPUs currently used en masse at AI data centers, and far more efficient at inferencing (running trained models), which can be a fairly expensive task.
+
+To fund the development of its chips, Neurophos has just raised $110 million in a Series A round led by Gates Frontier (Bill Gates’ venture firm), with participation from Microsoft’s M12, Carbon Direct, Aramco Ventures, Bosch Ventures, Tectonic Ventures, Space Capital, and others.
+
+Now, [photonic chips are nothing new](https://techcrunch.com/2023/04/21/light-powered-ai-chips-future/). In theory, photonic chips offer higher performance than traditional silicon because light produces less heat than electricity, it can travel faster, and is far less susceptible to changes in temperature and electromagnetic fields.
+
+But optical components tend to be much larger than their silicon counterparts, and can be difficult to mass-produce. And they also need converters to transform data from digital to analog and back, which can be large and take up a lot of power.
+
+Neurophos, however, posits that the metasurface it has developed can solve all of those problems in one swoop because it is about “10,000 times” smaller than traditional optical transistors. The small size, the startup claims, enables it to fit thousands of units on a chip, which results in far more efficiency than traditional silicon because the chip can do many more calculations at once.
+
+Why the data center you dread might never even be built \| Equity Podcast
+
+0 seconds of 31 minutes, 45 secondsVolume 0%
+
+Press shift question mark to access a list of keyboard shortcuts
+
+Keyboard ShortcutsEnabledDisabled
+
+Shortcuts Open/Close/ or ?
+
+Play/PauseSPACE
+
+Increase Volume↑
+
+Decrease Volume↓
+
+Seek Forward→
+
+Seek Backward←
+
+Captions On/Offc
+
+Fullscreen/Exit Fullscreenf
+
+Mute/Unmutem
+
+Decrease Caption Size-
+
+Increase Caption Size\+ or =
+
+Seek %0-9
+
+Live
+
+00:00
+
+31:45
+
+31:45
+
+This video file cannot be played.(Error Code: 232011)
+
+“When you shrink the optical transistor, you can do way more math in the optics domain before you have to do that conversion back to the electronics domain,” Dr. Patrick Bowen, CEO and co-founder of Neurophos, told TechCrunch. “If you want to go fast, you have to solve the energy efficiency problem first. Because if you’re going to take a chip and make it 100 times faster, it burns 100 times more power. So you get the privilege of going fast after you solve the energy efficiency problem.”
+
+The result, Neurophos claims, is an optical processing unit that can wildly outperform Nvidia’s B200 AI GPU. The startup [says](https://11549dc2-0dc9-4363-9a47-d257d2a497cc.filesusr.com/ugd/79aa3c_85cd1a5477d44f4fa0e423c03ad0746c.pdf?index=true) its chip can run at 56 GHz, yielding a peak 235 Peta Operations per Second (POPS) and consuming 675 watts, compared to the B200, which can deliver 9 POPS at 1,000 watts.
+
+Bowen says Neurophos has already signed multiple customers (though he declined to name any), and companies including Microsoft are “looking very closely” at the startup’s products.
+
+Still, the startup is entering a crowded market that’s dominated by Nvidia, the world’s [most valuable public company](https://techcrunch.com/2025/10/29/nvidia-becomes-first-public-company-worth-5-trillion/), whose products have more or less underpinned the entire AI boom. There are also other companies working on photonics, though some, like Lightmatter, have [pivoted](https://venturebeat.com/2020/08/17/photonics-startup-lightmatter-details-p1-its-ai-optical-accelerator-chip/) to focusing on interconnects. And Neurophos is still a few years away from production, expecting its first chips to hit the market by mid-2028.
+
+But Bowen is confident the performance and efficiency advances provided by its metasurface modulators will prove a sufficient moat.
+
+“What everyone else is doing is, and this includes Nvidia, in terms of the fundamental physics of the silicon, it’s really evolutionary rather than revolutionary, and it’s tied to the progress of TSMC. If you look at the improvement of TSMC nodes, on average, they improve in energy efficiency about 15%, and that takes a couple years,” he said.
+
+“Even if we chart out Nvidia’s improvement in architecture over the years, by the time we come out in 2028, we still have massive advantages over everyone else in the market because we’re starting with a 50x over Blackwell in both energy efficiency and raw speed.”
+
+And to address the mass-manufacturing issues optical chips have traditionally faced, Neurophos says its chips can be made with standard silicon foundry materials, tools, and processes.
+
+The fresh funding will be used for the development of the company’s first integrated photonic compute system, including data center-ready OPU modules, a full software stack, and early-access developer hardware. The company is also opening a San Francisco engineering site and expanding its HQ in Austin, Texas.
+
+“Modern AI inference demands monumental amounts of power and compute,” Dr. Marc Tremblay, corporate vice president and technical fellow of core AI infrastructure at Microsoft, said in a statement. “We need a breakthrough in compute on par with the leaps we’ve seen in AI models themselves, which is what Neurophos’ technology and high-talent density team is developing.”
+
+Topics
+
+[AI](https://techcrunch.com/category/artificial-intelligence/), [Fundraising](https://techcrunch.com/category/fundraising/), [Hardware](https://techcrunch.com/category/hardware/), [M12](https://techcrunch.com/tag/m12/), [metamaterials](https://techcrunch.com/tag/metamaterials/), [Neurophos](https://techcrunch.com/tag/neurophos/), [photonics](https://techcrunch.com/tag/photonics/), [Startups](https://techcrunch.com/category/startups/)
+
+_When you purchase through links in our articles, [we may earn a small commission](https://techcrunch.com/techcrunch-affiliate-monetization-standards/). This doesn’t affect our editorial independence._
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F&text=From+invisibility+cloaks+to+AI+chips%3A+Neurophos+raises+%24110M+to+build+tiny+optical+processors+for+inferencing&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F&title=From+invisibility+cloaks+to+AI+chips%3A+Neurophos+raises+%24110M+to+build+tiny+optical+processors+for+inferencing&summary=Neurophos+is+taking+a+crack+at+solving+the+AI+industry%27s+power+efficiency+problem+with+an+optical+chip+that+uses+a+composite+material+to+do+the+math+required+in+AI+inferencing+tasks.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F&title=From+invisibility+cloaks+to+AI+chips%3A+Neurophos+raises+%24110M+to+build+tiny+optical+processors+for+inferencing)[Share over Email](mailto:?subject=From+invisibility+cloaks+to+AI+chips%3A+Neurophos+raises+%24110M+to+build+tiny+optical+processors+for+inferencing&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F01%2F22%2Ffrom-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing%2F)[Copy Share Link](https://techcrunch.com/2026/01/22/from-invisibility-cloaks-to-ai-chips-neurophos-raises-110m-to-build-tiny-optical-processors-for-inferencing/)
+
+![Ram Iyer](https://techcrunch.com/wp-content/uploads/2021/08/image.png?w=150)
+
+Ram Iyer
+
+Editor
+
+[Ram Iyer on Twitter](https://twitter.com/extrabrunch)[Ram Iyer on Linkedin](https://www.linkedin.com/in/iyerramkumar/)
+
+Ram is a financial and tech reporter and editor. He covered North American and European M&A, equity, regulatory news and debt markets at Reuters and Acuris Global, and has also written about travel, tourism, entertainment and books.
+
+You can contact or verify outreach from Ram by emailing [ram.iyer@techcrunch.com](mailto:ram.iyer@techcrunch.com).
+
+[View Bio](https://techcrunch.com/author/ram-iyer/)
+
+2027
+
+**San Francisco**
+
+**Get an Early Peek at the Next TechCrunch Disrupt**
+
+Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.
+
+**Sign up for our waitlist**
+
+[**Register Now**](https://techcrunch.com/events/techcrunch-disrupt/#h-join-the-disrupt-2027-waitlist)
+
+## Most Popular
+
+- ### [A month with the iPhone Duo has changed how I use my phone](https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/)
+
+
+
+
+
+  - [Sarah Perez](https://techcrunch.com/author/sarah-perez/)
+
+- ### [The canceled Tesla Cybertruck is the fastest-selling used truck in America](https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/)
+
+
+
+
+
+  - [Kirsten Korosec](https://techcrunch.com/author/kirsten-korosec/)
+
+- ### [1Password said hackers broke into its internal systems, but customer passwords are safe](https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/)
+
+
+
+
+
+  - [Zack Whittaker](https://techcrunch.com/author/zack-whittaker/)
+
+- ### [Figma employee sues, alleging company forced her to confront harassers](https://techcrunch.com/2026/11/23/figma-employee-sues-alleging-company-forced-her-to-confront-harassers/)
+
+
+
+
+
+  - [Dominic-Madori Davis](https://techcrunch.com/author/dominic-madori-davis/)
+
+- ### [Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/)
+
+
+
+
+
+  - [Sarah Perez](https://techcrunch.com/author/sarah-perez/)
+
+- ### [A tale of two Nvidias](https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/)
+
+
+
+
+
+  - [Anthony Ha](https://techcrunch.com/author/anthony-ha/)
+
+- ### [Startup sues Apple in India over tap-to-share contacts feature](https://techcrunch.com/2026/11/20/startup-sues-apple-in-india-over-tap-to-share-contacts-feature/)
+
+
+
+
+
+  - [Jagmeet Singh](https://techcrunch.com/author/jagmeet-singh/)
+
+Keep reading
+
+![](https://techcrunch.com/wp-content/uploads/2026/11/Jason_and_Lucia_17.117_b11r13mg5.jpg?w=1024)**Image Credits:** Rockstar Games
+
+[Gaming](https://techcrunch.com/category/gaming/)
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F26%2Fas-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F26%2Fas-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue%2F&text=Grand+Theft+Auto+VI+proves+why+efficiency+isn%E2%80%99t+a+virtue&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F26%2Fas-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue%2F&title=Grand+Theft+Auto+VI+proves+why+efficiency+isn%E2%80%99t+a+virtue&summary=On+the+same+day+that+Anthropic+entered+the+public+market%2C+a+painstakingly+human+video+game+became+one+of+most+successful+entertainment+launches+of+all+time.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F26%2Fas-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue%2F&title=Grand+Theft+Auto+VI+proves+why+efficiency+isn%E2%80%99t+a+virtue)[Share over Email](mailto:?subject=Grand+Theft+Auto+VI+proves+why+efficiency+isn%E2%80%99t+a+virtue&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F26%2Fas-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue%2F)[Copy Share Link](https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/)
+
+# Grand Theft Auto VI proves why efficiency isn’t a virtue
+
+[Amanda Silberling](https://techcrunch.com/author/amanda-silberling/)
+
+8:00 AM PST · November 26, 2026
+
+It should have been impossible for “Grand Theft Auto VI” (GTA VI) to live up to the hype. Fans waited 13 years for the newest installment in the crime-adventure franchise, and Rockstar Games exceeded even those inconceivable expectations when the game finally came out last week.
+
+GTA VI launched as the highest-rated game of all time on Metacritic and made [$3.79 billion](https://www.businesswire.com/news/home/20261120446139/en/Grand-Theft-Auto-VI-Shatters-Entertainment-Box-Office-Records-with-%243.79-Billion-in-Day-One-Retail-Sales) on release day to mark what could be the biggest entertainment event ever – more massive than “Avengers: Endgame” ( [$2.9 billion](https://en.wikipedia.org/wiki/List_of_highest-grossing_films)) or Taylor Swift’s Eras tour ( [$2 billion](https://www.nytimes.com/2024/12/09/arts/music/taylor-swift-eras-tour-ticket-sales.html)).
+
+The 13-year wait certainly fueled the frenzy, and sales, around GTA VI, but some fans craved GTA VI because of what it represents in the emerging era of AI.
+
+Even the biggest workaholics among us – startup founders – scheduled [time off](https://mashable.com/entertainment/gta-6-how-to-take-leave) to play the game, including Spiry co-founder [Dima Beseda](https://www.linkedin.com/in/dima-beseda/), who told TechCrunch, “I reshuffled my workload to free up time around the weekends and even booked vitamin IV drips to keep my energy up.”
+
+Yet some players felt a sense of anticipatory nostalgia as they wiped away a layer of dust on their Xbox to play the game they’d been looking forward to since they were kids.
+
+“We do have a view that GTA is likely to be the last game of its kind to be made this way,” [Ben Feder](https://www.linkedin.com/in/bfeder/), managing partner at TIRTA Ventures and former CEO of Rockstar parent company Take-Two Interactive, told TechCrunch.
+
+That’s because GTA VI was created [entirely without generative AI](https://www.gq.com/story/grand-theft-auto-rockstar-games).
+
+Why the data center you dread might never even be built \| Equity Podcast
+
+0 seconds of 31 minutes, 45 secondsVolume 0%
+
+Press shift question mark to access a list of keyboard shortcuts
+
+Keyboard ShortcutsEnabledDisabled
+
+Shortcuts Open/Close/ or ?
+
+Play/PauseSPACE
+
+Increase Volume↑
+
+Decrease Volume↓
+
+Seek Forward→
+
+Seek Backward←
+
+Captions On/Offc
+
+Fullscreen/Exit Fullscreenf
+
+Mute/Unmutem
+
+Decrease Caption Size-
+
+Increase Caption Size\+ or =
+
+Seek %0-9
+
+Live
+
+00:00
+
+31:45
+
+31:45
+
+This video file cannot be played.(Error Code: 232011)
+
+“We’re kind of at this technological moment where this way of developing has sort of reached its natural frontier,” Feder said. “I don’t think you can say that games like this will always be around.”
+
+As millions of people immersed themselves in Vice City, the tech industry witnessed another long-awaited moment: Anthropic became the first major AI lab to go public. At Nasdaq HQ, Anthropic executives gathered to celebrate the Claude maker’s [$81.3 billion](https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/) IPO. At virtually the same moment that Anthropic broke the record for the largest IPO ever, GTA VI was also breaking records with the highest-rated and best-selling game launch of all time.
+
+But when the Anthropic team [rang the bell](https://www.youtube.com/watch?v=Uw-WaQWk-1Q) on Thursday, the sound also signaled the end of an era in video game development, and perhaps even in the arts at large.
+
+The AI industry operates with efficiency as its north star. The promise of this technology is that we will be able to automate so much work that we can expand the capabilities of humanity, avoiding needless time spent tinkering with ultimately fruitless ideas. Instead, a prompt goes into an LLM, and a response is spat out.
+
+This technological revolution exploded into the world with some soul-crushing side effects: children are inundated with [mind-numbing slop](https://www.nytimes.com/2026/02/26/us/ai-videos-children-youtube.html?eafs_enabled=false) on YouTube, lawyers [cite nonexistent cases](https://www.scientificamerican.com/article/why-lawyers-keep-citing-fake-cases-invented-by-ai/) in court, and tech companies like Meta lay off tens of thousands of people as part of a corporate-branded “ [Year of Efficiency.](https://about.fb.com/news/2023/03/mark-zuckerberg-meta-year-of-efficiency/)” But against the backdrop of the AI industry’s first major IPO, Rockstar has unveiled a game that about 5,000 people labored over for more than a decade.
+
+The final product is breathtaking, looking so lifelike that it can be [hard to distinguish](https://www.reddit.com/r/GTA6/comments/1xts4c7/real_life_vs_game_footage_side_by_side/) gameplay footage from real life. These sprawling open-world games are usually made possible by procedurally generating new landscapes and objects, but Rockstar has taken the time to painstakingly craft every detail of the world, even developing 30,000 different nonplayable characters with unique appearances and personalities.
+
+> [Real life vs Game Footage side by side](https://www.reddit.com/r/GTA6/comments/1xts4c7/real_life_vs_game_footage_side_by_side/)
+>
+>  by [u/PastaCheed](https://www.reddit.com/user/PastaCheed/) in [GTA6](https://www.reddit.com/r/GTA6/)
+
+The video game industry is already grappling with the threat of AI. Google’s [Project Genie](https://x.com/GoogleDeepMind/status/2016919756440240479), which launched earlier this year, allows users to create and wander around 3D worlds generated from prompts to an LLM. The stock prices of several video game companies [faltered](https://www.ign.com/articles/googles-project-genie-seemingly-causes-some-investors-to-lose-faith-in-roblox-unity-andgta-6) around the time of Project Genie’s release, perhaps because of investors’ uncertainty about the future relevance of video game developers.
+
+“The notion that somehow new tools would allow an individual to push a button and generate a hit, market a hit, and bring it to many millions of consumers around the world, it’s a laughable notion,” Take-Two Interactive CEO Strauss Zelnick [said](https://www.polygon.com/gta-6-generative-ai-take-two-strauss-zelnick/) at the time. “It’s just never been the case with entertainment.”
+
+Zelnick’s fellow tech CEOs see different future, though. On a Meta earnings call this year, CEO Mark Zuckerberg [promised](https://gizmodo.com/ai-that-understands-you-mark-zuckerberg-plans-to-deepen-ais-presence-in-our-online-lives-2000715207) that, “soon, you’ll have an AI that understands you and \[can\] even generate great personalized content for you.”
+
+Elon Musk even went as far as proposing that a game like GTA VI could be made with AI.
+
+“You won’t even have to ask,” Musk [wrote on X](https://x.com/elonmusk/status/2011478281766174846?s=20). “AI will figure what video game you’d like best.”
+
+This is the paradox of “ [Grandthropic](https://www.businessinsider.com/anthropic-ipo-gta-6-release-ai-gaming-2026-11)” week. GTA VI is so impressively vast and captivating because its developers could make mistakes, experiment, and rework ideas, even if that meant delaying the game (twice). GTA VI was incubated with the exact inefficiencies that investors hope AI companies like Anthropic can help eradicate.
+
+“Plenty of fantastic art — video games and elsewhere — almost by definition has to be created slowly, and there’s something to having that kind of inefficiency around it,” Feder said. “Creative output requires deletion, right? Getting to kind of a masterpiece oftentimes requires an enormous amount of deletion. And when you’re talking about a game of the kind of complexity we’re talking about, that kind of deletion ends up being very expensive, and it is by definition not efficient.”
+
+GTA VI reeks of its own humanity – every small detail is loaded with intention, but it’s this impressive precision that keeps the world abuzz, triggering the kind of monocultural moment that has become increasingly rare in a media landscape that revolves around highly personalized social media algorithms.
+
+The game forces the player to slow down, which is either frustrating or genius, depending on your sense of humor. People waited more than three presidential terms for the next installment in a high-octane action franchise, only to download a 212 GB behemoth of a game in which your earliest missions involve driving around doing errands and putting up drywall to make your girlfriend happy. Don’t worry — there are still car chases and shootouts — but in a moment when AI feels suffocating, GTA VI is such an artistic achievement that it is reaching audiences that don’t even like violent video games.
+
+The ultimate fantasy of GTA VI is no longer to role-play as a criminal — the fantasy is just taking your time to relish the mundane and explore an expansive world that developers were given the time and space to perfect.
+
+Topics
+
+[AI](https://techcrunch.com/category/artificial-intelligence/), [Anthropic](https://techcrunch.com/tag/anthropic/), [Gaming](https://techcrunch.com/category/gaming/), [grand theft auto](https://techcrunch.com/tag/grand-theft-auto/)
+
+_When you purchase through links in our articles, [we may earn a small commission](https://techcrunch.com/techcrunch-affiliate-monetization-standards/). This doesn’t affect our editorial independence._
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F26%2Fas-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F26%2Fas-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue%2F&text=Grand+Theft+Auto+VI+proves+why+efficiency+isn%E2%80%99t+a+virtue&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F26%2Fas-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue%2F&title=Grand+Theft+Auto+VI+proves+why+efficiency+isn%E2%80%99t+a+virtue&summary=On+the+same+day+that+Anthropic+entered+the+public+market%2C+a+painstakingly+human+video+game+became+one+of+most+successful+entertainment+launches+of+all+time.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F26%2Fas-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue%2F&title=Grand+Theft+Auto+VI+proves+why+efficiency+isn%E2%80%99t+a+virtue)[Share over Email](mailto:?subject=Grand+Theft+Auto+VI+proves+why+efficiency+isn%E2%80%99t+a+virtue&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F26%2Fas-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue%2F)[Copy Share Link](https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/)
+
+![Amanda Silberling](https://techcrunch.com/wp-content/uploads/2024/05/AS-headshot-2026-5-e1784563584242.jpg?w=150)
+
+Amanda Silberling
+
+Senior Writer
+
+[Amanda Silberling on Twitter](https://twitter.com/asilbwrites)[Amanda Silberling on Bluesky](https://bsky.app/profile/amanda.omg.lol)[Amanda Silberling on Linkedin](https://www.linkedin.com/in/amanda-silberling-29853093/)
+
+Amanda Silberling is a senior writer at TechCrunch covering the intersection of technology and culture. She has also written for publications like Polygon, MTV, the Kenyon Review, NPR, and Business Insider. She is the co-host of Wow If True, a podcast about internet culture, with science fiction author Isabel J. Kim. Prior to joining TechCrunch, she worked as a grassroots organizer, museum educator, and film festival coordinator. She holds a B.A. in English from the University of Pennsylvania and served as a Princeton in Asia Fellow in Laos.
+
+You can contact or verify outreach from Amanda by emailing amanda@techcrunch.com or via encrypted message at @amanda.100 on Signal.
+
+[View Bio](https://techcrunch.com/author/amanda-silberling/)
+
+### Newsletters
+
+[See More](https://techcrunch.com/newsletters/)
+
+Subscribe for the industry’s biggest tech news
+
+##### TechCrunch Daily News
+
+Every weekday and Sunday, you can get the best of TechCrunch’s coverage.
+Add TechCrunch Daily News to your subscription choices
+
+##### Startups Weekly
+
+Startups are the core of TechCrunch, so get our best coverage delivered weekly.
+Add Startups Weekly to your subscription choices
+
+##### TechCrunch Week in Review
+
+Get the best of our coverage, delivered to your inbox every Saturday.
+Add TechCrunch Week in Review to your subscription choices
+
+##### TechCrunch Mobility
+
+TechCrunch Mobility is your destination for transportation news and insight.
+Add TechCrunch Mobility to your subscription choices
+
+No newsletters selected.
+
+Subscribe
+
+By submitting your email, you agree to our [Terms](https://techcrunch.com/terms-of-service/) and [Privacy Notice](https://techcrunch.com/privacy-policy/).
+
+Keep reading
+
+![OpenAI ChatGPT logo](https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?w=1024)**Image Credits:** Jagmeet Singh / TechCrunch
+
+[AI](https://techcrunch.com/category/artificial-intelligence/)
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fopenai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fopenai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work%2F&text=OpenAI+says+heavy+ChatGPT+users+may+hit+limits+sooner+as+it+merges+Chat+and+Work&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fopenai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work%2F&title=OpenAI+says+heavy+ChatGPT+users+may+hit+limits+sooner+as+it+merges+Chat+and+Work&summary=OpenAI+will+introduce+a+single+usage+meter+across+ChatGPT+as+it+combines+the+Chat+and+Work+experiences.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fopenai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work%2F&title=OpenAI+says+heavy+ChatGPT+users+may+hit+limits+sooner+as+it+merges+Chat+and+Work)[Share over Email](mailto:?subject=OpenAI+says+heavy+ChatGPT+users+may+hit+limits+sooner+as+it+merges+Chat+and+Work&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fopenai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work%2F)[Copy Share Link](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/)
+
+# OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work
+
+[Jagmeet Singh](https://techcrunch.com/author/jagmeet-singh/)
+
+12:03 PM PST · November 25, 2026
+
+OpenAI has started rolling out a unified Chat and Work experience in ChatGPT to a few of its users, amid criticism from some subscribers that the merger could restrict their usage.
+
+The ChatGPT maker began introducing the update to a small group of Pro subscribers, product lead Thibault “Tibo” Sottiaux [said](https://x.com/thsottiaux/status/2125284868414394550) in a post on X on Tuesday. The rollout follows OpenAI’s [earlier announcement](https://techcrunch.com/2026/11/02/openai-is-finally-merging-chatgpts-chat-and-work-tabs/) of the merger in an email to users. An OpenAI spokesperson told TechCrunch that while most users are not expected to face more frequent usage resets, a small fraction of its heaviest users may hit their limits sooner.
+
+That’s among the concerns [raised](https://x.com/Mr_Salio/status/2125288213975605724) by [some ChatGPT subscribers](https://x.com/StefanoGPT/status/2125287717642617266) on social media and OpenAI’s [community forum](https://community.openai.com/t/feedback-please-reconsider-merging-the-chat-and-work-tabs-or-add-a-toggle/1417767) recently. The users fear that merging the usage limits for Chat and Work could leave them with [less access](https://www.reddit.com/r/codex/comments/1xs110r/openai_is_merging_chat_and_work_but_are_they/) to advanced reasoning models than they currently have, even as they continue [paying the same subscription fees](https://github.com/openai/codex/issues/58742).
+
+Under the new system, Chat and Work will share a single usage meter across ChatGPT, the OpenAI spokesperson told TechCrunch. Conversations using the Instant model will, however, remain unlimited and will not count toward the shared allowance. Users can also continue using Instant after exhausting their usage limits. The spokesperson added that OpenAI would continue working to improve efficiency so subscribers could get more out of their plans.
+
+While the rollout has started for a small group of users, OpenAI plans to bring shared usage limits more broadly in December, per its support page.
+
+Similar to OpenAI, rival Anthropic also [moved](https://techcrunch.com/2026/09/16/anthropic-merges-claude-chat-and-cowork-in-one-interface/) to bring its conversational chat service Claude and work-focused Cowork under one interface in September.
+
+The changes come as AI companies face mounting infrastructure costs and growing demand for increasingly capable models, putting pressure on their computing resources. Bringing conversational and work-related tools into a single interface could also make AI chatbots simpler to use, allowing users to move between chats and more complex tasks without switching tabs.
+
+Why the data center you dread might never even be built \| Equity Podcast
+
+0 seconds of 31 minutes, 45 secondsVolume 0%
+
+Press shift question mark to access a list of keyboard shortcuts
+
+Keyboard ShortcutsEnabledDisabled
+
+Shortcuts Open/Close/ or ?
+
+Play/PauseSPACE
+
+Increase Volume↑
+
+Decrease Volume↓
+
+Seek Forward→
+
+Seek Backward←
+
+Captions On/Offc
+
+Fullscreen/Exit Fullscreenf
+
+Mute/Unmutem
+
+Decrease Caption Size-
+
+Increase Caption Size\+ or =
+
+Seek %0-9
+
+Live
+
+00:00
+
+31:45
+
+31:45
+
+This video file cannot be played.(Error Code: 232011)
+
+Topics
+
+[AI](https://techcrunch.com/category/artificial-intelligence/), [ChatGPT](https://techcrunch.com/tag/chatgpt/), [North America](https://techcrunch.com/region/north-america/), [OpenAI](https://techcrunch.com/tag/openai/), [openai chatgpt](https://techcrunch.com/tag/openai-chatgpt/)
+
+_When you purchase through links in our articles, [we may earn a small commission](https://techcrunch.com/techcrunch-affiliate-monetization-standards/). This doesn’t affect our editorial independence._
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fopenai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fopenai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work%2F&text=OpenAI+says+heavy+ChatGPT+users+may+hit+limits+sooner+as+it+merges+Chat+and+Work&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fopenai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work%2F&title=OpenAI+says+heavy+ChatGPT+users+may+hit+limits+sooner+as+it+merges+Chat+and+Work&summary=OpenAI+will+introduce+a+single+usage+meter+across+ChatGPT+as+it+combines+the+Chat+and+Work+experiences.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fopenai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work%2F&title=OpenAI+says+heavy+ChatGPT+users+may+hit+limits+sooner+as+it+merges+Chat+and+Work)[Share over Email](mailto:?subject=OpenAI+says+heavy+ChatGPT+users+may+hit+limits+sooner+as+it+merges+Chat+and+Work&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fopenai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work%2F)[Copy Share Link](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/)
+
+![Jagmeet Singh](https://techcrunch.com/wp-content/uploads/2025/01/7a9bd5727569147c3025b40e3775fc64.png?w=150)
+
+Jagmeet Singh
+
+Reporter
+
+[Jagmeet Singh on Twitter](https://twitter.com/jagmeets13)[Jagmeet Singh on Bluesky](https://bsky.app/profile/journalistjagmeet.com)[Jagmeet Singh on Mastodon](https://mastodon.social/@jagmeets13)[Jagmeet Singh on Linkedin](https://www.linkedin.com/in/jagmeet-singh-journalist/)
+
+Jagmeet covers startups, tech policy-related updates, and all other major tech-centric developments from India for TechCrunch. He previously worked as a principal correspondent at NDTV.
+
+You can contact or verify outreach from Jagmeet by emailing [mail@journalistjagmeet.com](mailto:mail@journalistjagmeet.com).
+
+[View Bio](https://techcrunch.com/author/jagmeet-singh/)
+
+## Latest in AI
+
+[See More](https://techcrunch.com/category/artificial-intelligence/)
+
+- ![](https://techcrunch.com/wp-content/uploads/2026/11/Taiwan-Nvidia.jpg?w=708)
+
+
+
+In Brief
+
+
+
+### [Nvidia hits pause on chip shipments to Southeast Asia](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)
+
+
+
+
+
+  - [Connie Loizos](https://techcrunch.com/author/connie-loizos/)
+
+21 hours ago
+
+- ![](https://techcrunch.com/wp-content/uploads/2026/11/Jason_and_Lucia_17.117_b11r13mg5.jpg?w=708)
+
+
+
+[Gaming](https://techcrunch.com/category/gaming/)
+
+
+
+### [Grand Theft Auto VI proves why efficiency isn’t a virtue](https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/)
+
+
+
+
+
+  - [Amanda Silberling](https://techcrunch.com/author/amanda-silberling/)
+
+1 day ago
+
+- ![Nvidia founder and CEO Jensen Huang](https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?w=708)
+
+
+
+In Brief
+
+
+
+### [S&P considers Nvidia credit downgrade over governance and ‘key man’ risks](https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/)
+
+
+
+
+
+  - [Marina Temkin](https://techcrunch.com/author/marina-temkin/)
+
+2 days ago
+
+Keep reading
+
+![A Tesla Cybertruck drives past SpaceX facilities in Hawthorne, California.](https://techcrunch.com/wp-content/uploads/2026/10/space-tesla-cybertruck.jpg?w=1024)**Image Credits:** Ethan Swope/Bloomberg / Getty Images
+
+[Space](https://techcrunch.com/category/space/)
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ffcc-approves-spacex-plan-to-put-ai-data-centers-in-space%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ffcc-approves-spacex-plan-to-put-ai-data-centers-in-space%2F&text=FCC+approves+SpaceX+plan+to+put+AI+data+centers+in+space&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ffcc-approves-spacex-plan-to-put-ai-data-centers-in-space%2F&title=FCC+approves+SpaceX+plan+to+put+AI+data+centers+in+space&summary=The+FCC+dismissed+some+of+the+key+concerns+raised+by+opponents%2C+including+potential+threats+to+scientific+research%2C+because+the+agency+determined+they+fell+outside+its+regulatory+authority.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ffcc-approves-spacex-plan-to-put-ai-data-centers-in-space%2F&title=FCC+approves+SpaceX+plan+to+put+AI+data+centers+in+space)[Share over Email](mailto:?subject=FCC+approves+SpaceX+plan+to+put+AI+data+centers+in+space&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ffcc-approves-spacex-plan-to-put-ai-data-centers-in-space%2F)[Copy Share Link](https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/)
+
+# FCC approves SpaceX plan to put AI data centers in space
+
+[Kirsten Korosec](https://techcrunch.com/author/kirsten-korosec/)
+
+12:56 PM PST · November 25, 2026
+
+SpaceX was given conditional approval by the Federal Communications Commission on Wednesday to deploy and operate a constellation of up to 1 million satellites for its orbital data center business, a regulatory victory for Elon Musk and his bid to move AI data centers into space.
+
+The FCC authorization was granted despite objections from Amazon, Viasat, and the American Astronomical Society, which [flagged concerns](https://aas.org/sites/default/files/2026-03/PUBLIC%20-%20Petition%20to%20Deny%20SpaceX%20Data%20Center%20Application%20%283-6-2026%29.pdf) over orbital debris and congestion, radiofrequency interference, and environmental consequences. Amazon, which is building a competitor to SpaceX’s Starlink service, argued in its [petition](https://aas.org/sites/default/files/2026-03/Amazon%20Petition%20to%20Deny%20SpaceX%20Data%20Center%20Application.pdf) that the application lacked basic details and described it as a “lofty ambition rather than a real plan.” Despite that lack of detail, Amazon also said the proposal “risks real harm.”
+
+The FCC dismissed some of the key concerns raised by opponents, including potential threats to scientific research, because the agency determined they fell outside its regulatory authority.
+
+FCC Chair Brendan Carr said in a statement that the action “opens a bold new frontier for the computing infrastructure needed to power America’s leadership and growth.”
+
+Musk thanked Carr in a [post on X](https://x.com/elonmusk/status/2125630856140308743?a=sc_15etovBwewXmpe3I&s=20), writing “Much appreciate. This will be a great asset to America and the world.”
+
+This initial regulatory approval doesn’t mean orbital data centers are imminent.
+
+SpaceX faces a number of technical and [economic challenges,](https://techcrunch.com/2026/02/11/why-the-economics-of-orbital-ai-are-so-brutal/) including how to dramatically reduce the cost of manufacturing and launching satellites, cool processors in space, and even how to secure [financing for chips](https://techcrunch.com/2026/11/20/chips-can-survive-the-space-environment-can-their-financing/) that are destined for orbit.
+
+Why the data center you dread might never even be built \| Equity Podcast
+
+0 seconds of 31 minutes, 45 secondsVolume 0%
+
+Press shift question mark to access a list of keyboard shortcuts
+
+Keyboard ShortcutsEnabledDisabled
+
+Shortcuts Open/Close/ or ?
+
+Play/PauseSPACE
+
+Increase Volume↑
+
+Decrease Volume↓
+
+Seek Forward→
+
+Seek Backward←
+
+Captions On/Offc
+
+Fullscreen/Exit Fullscreenf
+
+Mute/Unmutem
+
+Decrease Caption Size-
+
+Increase Caption Size\+ or =
+
+Seek %0-9
+
+Live
+
+00:00
+
+31:45
+
+31:45
+
+This video file cannot be played.(Error Code: 232011)
+
+The company must also clear other regulatory hurdles. The FCC has not yet approved SpaceX’s plans to handle orbital debris for satellites that would operate above 600 kilometers, for instance. SpaceX requested a waiver of existing FCC rules, which requires satellites ending missions below 2,000 kilometers reenter Earth’s atmosphere within five years of completing those missions. The company is interested in moving some of these retired satellites into other orbits around Earth or even around the sun, according to the [FCC authorization document](https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf).
+
+SpaceX has said it plans to deploy the satellites, known as Starmind, at altitudes ranging from 500 to 1,002 kilometers. The FCC’s approval gives SpaceX the authority to use radiofrequency communications to maintain contact with and control its orbital data centers from Earth if their primary communications systems fail. The Starmind satellites would primarily communicate using lasers to connect with other satellites, including SpaceX’s Starlink.
+
+The FCC has given SpaceX time to sort out these issues. Under the approval, SpaceX has seven years to get its first operational satellite into orbit and 14 years to deploy the entire constellation.
+
+Topics
+
+[data centers](https://techcrunch.com/tag/data-centers/), [Elon Musk](https://techcrunch.com/tag/elon-musk/), [FCC](https://techcrunch.com/tag/fcc/), [Space](https://techcrunch.com/category/space/), [SpaceX](https://techcrunch.com/tag/spacex/)
+
+_When you purchase through links in our articles, [we may earn a small commission](https://techcrunch.com/techcrunch-affiliate-monetization-standards/). This doesn’t affect our editorial independence._
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ffcc-approves-spacex-plan-to-put-ai-data-centers-in-space%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ffcc-approves-spacex-plan-to-put-ai-data-centers-in-space%2F&text=FCC+approves+SpaceX+plan+to+put+AI+data+centers+in+space&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ffcc-approves-spacex-plan-to-put-ai-data-centers-in-space%2F&title=FCC+approves+SpaceX+plan+to+put+AI+data+centers+in+space&summary=The+FCC+dismissed+some+of+the+key+concerns+raised+by+opponents%2C+including+potential+threats+to+scientific+research%2C+because+the+agency+determined+they+fell+outside+its+regulatory+authority.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ffcc-approves-spacex-plan-to-put-ai-data-centers-in-space%2F&title=FCC+approves+SpaceX+plan+to+put+AI+data+centers+in+space)[Share over Email](mailto:?subject=FCC+approves+SpaceX+plan+to+put+AI+data+centers+in+space&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Ffcc-approves-spacex-plan-to-put-ai-data-centers-in-space%2F)[Copy Share Link](https://techcrunch.com/2026/11/25/fcc-approves-spacex-plan-to-put-ai-data-centers-in-space/)
+
+![Kirsten Korosec](https://techcrunch.com/wp-content/uploads/2021/08/Screen-Shot-2021-08-18-at-12.33.03-PM.png?w=150)
+
+Kirsten Korosec
+
+Transportation Editor
+
+[Kirsten Korosec on Twitter](https://twitter.com/kirstenkorosec)[Kirsten Korosec on Facebook](https://www.facebook.com/people/Kirsten-Korosec/2420367)[Kirsten Korosec on Linkedin](https://www.linkedin.com/in/kirstenkorosec/)
+
+Kirsten Korosec is a reporter and editor who has covered the future of transportation from EVs and autonomous vehicles to urban air mobility and in-car tech for more than a decade. She is currently the transportation editor at TechCrunch and co-host of TechCrunch’s Equity podcast. She is also co-founder and co-host of the podcast, “The Autonocast.” She previously wrote for Fortune, The Verge, Bloomberg, MIT Technology Review and CBS Interactive.
+
+You can contact or verify outreach from Kirsten by emailing [kirsten.korosec@techcrunch.com](mailto:kirsten.korosec@techcrunch.com) or via encrypted message at kkorosec.07 on Signal.
+
+[View Bio](https://techcrunch.com/author/kirsten-korosec/)
+
+2027
+
+**San Francisco**
+
+**Get an Early Peek at the Next TechCrunch Disrupt**
+
+Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line.
+
+**Sign up for our waitlist**
+
+[**Register Now**](https://techcrunch.com/events/techcrunch-disrupt/#h-join-the-disrupt-2027-waitlist)
+
+## Most Popular
+
+- ### [A month with the iPhone Duo has changed how I use my phone](https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/)
+
+
+
+
+
+  - [Sarah Perez](https://techcrunch.com/author/sarah-perez/)
+
+- ### [The canceled Tesla Cybertruck is the fastest-selling used truck in America](https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america/)
+
+
+
+
+
+  - [Kirsten Korosec](https://techcrunch.com/author/kirsten-korosec/)
+
+- ### [1Password said hackers broke into its internal systems, but customer passwords are safe](https://techcrunch.com/2026/11/25/1password-said-hackers-broke-into-its-internal-systems-but-customer-passwords-are-safe/)
+
+
+
+
+
+  - [Zack Whittaker](https://techcrunch.com/author/zack-whittaker/)
+
+- ### [Figma employee sues, alleging company forced her to confront harassers](https://techcrunch.com/2026/11/23/figma-employee-sues-alleging-company-forced-her-to-confront-harassers/)
+
+
+
+
+
+  - [Dominic-Madori Davis](https://techcrunch.com/author/dominic-madori-davis/)
+
+- ### [Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes](https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/)
+
+
+
+
+
+  - [Sarah Perez](https://techcrunch.com/author/sarah-perez/)
+
+- ### [A tale of two Nvidias](https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/)
+
+
+
+
+
+  - [Anthony Ha](https://techcrunch.com/author/anthony-ha/)
+
+- ### [Startup sues Apple in India over tap-to-share contacts feature](https://techcrunch.com/2026/11/20/startup-sues-apple-in-india-over-tap-to-share-contacts-feature/)
+
+
+
+
+
+  - [Jagmeet Singh](https://techcrunch.com/author/jagmeet-singh/)
+
+Keep reading
+
+![Dario Amodei, Anthropic](https://techcrunch.com/wp-content/uploads/2026/03/Dario-Amodei-Anthropic-viva-tech.jpg?w=1024)**Image Credits:** Benjamin Girette/Bloomberg / Getty Images
+
+[AI](https://techcrunch.com/category/artificial-intelligence/)
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fanthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fanthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd%2F&text=Anthropic%E2%80%99s+Dario+Amodei+calls+accusations+of+surrendering+human+control+to+AI+%E2%80%98absurd%E2%80%99&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fanthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd%2F&title=Anthropic%E2%80%99s+Dario+Amodei+calls+accusations+of+surrendering+human+control+to+AI+%E2%80%98absurd%E2%80%99&summary=Anthropic+CEO+Dario+Amodei+pushes+back+against+rivals%E2%80%99+accusations+that+he+favors+surrendering+human+agency+to+AI%2C+even+as+leading+AI+companies+increasingly+automate+their+own+research+and+model+development.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fanthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd%2F&title=Anthropic%E2%80%99s+Dario+Amodei+calls+accusations+of+surrendering+human+control+to+AI+%E2%80%98absurd%E2%80%99)[Share over Email](mailto:?subject=Anthropic%E2%80%99s+Dario+Amodei+calls+accusations+of+surrendering+human+control+to+AI+%E2%80%98absurd%E2%80%99&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fanthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd%2F)[Copy Share Link](https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/)
+
+# Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’
+
+[Rebecca Bellan](https://techcrunch.com/author/rebecca-bellan/)
+
+11:44 AM PST · November 25, 2026
+
+Anthropic CEO Dario Amodei is pushing back against claims that Anthropic believes we should “surrender human free will” to AI systems. [In a long X post](https://x.com/DarioAmodei/status/2125656399392690605) on Wednesday, Amodei called the suggestion “absurd.”
+
+“We should never sacrifice legitimacy or self-determination at the altar of efficiency or security,” he wrote. This argument against autocracy applies word for word against governance by AI, and I feel equally strongly that turning over governance to AI is a bad idea…No one who had carefully read my writing or my interviews could reasonably conclude that I believe anything different.”
+
+The statement comes after [a growing chorus from Anthropic rivals](http://axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will) suggesting that human agency could be at risk if AI is developed irresponsibly. Earlier this month, OpenAI CEO [Sam Altman said](https://techcrunch.com/2026/11/18/sam-altman-warns-against-a-future-where-ai-not-humans-calls-the-shots/) he wanted to ensure people continue to have “agency over the future.”
+
+Meta’s chief AI officer Alexandr Wang also wrote in an [essay on X](https://x.com/alexandr_wang/status/2124636606959345776) that we “should not be okay with a ‘handover’ of society to AI.”
+
+“It is hard to imagine a world where humanity can maintain control over fully unconstrained recursive self-improvement,” Wang wrote. “Now that we are at a point where the scientific and technical problems on capability progress are likely solved, we must not only make progress in the extremely urgent areas of safety, alignment, and security, but we have to start thinking through how we progress thoughtfully.”
+
+But in published essays, Amodei claims he has repeatedly advocated for democratic oversight of AI, saying the technology should strengthen democratic institutions and that humans should retain ultimate decision-making power.
+
+Amodei noted that there’s a difference between surrendering human free will broadly and the idea that “as AI systems advance, they become capable of doing _specific_ tasks in a more automated way.” As examples, he gave AI driving a car, designing a cancer drug, or writing end-to-end software.
+
+Why the data center you dread might never even be built \| Equity Podcast
+
+0 seconds of 31 minutes, 45 secondsVolume 0%
+
+Press shift question mark to access a list of keyboard shortcuts
+
+Keyboard ShortcutsEnabledDisabled
+
+Shortcuts Open/Close/ or ?
+
+Play/PauseSPACE
+
+Increase Volume↑
+
+Decrease Volume↓
+
+Seek Forward→
+
+Seek Backward←
+
+Captions On/Offc
+
+Fullscreen/Exit Fullscreenf
+
+Mute/Unmutem
+
+Decrease Caption Size-
+
+Increase Caption Size\+ or =
+
+Seek %0-9
+
+Live
+
+00:00
+
+31:45
+
+31:45
+
+Amodei suggested drawing a line at recursive self-improvement (RSI), or AI that can improve itself without human assistance. [Many safety experts](https://techcrunch.com/podcast/controlais-connor-leahy-on-why-superintelligence-is-not-a-weapon-its-an-adversary/) see RSI as inevitably leading to a loss of human control, a point Amodei implicitly acknowledged, writing, “we may want limits on this process.”
+
+Still, Anthropic is laying the groundwork for RSI by incorporating AI into an increasing share of its own research and development. The company said in [June](https://www.anthropic.com/institute/recursive-self-improvement) that Claude authored more than 80% of the code merged into Anthropic’s codebase. An [independent assessment published](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/) this month by AI safety research nonprofit METR found that Anthropic’s models are improving at about twice their historical rate, primarily driven by AI-assisted research.
+
+In its [own IPO filings,](https://www.sec.gov/Archives/edgar/data/2130357/000162828026073040/anthropicpbc-fwpxeeaprospea.htm) Anthropic describes how each successive generation of Claude accelerates the development of the next, a process it refers to as “closing the loop.”
+
+“As we said publicly in early November, we don’t expect it to be safe for Claude to build successive frontier models fully autonomously, without meaningful human supervision or understanding,” Amodei wrote.
+
+The problem with “meaningful human supervision or understanding” is that AI is already advancing faster than engineers and safety experts can fully audit it, leaving them increasingly reliant on other AI systems to act as judge and jury. The issue compounds when AI models engage in deceptive behavior, particularly when they recognize they’re being evaluated, making them harder to trust and control.
+
+Still, Anthropic is by no means the only company that is pursuing RSI or building AI systems to automate more and more human tasks. This week, OpenAI claimed to have solved one of the [biggest open problems in computer science](https://www.alphaxiv.org/abs/2611.matrix-multiplication-exponent-lower-bound) — the exact speed limit of matrix multiplication, which is the mathematical engine behind modern computing, including deep learning and physics simulations.
+
+In his post, Amodei accused competitors of engaging in a “vibes-based commercial and political positioning,” disingenuously throwing around phrases like “human control and agency” or “AI should just be a tool” without approaching the AI race any differently.
+
+“Certainly the products that they offer don’t differ materially in their orientation towards automation of tasks; every company seems to be releasing models more and more capable of task automation,” Amodei wrote. “Every company claims to understand there are risks and downsides of such automation and to offer safeguards.”
+
+Topics
+
+[AI](https://techcrunch.com/category/artificial-intelligence/), [Anthropic](https://techcrunch.com/tag/anthropic/), [dario amodei](https://techcrunch.com/tag/dario-amodei/), [OpenAI](https://techcrunch.com/tag/openai/)
+
+_When you purchase through links in our articles, [we may earn a small commission](https://techcrunch.com/techcrunch-affiliate-monetization-standards/). This doesn’t affect our editorial independence._
+
+[Share on Facebook](https://www.facebook.com/sharer.php?u=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fanthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd%2F)[Share on X](https://twitter.com/intent/tweet?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fanthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd%2F&text=Anthropic%E2%80%99s+Dario+Amodei+calls+accusations+of+surrendering+human+control+to+AI+%E2%80%98absurd%E2%80%99&via=techcrunch)[Share on LinkedIn](https://www.linkedin.com/shareArticle?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fanthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd%2F&title=Anthropic%E2%80%99s+Dario+Amodei+calls+accusations+of+surrendering+human+control+to+AI+%E2%80%98absurd%E2%80%99&summary=Anthropic+CEO+Dario+Amodei+pushes+back+against+rivals%E2%80%99+accusations+that+he+favors+surrendering+human+agency+to+AI%2C+even+as+leading+AI+companies+increasingly+automate+their+own+research+and+model+development.&mini=1&source=TechCrunch)[Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fanthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd%2F&title=Anthropic%E2%80%99s+Dario+Amodei+calls+accusations+of+surrendering+human+control+to+AI+%E2%80%98absurd%E2%80%99)[Share over Email](mailto:?subject=Anthropic%E2%80%99s+Dario+Amodei+calls+accusations+of+surrendering+human+control+to+AI+%E2%80%98absurd%E2%80%99&body=Article%3A+https%3A%2F%2Ftechcrunch.com%2F2026%2F11%2F25%2Fanthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd%2F)[Copy Share Link](https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/)
+
+![Rebecca Bellan](https://techcrunch.com/wp-content/uploads/2025/04/RebeccaBellan_default-large-1-e1787760589727.jpg?w=150)
+
+Rebecca Bellan
+
+Senior Reporter
+
+[Rebecca Bellan on Twitter](https://twitter.com/rebeccabellan)[Rebecca Bellan on Bluesky](https://bsky.app/profile/rebeccabellan.bsky.social)
+
+Rebecca Bellan is a senior reporter at TechCrunch where she covers the business, policy, and emerging trends shaping artificial intelligence. Her work has also appeared in Forbes, Bloomberg, The Atlantic, The Daily Beast, and other publications.
+
+You can contact or verify outreach from Rebecca by emailing [rebecca.bellan@techcrunch.com](mailto:rebecca.bellan@techcrunch.com) or via encrypted message at rebeccabellan.491 on Signal.
+
+[View Bio](https://techcrunch.com/author/rebecca-bellan/)
+
+### Newsletters
+
+[See More](https://techcrunch.com/newsletters/)
+
+Subscribe for the industry’s biggest tech news
+
+##### TechCrunch Daily News
+
+Every weekday and Sunday, you can get the best of TechCrunch’s coverage.
+Add TechCrunch Daily News to your subscription choices
+
+##### Startups Weekly
+
+Startups are the core of TechCrunch, so get our best coverage delivered weekly.
+Add Startups Weekly to your subscription choices
+
+##### TechCrunch Week in Review
+
+Get the best of our coverage, delivered to your inbox every Saturday.
+Add TechCrunch Week in Review to your subscription choices
+
+##### TechCrunch Mobility
+
+TechCrunch Mobility is your destination for transportation news and insight.
+Add TechCrunch Mobility to your subscription choices
+
+No newsletters selected.
+
+Subscribe
+
+By submitting your email, you agree to our [Terms](https://techcrunch.com/terms-of-service/) and [Privacy Notice](https://techcrunch.com/privacy-policy/).
+
+Loading the next article
+
+Error loading the next article
+
+✕
+
+Some areas of this page may shift around if you resize the browser window. Be sure to check heading and document order.

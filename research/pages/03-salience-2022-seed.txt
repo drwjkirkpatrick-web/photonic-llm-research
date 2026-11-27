@@ -1,0 +1,146 @@
+https://www.businesswire.com/news/home/20220512005064/en/Salience-Labs-Raises-$11.5-Million-Seed-to-Develop-Ultra-High-speed-Chips-Using-Photonics-for-AI-Applications
+
+May 12, 2022 4:00 AM Eastern Daylight Time
+
+# **Salience Labs Raises $11.5 Million Seed to Develop Ultra High-speed Chips Using Photonics for AI Applications**
+
+Share
+
+* * *
+
+[![original Salience Labs CEO & Co-founder Vaysh Kewada](https://mms.businesswire.com/media/20220512005064/en/1451708/4/Salience_Vaysh_Kewada.jpg?download=1)](https://mms.businesswire.com/media/20220512005064/en/1451708/5/Salience_Vaysh_Kewada.jpg?download=1)
+
+Salience Labs CEO & Co-founder Vaysh Kewada
+
+[Download media](https://mms.businesswire.com/media/20220512005064/en/1451708/5/Salience_Vaysh_Kewada.jpg?download=1)
+
+![thumbnail Salience Labs CEO & Co-founder Vaysh Kewada](https://mms.businesswire.com/media/20220512005064/en/1451708/4/Salience_Vaysh_Kewada.jpg)![thumbnail  Salience Labs' multi-chip processor, combining photonics and electronics for ultra-high speed AI applications. Image credit: Salience Labs](https://mms.businesswire.com/media/20220512005064/en/1451718/4/Salience_Labs_Chip_02.jpg)![thumbnail A photograph of Salience Labs photonic chip. Image credit: Jonas Schütte](https://mms.businesswire.com/media/20220512005064/en/1451709/4/Salience_Labs_photonic_chip_HHI_3-2.jpg)![thumbnail ](https://mms.businesswire.com/media/20220512005064/en/1451707/4/Salience_Vertical_Stack_-_Navy%402x.jpg)
+
+OXFORD, England--( [BUSINESS WIRE](https://www.businesswire.com/))-- [Salience Labs](https://cts.businesswire.com/ct/CT?id=smartlink&url=http%3A%2F%2Fwww.saliencelabs.ai%2F&esheet=52715738&newsitemid=20220512005064&lan=en-US&anchor=Salience+Labs&index=1&md5=830fa363c161535948da14c2a67ec0b5) has raised a seed round of $11.5 million to develop an **ultra high-speed multi-chip processor combining photonics and electronics to accelerate exponential advances in AI**. The round was led by Cambridge Innovation Capital and Oxford Science Enterprises, with Oxford Investment Consultants, former CEO of Dialog Semiconductor Jalal Bagherli, Silicon Catalyst, the Goh Family Office in Singapore and Arm-backed Deeptech Labs participating.
+
+**The speed of AI computation doubles every 3.4 months**, **outpacing what standard semiconductor technologies have left to offer.** Meanwhile, AI hardware is moving away from general purpose applications in response to market demands which are increasingly verticalized by use-case. To accelerate exponential advances in AI across industries, a new paradigm for compute – one that is both faster and highly application-specific - is now required.
+
+Salience Labs was spun-out of the University of Oxford and the University of Münster in 2021 to commercialise an ultra high-speed multi-chip processor that packages a photonics chip together with standard electronics. The technology is highly scalable, capable of stacking up to 64 vectors into a beam of light. By using a broad bandwidth of light to execute operations, Salience Labs delivers **massively parallel processing performance within a given power envelope**.
+
+Salience Labs uses a proprietary amplitude-based approach to photonics, resulting in dense computing chips clocking at 10’s of GHz. This, combined with massively parallel performance, will enable exascale compute in a wide array of new and existing AI processes and applications.
+
+The company leverages multi-chip design, with the photonic processing mapping directly on top of the Static Random Access Memory (SRAM). This **novel ‘on-memory compute’ architecture is inherently faster** and can be adapted to the application-specific requirements of different market verticals, making it ideal for realizing AI use-cases in communications, robotics, vision systems, healthcare and other data workloads.
+
+_View a video of Salience Labs’ ultra high-speed multi-chip processor combining photonics and electronics here: [https://www.youtube.com/watch?v=f74lQ-V7xXg&feature=youtu.be](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Df74lQ-V7xXg%26feature%3Dyoutu.be&esheet=52715738&newsitemid=20220512005064&lan=en-US&anchor=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Df74lQ-V7xXg%26amp%3Bfeature%3Dyoutu.be&index=2&md5=52cd47c40602e29fbdbeb406c2c9f964)_
+
+Salience Labs’ technology has been **designed from first principles for volume manufacture** and is currently fabricating with production-level foundries using standard CMOS processes.
+
+Ian Lane, Partner, Cambridge Innovation Capital said, “Salience Labs brings together deep domain expertise in photonics, electronics and CMOS manufacture. Their **unique approach to photonics** **delivers an exceedingly dense computing chip** without having to scale the photonics chip to large sizes.”
+
+Alexis Zervoglos, Partner, Oxford Science Enterprises said, “Salience Labs offers a pioneering yet pragmatic solution to the widening gap between AI processing demand and semiconductor industry supply. By leveraging photonics in a novel way, Salience Labs is set to make unprecedented advances in compute, **transforming existing AI applications and opening up new addressable horizons.**”
+
+Jalal Bagherli, Salience Labs investor and former CEO of Dialog Semiconductor (acq. 2021, Renesas Electronics Corporation, $5.7 billon) said, “The team at Salience Labs is world-class, combining commercial and technical acumen with a disruptive market vision. Their unique ‘on-memory compute’ architecture is ground-breaking, with the potential for breakthrough **performance and power capability beyond what the established CMOS roadmap offers**.”
+
+Vaysh Kewada, CEO and co-founder of Salience Labs said, “The world needs ever faster chips to grow AI capability, but the semiconductor industry cannot keep pace with this demand. We’re solving this with our proprietary ‘on-memory compute’ architecture which **combines the ultra-fast speed of photonics, the flexibility of electronics and the manufacturability of CMOS**. This will usher in a new era of processing, where supercompute AI becomes ubiquitous.”
+
+Editors Notes
+
+**About [Salience Labs](https://cts.businesswire.com/ct/CT?id=smartlink&url=http%3A%2F%2Fwww.saliencelabs.ai%2F&esheet=52715738&newsitemid=20220512005064&lan=en-US&anchor=Salience+Labs&index=3&md5=d7df9ccdb6905e3a788f80984c341bf1)** Founded in 2021, Salience Labs is developing an ultra high-speed multi-chip processor that packages a photonics chip together with standard electronics. By using light to execute operations, Salience Labs delivers massively parallel, ultra-high throughput processing performance on a single chip – bringing power-efficient exascale compute to a wide array of new and existing AI processes and applications.
+
+The company is headquartered in Oxford, UK and funded by a portfolio of investors including Cambridge Innovation Capital, Oxford Sciences Enterprises, Oxford Investment Consultants, Silicon Catalyst, Deeptech Labs and leaders from the global semiconductor industry including former CEO of Dialog Semiconductor Jalal Bagherli and the Goh Family Office in Singapore.
+
+## Contacts
+
+Cat Lenheim, Associate Director ThoughtLDR
+
+[Cat@thoughtldr.com](mailto:Cat@thoughtldr.com)
+
++44 7511 117587
+
+Industry:
+
+- [Semiconductor](https://www.businesswire.com/newsroom?industry=1050095)
+- [Data Management](https://www.businesswire.com/newsroom?industry=1000056)
+- [Technology](https://www.businesswire.com/newsroom?industry=1000178)
+- [Alternative Energy](https://www.businesswire.com/newsroom?industry=1000028)
+- [Energy](https://www.businesswire.com/newsroom?industry=1000065)
+- [Hardware](https://www.businesswire.com/newsroom?industry=1000087)
+
+[![Salience Labs Logo](https://mms.businesswire.com/media/20220512005064/en/1451707/4/Salience_Vertical_Stack_-_Navy%402x.jpg)](https://saliencelabs.ai/)
+
+### Salience Labs
+
+* * *
+
+Release Summary
+
+Salience Labs raises $11.5 million seed to develop an ultra high-speed multi-chip processor combining photonics and electronics for AI applications
+
+Release Versions
+
+[English](https://www.businesswire.com/news/home/20220512005064/en/Salience-Labs-Raises-%2411.5-Million-Seed-to-Develop-Ultra-High-speed-Chips-Using-Photonics-for-AI-Applications)
+
+Hashtags
+
+[#AI](https://x.com/hashtag/AI?src=hash)
+
+[#photonics](https://x.com/hashtag/photonics?src=hash)
+
+* * *
+
+### Contacts
+
+Cat Lenheim, Associate Director ThoughtLDR
+
+[Cat@thoughtldr.com](mailto:Cat@thoughtldr.com)
+
++44 7511 117587
+
+Social Media Profiles
+
+[Salience Labs company page](https://www.linkedin.com/company/salience-labs/about/)
+
+More News From Salience Labs
+
+Get RSS Feed
+
+[**Salience Labs appoints former Imagination Technologies CPO to lead productization of multi-chip photonics processor for AI**](https://www.businesswire.com/news/home/20230419005519/en/Salience-Labs-appoints-former-Imagination-Technologies-CPO-to-lead-productization-of-multi-chip-photonics-processor-for-AI)
+
+OXFORD, England--( [BUSINESS WIRE](https://www.businesswire.com/))--Oxford-based silicon photonics company, Salience Labs, announced today the appointment of semiconductor industry veteran Chris Porthouse as Chief Product Officer. Chris has a track record of growing and transforming businesses, most recently as CPO for Imagination Technologies, and previously as GM and VP at Arm. At Imagination Technologies, Chris delivered the annual 5-year strategy and business plan and the roadmap of GPU, AI and CPU products licensed to mobi...
+
+![2.jpg](https://mms.businesswire.com/media/20230419005519/en/1768195/21/2.jpg)
+
+[Back to Newsroom](https://www.businesswire.com/newsroom)
+
+[![Salience Labs Logo](https://mms.businesswire.com/media/20220512005064/en/1451707/4/Salience_Vertical_Stack_-_Navy%402x.jpg)](https://saliencelabs.ai/)
+
+### Salience Labs
+
+* * *
+
+Release Summary
+
+Salience Labs raises $11.5 million seed to develop an ultra high-speed multi-chip processor combining photonics and electronics for AI applications
+
+Release Versions
+
+[English](https://www.businesswire.com/news/home/20220512005064/en/Salience-Labs-Raises-%2411.5-Million-Seed-to-Develop-Ultra-High-speed-Chips-Using-Photonics-for-AI-Applications)
+
+Hashtags
+
+[#AI](https://x.com/hashtag/AI?src=hash)
+
+[#photonics](https://x.com/hashtag/photonics?src=hash)
+
+* * *
+
+### Contacts
+
+Cat Lenheim, Associate Director ThoughtLDR
+
+[Cat@thoughtldr.com](mailto:Cat@thoughtldr.com)
+
++44 7511 117587
+
+Social Media Profiles
+
+[Salience Labs company page](https://www.linkedin.com/company/salience-labs/about/)
+
+## Wish your news had this kind of reach?
+
+[Sign Up](https://www.businesswire.com/sign-up/account) [Learn About Business Wire](https://www.businesswire.com/why-business-wire)

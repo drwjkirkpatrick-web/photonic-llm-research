@@ -1,0 +1,170 @@
+\documentclass[11pt]{article}
+\usepackage{lmodern}
+\usepackage[T1]{fontenc}
+\usepackage{textcomp}
+\usepackage{newunicodechar}
+\newunicodechar{’}{'}
+\newunicodechar{‘}{`}
+\newunicodechar{“}{{``}}
+\newunicodechar{”}{{''}}
+\newunicodechar{–}{--}
+\newunicodechar{—}{---}
+\newunicodechar{…}{\ldots}
+\newunicodechar{≈}{$\approx$}
+\newunicodechar{≤}{$\leq$}
+\newunicodechar{≥}{$\geq$}
+\newunicodechar{→}{$\rightarrow$}
+\newunicodechar{−}{$-$}
+\newunicodechar{°}{\textdegree}
+\newunicodechar{×}{$\times$}
+\newunicodechar{²}{\textsuperscript{2}}
+\newunicodechar{µ}{\textmu}
+\newunicodechar{μ}{$\mu$}
+\newunicodechar{ʻ}{'}
+\newunicodechar{™}{\texttrademark}
+\newunicodechar{·}{\textperiodcentered}
+\newunicodechar{€}{\texteuro}
+\newunicodechar{£}{\pounds}
+\newunicodechar{ü}{\"u}
+\newunicodechar{Ü}{\"U}
+\newunicodechar{㎟}{mm\textsuperscript{2}}
+\usepackage{xcolor}
+\usepackage[expansion=false]{microtype}
+\usepackage{hyperref}
+\usepackage{xurl}
+\hypersetup{
+  pdftitle={Running Spark on Light: A Grounded Feasibility Review of Photonic Processors for Small-LLM Inference},
+  pdfauthor={Walker Kirkpatrick},
+  pdfkeywords={photonic computing, silicon photonics, LLM inference, MZI mesh, IHP OpenMPW, hybrid accelerator},
+  pdfsubject={Stage 0 grounded feasibility review, photonic-llm-research}
+}
+\usepackage[margin=25mm]{geometry}
+\usepackage{booktabs}
+\usepackage{array}
+\newcommand{\src}[1]{\allowbreak[#1]}
+\sloppy
+\emergencystretch=3em
+\setlength{\parskip}{0.35em}
+
+\title{Running Spark on Light:\\A Grounded Feasibility Review of Photonic\\Processors for Small-LLM Inference}
+\author{Walker Kirkpatrick\\{\small Project photonic-llm-research --- Stage 0 grounded dossier}}
+\date{November 27, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This review asks whether a hobbyist-accessible photonic processor can run a small large language model --- the Spark-X2.5/2.6 series, 1.7B and 4B open weights --- and answers with an evidence-graded, staged verdict. Every load-bearing claim is cited to a source fetched during the research sweep, and every quotation was machine-verified as a verbatim substring of saved page text. The physics of photonic matrix-vector multiplication is real and favorable at the core, with demonstrated figures from 0.2 to 3 pJ per multiply-accumulate; but conversion and memory traffic, not optics, dominate system energy. The industry's only demonstrated photonic LLM run (Q.ANT, November 2026) used a roughly 1B-parameter model hosted by a datacenter GPU. Fabrication access defines the strategy: open electronics has a free tier (IHP OpenMPW), while open photonics starts at GBP 8,875 per shuttle block. The recommended path is a decode-side cost-model simulator first, a free electronic companion die second, and a rejection of standalone photonic Spark silicon.
+\end{abstract}
+
+\section*{1. Situation summary}
+
+The project question is direct: can we make a photonic processor chip to run a small LLM like Spark? The evidence says the question must be re-aimed. A photonic core that multiplies matrices with light is demonstrated physics --- optical convolvers above ten TOPS\src{52}, in-memory photonic dot-product engines at 7.3 TOPS/mm\textsuperscript{2}\src{54}, interferometer meshes across more than twenty tape-outs at 0.3--3 pJ per MAC with roughly 6-bit effective precision\src{30}. But the system around the core is what decides viability: cross-domain conversion plus DRAM traffic can exceed photonic compute energy by an order of magnitude\src{30}, and in one photonic transformer accelerator the ADC/DAC circuitry occupied over 50\% of the chip\src{3}.
+
+The industry picture agrees. Funding into photonic compute reached USD 2.6B in 2026, the largest non-von-Neumann category\src{51}, yet exactly one player has shown real hardware running a real LLM workload: Q.ANT, whose photonic processor helped generate tokens for a roughly 1B-parameter model alongside an AMD datacenter GPU\src{63}. Everyone else is claims: Lumai's launch announcement\src{46}, OLIX's USD 312M raise with no shipped silicon\src{9}, Neurophos's self-described ``goal posts''\src{12}. Nobody demonstrates sub-2B or edge-scale photonic LLM inference anywhere\src{63}.
+
+The owner's measured baseline for this project (project-given, not independently citable): Spark-X2.5-4B at Q4\_K\_M runs at 14.4 tok/s on an 8GB Jetson-class GPU at 11.30 W net --- about 0.79 J per token. That is the number a photonic tile must beat, and the physics says the tile only wins if conversion costs are kept out of the critical path.
+
+\textbf{Verdict:} a standalone photonic chip running Spark is rejected; a hybrid photonic-electronic tile --- light does the linear algebra, silicon does everything else --- is the credible target, and the honest first step costs nothing: a decode-side cost-model simulation, then a free-tapeout electronic companion die (IHP OpenMPW, next registration deadline 2027-03-29)\src{47}.
+
+\section*{2. The photonic MVM core}
+
+Four architectures dominate the field. An MZI (Mach-Zehnder interferometer) mesh implements an arbitrary linear transform: any unitary matrix factors into two-port interferometers\src{50}, and the Clements layout halves the footprint of the original triangular design\src{27}. Inputs are coherent amplitudes; weights live in thermal phase shifters; outputs are read on photodetectors\src{30}. Microring banks take the broadcast-and-weight route:
+
+\begin{quote}
+Incoming WDM signals are weighted by reconfigurable, continuous-valued filters called photonic weight banks and then summed by total power detection.\src{55}
+\end{quote}
+
+Phase-change-material (PCM) cells store weights non-volatilely, decoupling electronic programming from optical computation\src{54}; Zhou et al.'s engine reached
+
+\begin{quote}
+compute density of 7.3 TOPS/mm2 (Tera-operations per second per mm2 chip area), a compute efficiency of 10.0 TOPS/W\src{54}
+\end{quote}
+
+at 0.2 pJ/MAC with 16 WDM channels\src{54}. Free-space and diffractive designs exist as bench demonstrations\src{3}, and metasurface modulators remain company claims\src{11}.
+
+Two numbers discipline any design. First, precision: weight banks have demonstrated 4.1+1(sign)-bit accuracy\src{55}, PCM cells 4 bits\src{54}, and
+
+\begin{quote}
+fabrication variability and shot-noise limit the practical dynamic range to approximately 6 ENOB\src{30}
+\end{quote}
+
+--- plausibly compatible with the Q4-quantized Spark baseline, but unproven end-to-end. Second, conversion: an 8-bit ADC/DAC pair dissipates 25--80 fJ per sample\src{30}, and LightCode's finding is blunt --- ``cross-domain conversion and DRAM traffic often dominate the energy budget''\src{30}. The free-MACs intuition is the fallacy this project must design against.
+
+\section*{3. Case study: the one demonstrated hybrid}
+
+At SC26 on 17 November 2026, Q.ANT unveiled the NPU Gen 2+, whose optical cores compute discrete Fourier transforms ``in a single pass of interfering light''\src{61}, and published a whitepaper prepared with AMD:
+
+\begin{quote}
+A 1B-parameter, 36-layer model runs on an AMD Instinct™ MI210, while the DFTs of the Fourier attention layer run in optics\src{63}
+\end{quote}
+
+about 58,000 optical DFTs per generated token\src{63}, replacing a computationally intensive attention layer\src{61}. Q.ANT plans commercial systems for the second half of 2027\src{61} and has released an open SDK providing ``APIs for C and Python, example applications, documentation, and a CPU-based simulation environment''\src{61}. Its processors are deployed at four HPC sites (LRZ, J\"ulich, KIT, IONOS)\src{1}. No public purchase, hosted access, or GPU-only comparison exists yet\src{64}.
+
+The lesson is architectural, not promotional: the most advanced public demonstration in existence is a photonic tile doing one fixed transform beside a digital host that carries the model. The contrast list is long --- Lumai's Iris Nova ``runs real-time inference on Llama 8B and 70B using a hybrid processor'' with a claimed 90\% energy saving, all company figures\src{46}, an architecture The Register calls ``still in its infancy''\src{65}; OLIX has USD 312M at a USD 3.3B valuation for a decode-stage chip pairing photonic compute with SRAM instead of HBM\src{9}, and trade press notes that
+
+\begin{quote}
+That is a striking amount of capital for a company that has not shipped a chip.\src{9}
+\end{quote}
+
+Neurophos's claimed 470 petaOPS are, in The Register's framing, ``more like goal posts at this point''\src{12}. PHONOVA's claimed edge core traces to a single aggregator\src{14}. And the cautionary history: Luminous Computing folded in 2023 after raising USD 123M\src{51}; LightOn abandoned its OPU hardware for SaaS before its 2024 IPO\src{41}; two of the best-funded names (Lightmatter, Salience Labs) pivoted from compute to photonic interconnect, where the revenue actually is\src{39}\src{51}.
+
+\section*{4. What Spark decode actually needs}
+
+Inference splits into two phases with opposite bottlenecks: ``compute-bound prefill and memory-bandwidth-bound decode''\src{28}. The interactive Spark use case is decode-dominated, and at batch size one every weight is read once per token --- which is why long-context inference is ``bottlenecked not by compute but by the O(n) memory bandwidth cost of scanning the KV cache at every decode step''\src{7}.
+
+Spark-X2.6-1.7B (Apache-2.0, released 2026-10-27)\src{45} lists as ``1.8GB · 1M context window · Text'' at q4\_k\_m\src{57}, and keeps a hybrid attention design that ``combines one full-attention layer with three sliding-window attention layers''\src{56}, natively supporting up to 1M tokens\src{56}. The exact layer count and hidden size are not published on the official non-Hugging-Face pages (see Limitations), so the arithmetic below rests on official listings only. Per token at batch one: about 3.4e9 FLOPs of weight GEMMs against 1.8 GB of weight traffic --- an arithmetic intensity near 1.9 FLOP/byte, firmly memory-bound. The owner's 4B baseline cross-checks the same regime: 3.5 GB\src{23} at 14.4 tok/s is about 50.4 GB/s of effective checkpoint traffic (project-given measurement).
+
+This is where the photonic pitch lives. At 0.2--3 pJ/MAC, the photonic core alone would spend 0.34--5.1 mJ per token on 1.7B MACs, against the Jetson baseline's roughly 0.79 J per token --- a two-orders-of-magnitude gap that is the entire reason to try. But three tolls stand between the core and the system. A statically-programmed mesh idles through most of the decode step: ``Photonic accelerators have shown promising results for CNNs, which mainly rely on weight-static linear operations. However, they encounter issues when efficiently supporting Transformer architectures''\src{4}. Multiplexing recovers it --- LightCode attributes latency gains ``exceeding 10x'' to exactly that\src{30} --- but at hobby scale there is no request batch to multiplex. Conversion energy is the second toll\src{30}. And the third is evidential: the published mapping studies are prefill-shaped --- ``Batch size is one; KV-cache is empty (worst-case prefill throughput)''\src{30} --- so a decode-side cost model is genuinely uncovered territory, and is this project's contribution opportunity. LightCode's simulated prefill mappings found up to 50\% energy reduction\src{30}; decode may differ in either direction.
+
+A secondary angle exists at the memory wall itself: PRISM's thin-film-lithium-niobate similarity engine holds ``100\% accuracy from 4K through 64K tokens'' with ``16x traffic reduction at 64K context'' by selecting KV blocks photonicly\src{7} --- an architecture that attacks bandwidth, not arithmetic.
+
+\section*{5. Routes, with What / Evidence / Needs / Read}
+
+\subsection*{R1. Standalone photonic chip running Spark end-to-end --- REJECTED}
+\textbf{What:} one die hosts the model and generates tokens in light. \textbf{Evidence:} no player anywhere demonstrates sub-2B photonic LLM inference\src{63}; the flagship demo needed a datacenter GPU host\src{63}; first commercial silicon in this class lands 2027--2028 at USD 100M+ scale\src{9}\src{12}. \textbf{Needs:} USD 100M+, HBM or SRAM integration, converters, a laser ecosystem. \textbf{Read:} rejected on evidence; revisit when Q.ANT or OLIX actually ships, expected H2 2027\src{61}\src{9}.
+
+\subsection*{R2. Stage 1: decode-side cost-model simulator --- DO NOW}
+\textbf{What:} a LightCode-style per-operation cost model of Spark-X2.6-1.7B decode, sweeping partitions (no offload; FFN GEMMs of k layers; FFN+QKV) against two backends: the measured Jetson baseline, and a hypothetical tile at 0.2--3 pJ/MAC with 25--80 fJ/sample converters at 6 ENOB\src{30}. \textbf{Evidence:} LightCode frames hardware assignment as ``constrained subgraph selection ... optimized for latency or energy under parametric cost models'' and found up to 50\% simulated energy reductions on prefill\src{30}; Q.ANT's SDK supplies a CPU-based photonic simulation environment\src{61}. \textbf{Needs:} zero capital; the model's official architecture numbers when published. \textbf{Read:} do it now --- it proves or kills every static-weight partition before any money moves, and a negative result is a real finding.
+
+\subsection*{R3. Stage 2: free IHP SG13G2 electronic companion die --- DO SECOND}
+\textbf{What:} tape out the electronics a photonic tile needs --- Mach-Zehnder driver, transimpedance amplifier, heater DACs, ADC front end, digital control --- on IHP's open 130nm SiGe BiCMOS shuttle (fT/fmax 350/450 GHz HBTs)\src{15}. \textbf{Evidence:} IHP's program is real: ``Customers who choose to release their designs under the Apache License 2.0 can benefit from our lowest-cost MPW offering''\src{47}; a submission returns 40 bare-die samples with QFN packaging at EUR 320 setup plus EUR 690 per ten parts\src{47}; turnaround is approximately 6--8 months\src{17}; the next SG13G2 open-source registration deadline is 2027-03-29\src{47}. One individual has already carried a 40 Gbps TIA plus 30 GHz Mach-Zehnder driver through this exact shuttle\src{22}, ``establishing a fully proven, physical IP foundation ready for future monolithic SG25H5EPIC scaling''\src{22}. \textbf{Needs:} the design, open-sourced under Apache-2.0; a funded or paid seat (EUR 2,800/mm\textsuperscript{2} when not free\src{47}) --- a 2 mm\textsuperscript{2} die is EUR 5,600 worst case, free best case. \textbf{Read:} this is the only route that puts real, project-owned silicon on the bench inside the envelope; register by March 2027.
+
+\subsection*{R4. University-partnered photonics MPW --- PURSUE IN PARALLEL}
+\textbf{What:} a collaboration in which an academic partner's subsidized seat carries the photonic tile design. \textbf{Evidence:} CORNERSTONE's 50\% university subsidy takes the smallest 220nm SOI block to GBP 4,437.50\src{18}; imec's iSiPP50G quarter block is EUR 10,500 at the EU-academic Europractice tier\src{42}. \textbf{Needs:} a partner lab, a design worth their mask area, and patience --- MPW \#51 launches March 2027 with 14-week delivery for heater blocks\src{18}. \textbf{Read:} the only low-capital path to actual photonics; start the outreach now, expect it to take a semester or three.
+
+\subsection*{R5. Paid CORNERSTONE minimum block --- DEFERRED}
+\textbf{What:} buy the smallest 5.5 x 4.9 mm 220nm SOI block directly. \textbf{Evidence:} GBP 8,875 passive, GBP 14,700 with heaters, GBP 34,500 active\src{18} --- 17.75x the entire project budget at GBP/USD parity, and open photonics has no free tier anywhere (AIM lists USD 28,600+ per run\src{25}; IHP's photonic BiCMOS is EUR 9,000/mm\textsuperscript{2}\src{15}). \textbf{Needs:} an explicit budget decision. \textbf{Read:} not now; revisit only after Stage 1 proves a winning partition and R4 fails.
+
+\section*{6. Comparison}
+
+\begin{center}
+\footnotesize
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.1cm} >{\raggedright\arraybackslash}p{3.2cm} >{\raggedright\arraybackslash}p{2.2cm} >{\raggedright\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{2.6cm}}
+\toprule
+Route & Capital & Technical risk & Time to first proof & Verdict \\
+\midrule
+R1 Standalone photonic Spark & USD 100M+ (industry rounds) & Extreme & 2027--2028, by others & Rejected \\
+R2 Decode cost-model simulator & USD 0 & Low (model risk only) & Weeks & Do now \\
+R3 IHP companion die & Free if funded; EUR 5,600 worst case & Moderate (mixed signal) & Register by 2027-03-29; silicon +6--8 months & Do second \\
+R4 University photonics slot & Partner-dependent (GBP 4,437.50 subsidized) & Moderate & Partnership-dependent & Pursue in parallel \\
+R5 Paid CORNERSTONE block & GBP 8,875+ & Moderate & MPW \#51, March 2027 & Deferred \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{7. Failure modes, documented}
+
+\textbf{Conversion dominance.} The core is cheap; the system is not --- conversion and DRAM traffic can exceed photonic compute energy tenfold\src{30}, and converters can consume over half the chip\src{3}. Any design that moves data across the electrical/optical boundary per MAC loses to the Jetson. \textbf{Claims running ahead of silicon.} Lumai's numbers are launch claims\src{46}; OLIX has shipped nothing\src{9}; PHONOVA is one aggregator deep\src{14}. Treat all TOPS figures as projections. \textbf{Funding is not survival.} Luminous folded with USD 123M raised\src{51}; LightOn left hardware entirely\src{41}; compute players pivot to interconnect when revenue calls\src{39}. \textbf{Prefill-only evidence.} The mapping literature evaluates empty-KV-cache prefill\src{30}; decode --- our workload --- is unproven, in either direction. \textbf{Bench overrun.} The optical front end alone exceeds the envelope: a USD 59 laser module\src{31} plus a USD 372.42 polarization controller\src{66} plus a USD 134.10 TEC loop\src{59} is USD 565.52 before any converter --- and the benchtop-tunable-laser trap runs to USD 11,402.40\src{67}. Edge-coupling fiber arrays are quote-only\src{43}. Budget the bench as carefully as the mask.
+
+\section*{8. Order of enquiry}
+
+\textbf{(1)} Build the Stage 1 cost model (weeks, USD 0): calibrate against the measured baseline, sweep the three partitions, count conversion honestly; kill criterion --- if every partition loses, the hybrid hypothesis dies and the project pivots to the PRISM-style KV-selection angle\src{7} or to documentation. \textbf{(2)} Run the precision experiment: push Spark-1.7B layer weights through a 6-ENOB analog channel model and measure perplexity cost\src{30}. \textbf{(3)} Spec the companion die from Stage 1's outputs and register for the IHP SG13G2 open-source run before 2027-03-29\src{47}. \textbf{(4)} Open university outreach for a subsidized CORNERSTONE or imec seat\src{18}\src{42}, watching CORNERSTONE MPW \#51 in March 2027. \textbf{(5)} Re-assess the field when Q.ANT and OLIX say they will ship, H2 2027\src{61}\src{9}.
+
+\section*{9. Limitations}
+
+Owner-measured figures (14.4 tok/s, 11.30 W) are project-given and not independently citable. Spark-X2.6-1.7B's exact architecture (layer count, hidden size, heads) is not published on the official Ollama/GitHub pages --- Hugging Face was excluded from the sweep by project security policy --- so per-token arithmetic uses official listing sizes (1.8 GB q4\_K\_m\src{57}) and parameter counts only, and the 1.8 GB listing may itself overstate decode traffic (q8\_0 lists the same size). The Q.ANT/AMD whitepaper's demo speedup, precision, and energy numbers are form-gated; the MI210, 1B-parameter, 36-layer, and 58,000-DFT facts rest on the public whitepaper summary\src{63}. No independent benchmark of Lumai's Iris exists\src{65}. Per-heater tuning power, largest demonstrated computing mesh size, laser wall-plug efficiency, and photonic weight-update cost are not quantified in fetched public sources. EUR and GBP figures are native-currency; no FX conversion was fetched. The IHP free-tier continuation beyond the 2024--2025 funded runs is explicitly unresolved --- ``a continuation for the provision of free area for the open source community is to be worked out''\src{16}.
+
+\input{sources_block}
+
+\end{document}
