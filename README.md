@@ -1,5 +1,10 @@
 # photonic-llm-research 🔥
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Stage: 0 — dossier complete](https://img.shields.io/badge/stage-0_%C2%B7_dossier_complete-brightgreen.svg)](Project_state.md)
+[![Citations: 68 sources · 77 evidence pages](https://img.shields.io/badge/citations-68_sources_%C2%B7_77_pages-blue.svg)](citations/ledger.json)
+[![Deliverable: LaTeX PDF review](https://img.shields.io/badge/deliverable-LaTeX_PDF_review-orange.svg)](paper/photonic-llm-research.pdf)
+
 **Can a hobbyist-accessible photonic processor run a small LLM?**
 
 Come stand at the edge of this question with us, because it's a beautiful one: what if the next chip that runs your local language model doesn't switch transistors at all — what if it *multiplies with light*?
